@@ -109,7 +109,7 @@ zhuravkino_marriages_1904 = marriage_records(
     *page("120об",
           *marriage_month(Month.JANUARY,
                        marriage(10, 26, reviewed=False,
-                             groom=person("Прокопій", "Филипповъ", last_name_orig="Гордѣевъ", comment="возраст в книге «17½»"), groom_age=17, groom_marriage_num=1,
+                             groom=person("Прокопій", "Филипповъ", last_name_orig="Гордѣевъ"), groom_age="17½", groom_marriage_num=1,
                              bride=person("Матрона", "Ѳеодорова", last_name_orig="Иларіонова", status=MAIDEN, residence=None, comment="«крестьянка села Анаева»"), bride_marriage_num=1,
                              witness1=person("Романъ", "Потаповъ", last_name_orig="Шумаринъ", side=Side.GROOM),
                              witness2=person("Косьма", "?", last_name_orig="Чудайкинъ", comment="отчество не записано", side=Side.GROOM),

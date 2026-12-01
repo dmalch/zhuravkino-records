@@ -11,10 +11,10 @@ other_deaths_1914_moscow_krestovozdvizhenskaya = death_records(
     *death_month(Month.JULY,
         death(111, Gender.MALE, 20, 21,
               deceased=person("Николай", status=PEASANT_SON, residence="Авдалово"),
-              age="2 мес",
+              age="2½ мес",
               relatives=[relative(person("Прокопій", "Михайловъ", last_name_orig="Шеровъ", status=PEASANT_MALE, comment="«Шеровъ, онъ же Шеринъ»"), Relationship.FATHER)],
               cause_of_death="отъ катарра желудка и кишекъ",
-              comment="Яндексъ.Архивъ 2126-2-119, сканъ 279; лѣта «2½ м.»; Семеновское кладбище; та же запись "
+              comment="Яндексъ.Архивъ 2126-2-119, сканъ 279; Семеновское кладбище; та же запись "
                       "повторена на сканѣ 280 подъ № 112 съ помѣтой «не числить»; родился 2 мая (other_births_1914)"),
     ),
     reviewed=False,
