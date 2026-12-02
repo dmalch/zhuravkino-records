@@ -13,6 +13,7 @@
 
 - [История](Журавкино/docs/history.md)
 - [Места](Журавкино/docs/places.md)
+- [Карты](Журавкино/docs/maps.md)
 - [Владельцы и сословия](Журавкино/docs/landowners.md)
 - [Фамилии и имена](Журавкино/docs/naming.md)
 - [Причт](Журавкино/docs/clergy.md)
@@ -21,7 +22,6 @@
 - [Справочники Familio](Журавкино/docs/familio.md)
 - [Хронология](Журавкино/docs/timeline.md)
 - [Словарь](Журавкино/docs/glossary.md)
-- [Карты](Журавкино/docs/maps.md)
 
 ## Источники
 
