@@ -16,14 +16,14 @@ zhuravkino_deaths_1856 = death_records(
     1856,
     *page("?",
           *death_month(Month.MAY,
-                       death(14, Gender.FEMALE, 29, 30,
+                       death(14, Gender.FEMALE, 29, 30, reviewed=False,
                              deceased=person("Праскева", status=KAZENNYJ_PEASANT_DAUGHTER), age=1,
                              relatives=[relative(person("Яков", "Михайлов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-    # Сплошной проход 1856 (ЦГАРМ 57-1-425а, кн. 34, лл. 183об–189об): погребения, которых не было.
-    # reviewed=False: прочитано по сканам, не вычитано
+    # ai: Сплошной проход 1856 (ЦГАРМ 57-1-425а, кн. 34, лл. 183об–189об): погребения, которых не было.
+    # ai: reviewed=False: прочитано по сканам, не вычитано
     *page("183об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 16, 17, reviewed=False,

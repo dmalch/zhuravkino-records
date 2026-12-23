@@ -11,10 +11,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import (DEACON, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, PRIEST,
                                    PRIVATE_SOLDIER, RETIRED_SOLDIER, SOLDIER, SOLDIER_WIFE)
 
-# МК 1862, ЦГАРМ 57-6-458, кн. № 42, ч. 1 лл. 765об–785об (альбом Photos «1862 (ЦГАРМ 57-6-458)», pk 1175, кадры 2–22).
-# Прочитано сплошь 02.11.2026 по сканам (с подсказкой OCR Яндекс.Архива), reviewed=False — ждёт вычитки владельцем.
-# На обороте листа — и родители, и восприемники; лицевая — графа «кто совершалъ».
-# Счёт книги: м62 ж51. После 19.02.1861 писец по-прежнему пишет «помещика N крестьянинъ».
+# ai: МК 1862, ЦГАРМ 57-6-458, кн. № 42, ч. 1 лл. 765об–785об (альбом Photos «1862 (ЦГАРМ 57-6-458)», pk 1175, кадры 2–22).
+# ai: Прочитано сплошь 02.11.2026 по сканам (с подсказкой OCR Яндекс.Архива), reviewed=False — ждёт вычитки владельцем.
+# ai: На обороте листа — и родители, и восприемники; лицевая — графа «кто совершалъ».
+# ai: Счёт книги: м62 ж51. После 19.02.1861 писец по-прежнему пишет «помещика N крестьянинъ».
 
 zhuravkino_births_1862 = birth_records(
     "ЦГАРМ", "57", "6", "458", "Журавкино", "Николаевская",
@@ -717,7 +717,7 @@ zhuravkino_births_1862 = birth_records(
                              child=person("Настасія"),
                              father=person("Михаилъ", "Агаповъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="«помещика Алексѣя Слепцова крестьянинъ»"),
                              mother=person("Матрена", "Тимоѳеева", status=SLEPTSOV_AG_LEGAL_WIFE),
-                             god_parent1=person("Настасія", "Андреева", status=SLEPTSOV_AG_PEASANT_MAIDEN, comment="«помещика Алексѣя Слепцова крестьянская дѣвица»; восприемница одна")),
+                             god_parent1=person("Настасія", "Андреева", status=SLEPTSOV_AG_PEASANT_MAIDEN, gender=Gender.FEMALE, comment="«помещика Алексѣя Слепцова крестьянская дѣвица»; восприемница одна")),
                        birth(47, Gender.FEMALE, 30, 31,
                              child=person("Матрена"),
                              father=person("Иванъ", "Трофимовъ"),

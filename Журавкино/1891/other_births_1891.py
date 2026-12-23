@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIFE, PEASANT_GIRL, PEASANT_MALE
 
-# Журавкинцы въ книгѣ чужого прихода 1891 г. — ЦГАРМ 57-4-137 (сводная книга Темниковскаго уѣзда, разделъ
-# «Стандрово, Покровская церковь (1891)»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026;
-# reviewed=False.
+# ai: Журавкинцы въ книгѣ чужого прихода 1891 г. — ЦГАРМ 57-4-137 (сводная книга Темниковскаго уѣзда, разделъ
+# ai: «Стандрово, Покровская церковь (1891)»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026;
+# ai: reviewed=False.
 
 other_births_1891_standrovo = birth_records(
     "ЦГАРМ", "57", "4", "137", "Стандрово", "Покровская",

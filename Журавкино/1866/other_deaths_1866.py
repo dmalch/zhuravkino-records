@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, Relationship, death, death_month, death
 from verso.ru.dsl.causes_of_death import PLEURISY
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_DAUGHTER, KAZENNYJ_PEASANT_MALE
 
-# Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498а, прочитано по сканамъ 07.11.2026;
-# reviewed=False. Внесены только записи, гдѣ журавкинецъ — умершій.
+# ai: Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498а, прочитано по сканамъ 07.11.2026;
+# ai: reviewed=False. Внесены только записи, гдѣ журавкинецъ — умершій.
 
 other_deaths_1866_korgoshino = death_records(
     "ЦГАРМ", "57", "6", "498а", "Коргошино", "Троицкая",

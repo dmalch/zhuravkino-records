@@ -2,8 +2,8 @@ from verso.ru.dsl import (Gender, Month, Relationship, death, death_month, death
                           relative)
 from verso.ru.dsl.statuses import PEASANT_MALE, PEASANT_SON
 
-# Авдаловецъ въ московской книгѣ 1914 г. — ЦГА Москвы 2126-2-119 (Крестовоздвиженская ц.), прочитано по
-# оригиналу 07.11.2026; reviewed=False.
+# ai: Авдаловецъ въ московской книгѣ 1914 г. — ЦГА Москвы 2126-2-119 (Крестовоздвиженская ц.), прочитано по
+# ai: оригиналу 07.11.2026; reviewed=False.
 
 other_deaths_1914_moscow_krestovozdvizhenskaya = death_records(
     "ЦГА Москвы", "2126", "2", "119", "Москва", "Крестовоздвиженская",

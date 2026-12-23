@@ -17,7 +17,7 @@ zhuravkino_births_1856 = birth_records(
     1856,
     *page("?",
           *birth_month(Month.JANUARY,
-                       birth(4, Gender.MALE, 2, 6,
+                       birth(4, Gender.MALE, 2, 6, reviewed=False,
                              child=person("Григорий"),
                              father=person("Федор", "Перфилов", last_name_orig="Сандин"),
                              mother=person("Настасья", "Карпова"),
@@ -25,7 +25,7 @@ zhuravkino_births_1856 = birth_records(
                              god_parent2=person("Степанида", "Карпова", last_name_orig="Никулкина")),
                        ),
           *birth_month(Month.JULY,
-                       birth(22, Gender.MALE, 1, 1,
+                       birth(22, Gender.MALE, 1, 1, reviewed=False,
                              child=person("Сергей"),
                              father=person("Антон", "Семенов", last_name_orig="Тюжин"),
                              mother=person("Настасья", "Григорьева"),
@@ -42,8 +42,8 @@ zhuravkino_births_1856 = birth_records(
                                    god_parent2=person("Ефимия", "Михайлова", last_name_orig="Чудаева"))),
                        ),
           ),
-        # 1856, ч. 1, лл. 158об–174об (альбом «1856», кадры 2–18): записи, которых не было в файле,
-    # прочитаны по сканам 02.11.2026 — reviewed=False, ждут вычитки владельцем
+        # ai: 1856, ч. 1, лл. 158об–174об (альбом «1856», кадры 2–18): записи, которых не было в файле,
+    # ai: прочитаны по сканам 02.11.2026 — reviewed=False, ждут вычитки владельцем
     *page("158об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 1, 1, reviewed=False,

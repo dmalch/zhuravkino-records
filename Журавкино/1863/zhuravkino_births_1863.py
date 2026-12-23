@@ -22,7 +22,7 @@ zhuravkino_births_1863 = birth_records(
     1863,
     *page("?",
           *birth_month(Month.JANUARY,
-                       birth(1, Gender.MALE, 12, 13,
+                       birth(1, Gender.MALE, 12, 13, reviewed=False,
                              child=person("Макар"),
                              father=person("Иван", "Васильев", last_name_orig="Косолапов"),
                              mother=person("Агафья", "Матвеева"),
@@ -30,7 +30,7 @@ zhuravkino_births_1863 = birth_records(
                              god_parent2=person("Феодора", "Иванова", last_name_orig="Косолапова")),
                        ),
           ),
-        # Прочитано по сканам 02.11.2026 (сплошной проход), reviewed=False: ждёт вычитки владельцем.
+        # ai: Прочитано по сканам 02.11.2026 (сплошной проход), reviewed=False: ждёт вычитки владельцем.
     *page("168об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 7, 8, reviewed=False,

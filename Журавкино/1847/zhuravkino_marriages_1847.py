@@ -13,7 +13,7 @@ zhuravkino_marriages_1847 = marriage_records(
     1847,
     *page("?",
           *marriage_month(Month.APRIL,
-                          marriage(16, 16,
+                          marriage(16, 16, reviewed=False,
                                    groom=person("Петр", "Игнатиев", last_name_orig="Булаев", status=KAZENNYJ_PEASANT_BOY), groom_age=18, groom_marriage_num=1,
                                    bride=person("Мавра", "Стефанова", last_name_orig="Маркеева", status=KAZENNYJ_PEASANT_GIRL), bride_age=20,
                                    witness1=person("Никита", "Моисеев", last_name_orig="Шумбасов"),
@@ -24,9 +24,9 @@ zhuravkino_marriages_1847 = marriage_records(
                                    relatives=[relative(person("Игнатий", "Михайлов", last_name_orig="Булаев"), Relationship.FATHER, "жених")]),
                           ),
           ),
-    # Сплошной проход 02.11.2026 (кадры 19–26 = лл. 788об–795об): все остальные венчания книги, reviewed=False —
-    # ждут вычитки владельцем. Запись выше (Петръ Игнатьевъ Булаевъ, выше № 16) в книге — № 11. Итог книги: 23 брака.
-    # Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+    # ai: Сплошной проход 02.11.2026 (кадры 19–26 = лл. 788об–795об): все остальные венчания книги, reviewed=False —
+    # ai: ждут вычитки владельцем. Запись выше (Петръ Игнатьевъ Булаевъ, выше № 16) в книге — № 11. Итог книги: 23 брака.
+    # ai: Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
     *page("788об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 19, reviewed=False,
@@ -183,7 +183,8 @@ zhuravkino_marriages_1847 = marriage_records(
                              witness2=person("Егоръ", "Павловъ", "Шумаринъ"),
                              witness3=person("Карпъ", "Игнатовъ", "Астаповъ"),
                              witness4=person("Михаилъ", "Семеновъ", "Сяминъ"),
-                             comment="первая жена жениха Евдокія погребена 3.06.1846 (МК 1846 ч. 3, ж4)"),
+                             comment="первая жена жениха Евдокія погребена 3.06.1846 (МК 1846 ч. 3, ж4)",
+                             tag="июль"),
                        marriage(17, 23, reviewed=False,
                              groom=person("Емельянъ", "Кондратьевъ", "Мелякинъ", comment="фамилия читается неуверенно"), groom_age=50, groom_marriage_num=2,
                              bride=person("Ѳеодосія", "Варѳоломеева", status=KAZENNYJ_PEASANT_WIDOW, comment="«вдова послѣ перваго брака»"), bride_age=36, bride_marriage_num=2,

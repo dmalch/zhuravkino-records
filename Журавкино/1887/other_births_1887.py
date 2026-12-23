@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIFE, PEASANT_FEMALE, PEASANT_MALE
 
-# Журавкинцы въ книгѣ чужого прихода 1887 г. — ЦГАРМ 57-3-79 (сводная книга Наровчатскаго уѣзда, разделъ
-# «Теньгушево»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
+# ai: Журавкинцы въ книгѣ чужого прихода 1887 г. — ЦГАРМ 57-3-79 (сводная книга Наровчатскаго уѣзда, разделъ
+# ai: «Теньгушево»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
 
 other_births_1887_tengushevo = birth_records(
     "ЦГАРМ", "57", "3", "79", "Теньгушево", "Казанская",

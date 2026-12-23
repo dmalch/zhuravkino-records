@@ -9,7 +9,7 @@ zhuravkino_marriages_1907 = marriage_records(
     1907,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(4, 12,
+                       marriage(4, 12, reviewed=False,
                                 groom=person("Андрей", "Иванов", last_name_orig="Тюжин", status=PEASANT_BOY), groom_age=20,
                                 bride=person("Феодосия", "Ефимова", last_name_orig="Букина", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Косьма", "Ерофеев", last_name_orig="Тюжин"),
@@ -18,7 +18,7 @@ zhuravkino_marriages_1907 = marriage_records(
                                 witness4=person("Константин", last_name_orig="Кучканов", comment="отчество не указано")),
                        ),
           *marriage_month(Month.FEBRUARY,
-                       marriage(9, 7,
+                       marriage(9, 7, reviewed=False,
                                 groom=person("Михаил", "Михайлов", last_name_orig="Сандин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Евдокия", "Иванова", last_name_orig="Чудайкина", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Михаил", "Ефремов", last_name_orig="Остапов"),
@@ -27,7 +27,7 @@ zhuravkino_marriages_1907 = marriage_records(
                                 witness4=person("Василий", "Ефремов", last_name_orig="Остапов")),
                        ),
           *marriage_month(Month.MAY,
-                       marriage(17, 9,
+                       marriage(17, 9, reviewed=False,
                                 groom=person("Косьма", "Георгиев", last_name_orig="Чавкин", status=PEASANT_BOY), groom_age="17 лет 6 мес",
                                 bride=person("Анастасия", "Георгиева", last_name_orig="Чудайкина", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Иосиф", "Прокопьев", last_name_orig="Сандин"),
@@ -36,7 +36,7 @@ zhuravkino_marriages_1907 = marriage_records(
                                 witness4=person("Иван", "Феодотов", last_name_orig="Чудайкин")),
                        ),
           *marriage_month(Month.OCTOBER,
-                       marriage(24, 29,
+                       marriage(24, 29, reviewed=False,
                                 groom=person("Феодор", "Васильев", last_name_orig="Пушкин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Параскева", "Карпова", last_name_orig="Сандина", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Яков", "Потапов", last_name_orig="Пушкин"),
@@ -45,7 +45,7 @@ zhuravkino_marriages_1907 = marriage_records(
                                 witness4=person("Петр", "Сысоев", last_name_orig="Кулков", last_name_modern_orth="Кульков")),
                        ),
           *marriage_month(Month.NOVEMBER,
-                       marriage(29, 5,
+                       marriage(29, 5, reviewed=False,
                                 groom=person("Василий", "Петров", last_name_orig="Купцов", status=PEASANT_BOY), groom_age=19,
                                 bride=person("Феодосия", "Григорьева", last_name_orig="Семашева", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Петр", "Яковлев", last_name_orig="Сандин"),
@@ -54,9 +54,9 @@ zhuravkino_marriages_1907 = marriage_records(
                                 witness4=person("Косьма", last_name_orig="Абмашкин", comment="отчество не указано")),
                        ),
           ),
-        # Ч. 2 (бракосочетавшіеся), лл. 319об–330об, кадры 40–51 альбома «1907»; прочитано 02.11.2026, reviewed=False.
-    # Итоги по мѣсяцамъ сходятся: январь 8, февраль 5, апрѣль 2, май 2, сентябрь 3, октябрь 6, ноябрь 10 — всего 36. Л. 331об–332 въ альбомѣ нѣтъ (кадръ 52 — уже ч. 3, л. 332об).
-    # Номера выложенныхъ браковъ (№ 4, 9, 17, 24, 29) ложатся въ пропуски моей нумераціи; ихъ содержаніе построчно не сверялось.
+        # ai: Ч. 2 (бракосочетавшіеся), лл. 319об–330об, кадры 40–51 альбома «1907»; прочитано 02.11.2026, reviewed=False.
+    # ai: Итоги по мѣсяцамъ сходятся: январь 8, февраль 5, апрѣль 2, май 2, сентябрь 3, октябрь 6, ноябрь 10 — всего 36. Л. 331об–332 въ альбомѣ нѣтъ (кадръ 52 — уже ч. 3, л. 332об).
+    # ai: Номера выложенныхъ браковъ (№ 4, 9, 17, 24, 29) ложатся въ пропуски моей нумераціи; ихъ содержаніе построчно не сверялось.
     *page("319об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 8, reviewed=False,

@@ -10,20 +10,20 @@ zhuravkino_deaths_1905 = death_records(
     1905,
     *page("?",
           *death_month(Month.FEBRUARY,
-                       death(8, Gender.MALE, 21, 22,
+                       death(8, Gender.MALE, 21, 22, reviewed=False,
                              deceased=person("Иван", "Георгиев", last_name_orig="Тюжин"), age=55,
                              cause_of_death=STRUCK),
                        ),
           *death_month(Month.APRIL,
-                       death(12, Gender.FEMALE, 17, 18,
+                       death(12, Gender.FEMALE, 17, 18, reviewed=False,
                              deceased=person("Ирина", "Алексеева", last_name_orig="Котаева"),
                              relatives=[relative(person("Алексей", "Гаврилов", last_name_orig="Котаев"), Relationship.FATHER)],
                              cause_of_death=WEAKNESS),
                        ),
           ),
-        # Ч. 3 (умершіе), лл. 189об–201об, кадры 46–60 альбома «1905» (кадры 55–56 — повторъ л. 197об съ вложенной справкой пристава); прочитано 02.11.2026, reviewed=False.
-    # Лѣта и причины смерти — въ узкой графѣ у корешка, видны не всегда.
-    # Итоги по мѣсяцамъ сходятся: м45, ж36.
+        # ai: Ч. 3 (умершіе), лл. 189об–201об, кадры 46–60 альбома «1905» (кадры 55–56 — повторъ л. 197об съ вложенной справкой пристава); прочитано 02.11.2026, reviewed=False.
+    # ai: Лѣта и причины смерти — въ узкой графѣ у корешка, видны не всегда.
+    # ai: Итоги по мѣсяцамъ сходятся: м45, ж36.
     *page("189об",
           *death_month(Month.JANUARY,
                        death(1, Gender.MALE, 2, 4, reviewed=False,

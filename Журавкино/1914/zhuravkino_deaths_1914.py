@@ -1,21 +1,21 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
-from verso.ru.dsl.causes_of_death import (COLIC, CONSUMPTION, DIARRHEA, DROPSY, FEVER, KILLED, NATURAL,
-                                          OLD_AGE, PARALYSIS, PNEUMONIA, SMALLPOX, SUDDEN_DEATH,
+from verso.ru.dsl.causes_of_death import (COLIC, CONSUMPTION, DIARRHEA, DROPSY, DYSENTERY, FEVER, KILLED,
+                                          NATURAL, OLD_AGE, PARALYSIS, PNEUMONIA, SMALLPOX, SUDDEN_DEATH,
                                           TYPHOID_FEVER, TYPHUS, WEAKNESS, WHOOPING_COUGH)
 from verso.ru.dsl.statuses import MESHCHANIN_DAUGHTER, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Журавкино 1914 — ЦГАРМ 57-8-87, ч. 3 «объ умершихъ», лл. 329об–342об (Photos «1914», pk 1236, кадры 47–60;
-# сканы Яндекса 340–353 д. 87). Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; ж33 (Елена Сандина)
-# внесена раньше и не тронута. Итоги мѣсяцевъ сходятся: м48, ж41 — всѣ номера на мѣстѣ. Лѣта стоятъ въ узкой
-# графѣ у корешка и видны не вездѣ; причины — на правой страницѣ.
+# ai: Журавкино 1914 — ЦГАРМ 57-8-87, ч. 3 «объ умершихъ», лл. 329об–342об (Photos «1914», pk 1236, кадры 47–60;
+# ai: сканы Яндекса 340–353 д. 87). Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; ж33 (Елена Сандина)
+# ai: внесена раньше и не тронута. Итоги мѣсяцевъ сходятся: м48, ж41 — всѣ номера на мѣстѣ. Лѣта стоятъ въ узкой
+# ai: графѣ у корешка и видны не вездѣ; причины — на правой страницѣ.
 
 zhuravkino_deaths_1914 = death_records(
     "ЦГАРМ", "57", "8", "87", "Журавкино", "Николаевская",
     1914,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(33, Gender.FEMALE, 6, 7,
+                       death(33, Gender.FEMALE, 6, 7, reviewed=False,
                              deceased=person("Елена", "Созонтова", last_name_orig="Сандина"), age=75,
                              cause_of_death=NATURAL),
                        ),
@@ -330,7 +330,7 @@ zhuravkino_deaths_1914 = death_records(
                        death(29, Gender.FEMALE, 28, 29, reviewed=False,
                              deceased=person("Антонина"), age="½",
                              relatives=[relative(person("Варлаамъ", "Евфимовъ", last_name_orig="Елисѣевъ", residence="Мордовская Поляна", comment="«крестьянинъ села Журавкина (Мордовскихъ Полянъ)»"), Relationship.FATHER)],
-                             cause_of_death="дизентерія",
+                             cause_of_death=DYSENTERY,
                              comment="«отъ дизентеріи»"),
                        death(30, Gender.FEMALE, 29, 30, reviewed=False,
                              deceased=person("Евфросинія"), age="2 мес",

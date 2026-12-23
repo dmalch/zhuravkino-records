@@ -94,9 +94,9 @@ census = census_records(
                     member(4, person("Саламанида"), CensusRole.WIFE, ref_member=3, age=33),
                     member(5, person("Федот", "Эммануилов"), CensusRole.SON, ref_member=3, age=15, comment="Эммануилов сын Федот"),
                     member(6, person("Павел", "Эммануилов"), CensusRole.SON, ref_member=3, age=12, comment="Эммануилов сын Павел"),
-                    # «1.» — «1» этого писаря с длинным флажком, как в «15» и «12» строками выше (прежде
-                    # читалось «7»). РС 1850 д. 1764 семья 14: «Емануила Григорьева 3-й сын Никита 1 → 17»;
-                    # крещён 09.09.1833 (МК 1833 № 27). Проверено 25.09.2026 (birth-claims).
+                    # ai: «1.» — «1» этого писаря с длинным флажком, как в «15» и «12» строками выше (прежде
+                    # ai: читалось «7»). РС 1850 д. 1764 семья 14: «Емануила Григорьева 3-й сын Никита 1 → 17»;
+                    # ai: крещён 09.09.1833 (МК 1833 № 27). Проверено 25.09.2026 (birth-claims).
                     member(7, person("Никита", "Эммануилов"), CensusRole.SON, ref_member=3, age=1, comment="Эммануилов сын Никита"),
                     member(8, person("Михайла", "Васильев"), CensusRole.NEPHEW, age=32, previous_age=14, parent_member=17),
                     member(9, person("Ульяна", "Родионова"), CensusRole.MOTHER, ref_member=8, age=53),

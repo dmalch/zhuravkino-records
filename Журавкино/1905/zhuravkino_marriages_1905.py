@@ -8,7 +8,7 @@ zhuravkino_marriages_1905 = marriage_records(
     1905,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(5, 24,
+                       marriage(5, 24, reviewed=False,
                                 groom=person("Семен", "Петров", last_name_orig="Шлепин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Феодосия", "Ермолаева", last_name_orig="Наумкина", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Карп", "Яковлев", last_name_orig="Сандин"),
@@ -17,7 +17,7 @@ zhuravkino_marriages_1905 = marriage_records(
                                 witness4=person("Иван", last_name_orig="Марков", comment="Отчество не указано в источнике")),
                        ),
           *marriage_month(Month.FEBRUARY,
-                       marriage(16, 16,
+                       marriage(16, 16, reviewed=False,
                                 groom=person("Георгий", "Игнатов", last_name_orig="Котаев", status=PEASANT_BOY), groom_age=21,
                                 bride=person("Акилина", "Маркова", last_name_orig="Барьмина", last_name_modern_orth="Бармина", status=PEASANT_GIRL),
                                 witness1=person("Онисим", "Гаврилов", last_name_orig="Котаев"),
@@ -26,9 +26,9 @@ zhuravkino_marriages_1905 = marriage_records(
                                 witness4=person("Сергей", "Яковлев", last_name_orig="Суряев", last_name_modern_orth="Сураев")),
                        ),
           ),
-        # Ч. 2 (бракосочетавшіеся), лл. 179об–188об, кадры 36–45 альбома «1905»; прочитано 02.11.2026, reviewed=False.
-    # Лѣта невѣсты — въ узкой графѣ у корешка, видны не всегда. У браковъ № 1–2 край листа оторванъ вмѣстѣ съ числомъ.
-    # Итоги по мѣсяцамъ сходятся: январь 13, февраль 7, іюль 1, сентябрь 1, октябрь 1, ноябрь 6 — всего 29.
+        # ai: Ч. 2 (бракосочетавшіеся), лл. 179об–188об, кадры 36–45 альбома «1905»; прочитано 02.11.2026, reviewed=False.
+    # ai: Лѣта невѣсты — въ узкой графѣ у корешка, видны не всегда. У браковъ № 1–2 край листа оторванъ вмѣстѣ съ числомъ.
+    # ai: Итоги по мѣсяцамъ сходятся: январь 13, февраль 7, іюль 1, сентябрь 1, октябрь 1, ноябрь 6 — всего 29.
     *page("179об",
           *marriage_month(Month.JANUARY,
                        marriage(1, None, reviewed=False,

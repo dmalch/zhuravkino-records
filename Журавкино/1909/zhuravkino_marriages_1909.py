@@ -8,21 +8,21 @@ zhuravkino_marriages_1909 = marriage_records(
     1909,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(11, 18,
+                       marriage(11, 18, reviewed=False,
                                 groom=person("Прохор", "Иванов", last_name_orig="Сандин", status=PEASANT_BOY), groom_age=19,
                                 bride=person("Агафья", "Панкратова", last_name_orig="Суряева", last_name_modern_orth="Сураева", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Феодот", last_name_orig="Логинов", comment="отчество не указано"),
                                 witness2=person("Петр", last_name_orig="Остапов", comment="отчество не указано"),
                                 witness3=person("Дмитрий", last_name_orig="Сандин", comment="отчество не указано"),
                                 witness4=person("Егор", last_name_orig="Чавкин", comment="отчество не указано")),
-                       marriage(12, 19,
+                       marriage(12, 19, reviewed=False,
                                 groom=person("Харалампий", "Ермолаев", last_name_orig="Наумкин", status=PEASANT_BOY), groom_age="17 лет 6 месяцев",
                                 bride=person("Елена", "Сергеева", last_name_orig="Болданкова", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Исай", last_name_orig="Наумкин", comment="отчество не указано"),
                                 witness2=person("Павел", "Ермолаев", last_name_orig="Наумкин"),
                                 witness3=person("Петр", "Никитин", last_name_orig="Шлепин"),
                                 witness4=person("Алексей", last_name_orig="Котаев", comment="отчество не указано")),
-                       marriage(20, 28,
+                       marriage(20, 28, reviewed=False,
                                 groom=person("Иван", "Петров", last_name_orig="Погодин", status=PEASANT_BOY), groom_age=20, groom_marriage_num=1,
                                 bride=person("Васса", "Петрова", last_name_orig="Абмашкина", status=PEASANT_GIRL), bride_age=20, bride_marriage_num=1,
                                 witness1=person("Алексей", last_name_orig="Кулков", last_name_modern_orth="Кульков", comment="отчество не указано"),
@@ -31,7 +31,7 @@ zhuravkino_marriages_1909 = marriage_records(
                                 witness4=person("Тимофей", last_name_orig="Суряев", last_name_modern_orth="Сураев", comment="отчество не указано")),
                        ),
           *marriage_month(Month.NOVEMBER,
-                       marriage(31, 2,
+                       marriage(31, 2, reviewed=False,
                                 groom=person("Косьма", "Иванов", last_name_orig="Абмашкин", status=PEASANT_BOY), groom_age=20,
                                 bride=person("Татьяна", "Григорьева", last_name_orig="Сандина", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Егор", last_name_orig="Барьмин", last_name_modern_orth="Бармин", comment="отчество не указано"),
@@ -40,9 +40,9 @@ zhuravkino_marriages_1909 = marriage_records(
                                 witness4=person("Яков", last_name_orig="Чудайкин", comment="отчество не указано")),
                        ),
           ),
-        # Ч. 2 (бракосочетавшіеся), лл. 107об–118об (кадры 43–55 альбома «1909»; кадръ 53 — повторъ 52), прочитано 02.11.2026 — reviewed=False.
-    # Итоги по книгѣ: январь 21, апрѣль 3, май 2, іюнь 1, іюль 1, августъ 1, октябрь 1; ноябрь — правыя страницы и итогъ не сняты.
-    # Номера выложенныхъ браковъ (№ 11, 12, 20, 31) ложатся въ пропуски моей нумераціи; ихъ содержаніе построчно не сверялось.
+        # ai: Ч. 2 (бракосочетавшіеся), лл. 107об–118об (кадры 43–55 альбома «1909»; кадръ 53 — повторъ 52), прочитано 02.11.2026 — reviewed=False.
+    # ai: Итоги по книгѣ: январь 21, апрѣль 3, май 2, іюнь 1, іюль 1, августъ 1, октябрь 1; ноябрь — правыя страницы и итогъ не сняты.
+    # ai: Номера выложенныхъ браковъ (№ 11, 12, 20, 31) ложатся въ пропуски моей нумераціи; ихъ содержаніе построчно не сверялось.
     *page("107об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 9, reviewed=False,

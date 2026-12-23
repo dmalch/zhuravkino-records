@@ -6,9 +6,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Relationship, marriage, marriag
 from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAIDEN,
                                    KAZENNYJ_PEASANT_MALE)
 
-# МК 1850, ЦГАРМ 57-1-425а, ч. 2 лл. 836об–841об (альбом Photos «1850 (ЦГАРМ 57-1-425а)», pk 1189, кадры 22–27).
-# Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-# 19 браков (январь 7, февраль 6, апрель 1, май 2, июнь 1, октябрь 1, ноябрь 1). Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+# ai: МК 1850, ЦГАРМ 57-1-425а, ч. 2 лл. 836об–841об (альбом Photos «1850 (ЦГАРМ 57-1-425а)», pk 1189, кадры 22–27).
+# ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+# ai: 19 браков (январь 7, февраль 6, апрель 1, май 2, июнь 1, октябрь 1, ноябрь 1). Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
 
 zhuravkino_marriages_1850 = marriage_records(
     "ЦГАРМ", "57", "1", "425а", "Журавкино", "Николаевская",

@@ -11,7 +11,7 @@ zhuravkino_marriages_1856 = marriage_records(
     1856,
     *page("176об",
           *marriage_month(Month.JANUARY,
-              marriage(3, 27,
+              marriage(3, 27, reviewed=False,
                        groom=person("Алексей", "Иванов", last_name_orig="Марков", status="домохозяин Потменского обхода"),
                        groom_marriage_num=2,
                        groom_age=45,
@@ -25,7 +25,7 @@ zhuravkino_marriages_1856 = marriage_records(
           ),
     *page("180об",
           *marriage_month(Month.NOVEMBER,
-              marriage(16, 4,
+              marriage(16, 4, reviewed=False,
                        groom=person("Зот", "Перфилов"),
                        groom_marriage_num=1,
                        bride=person("Ксения", "Федорова"),
@@ -33,7 +33,7 @@ zhuravkino_marriages_1856 = marriage_records(
                        witness2=person("Антон", "Михайлов"),
                        witness3=person("Антон", "Семенов"),
                        witness4=person("Ксенофонт", "Савельев")),
-              marriage(20, 11,
+              marriage(20, 11, reviewed=False,
                        groom=person("Яков", "Перфилов", last_name_orig="Сандин"),
                        groom_marriage_num=1,
                        bride=person("Евдокия", "Григорьева", residence="с. Анаево"),
@@ -43,8 +43,8 @@ zhuravkino_marriages_1856 = marriage_records(
                        witness4=person("Никифор", "Федоров")),
               ),
           ),
-    # Сплошной проход 1856 (ЦГАРМ 57-1-425а, кн. 34, лл. 176об–180об): браки, которых не было.
-    # reviewed=False: прочитано по сканам, не вычитано
+    # ai: Сплошной проход 1856 (ЦГАРМ 57-1-425а, кн. 34, лл. 176об–180об): браки, которых не было.
+    # ai: reviewed=False: прочитано по сканам, не вычитано
     *page("176об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 22, reviewed=False,

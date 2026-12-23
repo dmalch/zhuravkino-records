@@ -25,7 +25,7 @@ zhuravkino_births_1847 = birth_records(
     1847,
     *page("?",
       *birth_month(Month.MARCH,
-          birth(13, Gender.MALE, 27, 29,
+          birth(13, Gender.MALE, 27, 29, reviewed=False,
                 child=person("Иродион"),
                 father=person("Егор", "Семенов", last_name_orig="Тюжин"),
                 mother=person("Васса", "Петрова"),
@@ -33,7 +33,7 @@ zhuravkino_births_1847 = birth_records(
                 god_parent2=person("Матрена", "Семенова", last_name_orig="Тюжина")),
       ),
       *birth_month(Month.APRIL,
-          birth(18, Gender.MALE, 5, 8,
+          birth(18, Gender.MALE, 5, 8, reviewed=False,
                 child=person("Петр"),
                 father=person("Антон", "Семенов", last_name_orig="Сандин"),
                 mother=person("Настасья", "Григорьева"),
@@ -41,7 +41,7 @@ zhuravkino_births_1847 = birth_records(
                 god_parent2=person("Матрена", "Семенова", last_name_orig="Сандина")),
       ),
       *birth_month(Month.MAY,
-          birth(19, Gender.FEMALE, 10, 11,
+          birth(19, Gender.FEMALE, 10, 11, reviewed=False,
                 child=person("Гликерия"),
                 father=person("Петр", "Игнатиев", last_name_orig="Булаев"),
                 mother=person("Мавра", "Стефанова"),
@@ -49,7 +49,7 @@ zhuravkino_births_1847 = birth_records(
                 god_parent2=person("Варвара", "Яковлева", last_name_orig="Попова")),
       ),
       *birth_month(Month.OCTOBER,
-          birth(32, Gender.FEMALE, 8, 19,
+          birth(32, Gender.FEMALE, 8, 19, reviewed=False,
                 child=person("Праскева"),
                 father=person("Гавриил", "Стефанов", last_name_orig="Маркев", status=SOLDIER, comment="отпущенный по билету военному"),
                 mother=person("Евдокия", "Минова"),
@@ -57,10 +57,10 @@ zhuravkino_births_1847 = birth_records(
                 god_parent2=person("Татьяна", "Кондратьева", last_name_orig="Шумарина")),
       ),
     ),
-        # Сплошной проход 02.11.2026 (альбом Photos pk 1166, 38 кадров HEIC; кадр k = разворот (768+k)об–(769+k), по
-    # карандашной фолиации — кадр 19 = 788об–789): все остальные крещения книги, reviewed=False — ждут вычитки
-    # владельцем. Четыре записи выше не тронуты; в книге запись «Петръ Сандинъ» (выше в апреле, № 18) стоит в июне
-    # (л. 777об), «Праскева Маркеева» (ж32) — 8/12 октября. Итог книги: м40 ж42.
+        # ai: Сплошной проход 02.11.2026 (альбом Photos pk 1166, 38 кадров HEIC; кадр k = разворот (768+k)об–(769+k), по
+    # ai: карандашной фолиации — кадр 19 = 788об–789): все остальные крещения книги, reviewed=False — ждут вычитки
+    # ai: владельцем. Четыре записи выше не тронуты; в книге запись «Петръ Сандинъ» (выше в апреле, № 18) стоит в июне
+    # ai: (л. 777об), «Праскева Маркеева» (ж32) — 8/12 октября. Итог книги: м40 ж42.
     *page("770об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 1, 2, reviewed=False,
@@ -357,7 +357,8 @@ zhuravkino_births_1847 = birth_records(
                              father=person("Родіонъ", "Борисовъ", "Мамоновъ", status=SLEPTSOV_AI_PEASANT_MALE, comment="в записи «помещика Ефима Григорьевича Слепцова»"),
                              mother=person("Праскева", "Іонова", status=SLEPTSOV_AI_LEGAL_WIFE),
                              god_parent1=person("Василій", "Захаровъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"),
-                             god_parent2=person("Ксенія", "Іонова", "Рычкова", status=SLEPTSOV_AI_PEASANT_FEMALE)),
+                             god_parent2=person("Ксенія", "Іонова", "Рычкова", status=SLEPTSOV_AI_PEASANT_FEMALE),
+                             tag="июль"),
                        birth(22, Gender.FEMALE, 22, 27, reviewed=False,
                              child=person("Праскева"),
                              father=person("Авдѣй", "Ивановъ", "Баклановъ", status=SLEPTSOV_ED_PEASANT_MALE, residence="Авдалово"),
@@ -423,7 +424,8 @@ zhuravkino_births_1847 = birth_records(
                              father=person("Созонъ", "Константиновъ", "Кичаевъ"),
                              mother=person("Мавра", "Ѳеоктистова"),
                              god_parent1=person("Пименъ", "Гордѣевъ", "Сураевъ"),
-                             god_parent2=person("Ирина", "Ѳокиева", "Баландина")),
+                             god_parent2=person("Ирина", "Ѳокиева", "Баландина"),
+                             tag="авг"),
                        birth(27, Gender.FEMALE, 21, 24, reviewed=False,
                              child=person("Васса"),
                              father=person("Константинъ", "Перфильевъ", "Челамѣевъ"),

@@ -2,44 +2,44 @@ from verso.ru.dsl import (Month, RecordDefaults, marriage, marriage_month, marri
                           person)
 from verso.ru.dsl.statuses import PEASANT_BOY, PEASANT_FEMALE, PEASANT_GIRL, PEASANT_MALE
 
-# Журавкино 1915 — ЦГАРМ 57-4-1244, ч. 2 «о бракосочетавшихся», лл. 80об–89об (альбомъ Photos «1915»,
-# pk 1221, файлы 81–90; файлъ N = разворотъ (N−1)об + N). Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; семь записей
-# page("?") внесены раньше и не тронуты (№ 2, 5, 7, 9, 15, 21, 24). Итоги по мѣсяцамъ сходятся:
-# январь 17, мартъ 1, сентябрь 1, ноябрь 9 — 28 браковъ.
-# ⚠ Прежняя запись № 9 (Флоръ Ивановъ Деняпкинъ съ Евдокіей Филипповой Тишкиной, 15 января) —
-# это № 9 книги 1914 г. (57-8-87 л. 319об, тамъ она тоже внесена), въ книгѣ 1915 г. № 9 — бракъ
-# Семена Кириллова Булдыжонова съ Мариной Егоровой Кульковой, 16 января. Прежняя запись не тронута.
-# Поручители: первые двое — со стороны жениха, вторые — невѣсты.
-# Второй экземпляръ — ЦГАРМ 57-8-87 (сканы Яндекса 389–416): 07.11.2026 по нему сверены сомнительныя
-# мѣста; расхожденія исправлены и помѣчены «по 2-му экз. 57-8-87 (сканъ N)».
+# ai: Журавкино 1915 — ЦГАРМ 57-4-1244, ч. 2 «о бракосочетавшихся», лл. 80об–89об (альбомъ Photos «1915»,
+# ai: pk 1221, файлы 81–90; файлъ N = разворотъ (N−1)об + N). Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; семь записей
+# ai: page("?") внесены раньше и не тронуты (№ 2, 5, 7, 9, 15, 21, 24). Итоги по мѣсяцамъ сходятся:
+# ai: январь 17, мартъ 1, сентябрь 1, ноябрь 9 — 28 браковъ.
+# ai: ⚠ Прежняя запись № 9 (Флоръ Ивановъ Деняпкинъ съ Евдокіей Филипповой Тишкиной, 15 января) —
+# ai: это № 9 книги 1914 г. (57-8-87 л. 319об, тамъ она тоже внесена), въ книгѣ 1915 г. № 9 — бракъ
+# ai: Семена Кириллова Булдыжонова съ Мариной Егоровой Кульковой, 16 января. Прежняя запись не тронута.
+# ai: Поручители: первые двое — со стороны жениха, вторые — невѣсты.
+# ai: Второй экземпляръ — ЦГАРМ 57-8-87 (сканы Яндекса 389–416): 07.11.2026 по нему сверены сомнительныя
+# ai: мѣста; расхожденія исправлены и помѣчены «по 2-му экз. 57-8-87 (сканъ N)».
 
 zhuravkino_marriages_1915 = marriage_records(
     "ЦГАРМ", "57", "4", "1244", "Журавкино", "Николаевская",
     1915,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(2, 12,
+                       marriage(2, 12, reviewed=False,
                                 groom=person("Филипп", "Григорьев", last_name_orig="Сандин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Матрена", "Иоакимова", last_name_orig="Пятрина", status=PEASANT_GIRL), bride_age="19 лет 10 мес",
                                 witness1=person("Феодор", "Яковлев", last_name_orig="Шипин"),
                                 witness2=person("Иван", "Григорьев", last_name_orig="Сандин"),
                                 witness3=person("Николай", "Филиппов", last_name_orig="Тишкин"),
                                 witness4=person("Антон", "Филиппов", last_name_orig="Пятрин")),
-                       marriage(5, 16,
+                       marriage(5, 16, reviewed=False,
                                 groom=person("Феодор", "Гаврилов", last_name_orig="Семаков", status=PEASANT_BOY), groom_age="18 лет 3 мес",
                                 bride=person("Пелагея", "Костмина", last_name_orig="Дюдяева", status=PEASANT_GIRL), bride_age="18 лет 3 мес",
                                 witness1=person("Георгий", "Никитин", last_name_orig="Семаков"),
                                 witness2=person("Иван", "Павлов", last_name_orig="Семаков"),
                                 witness3=person("Петр", "Васильев", last_name_orig="Сураев"),
                                 witness4=person("Епифан", "?", last_name_orig="Тюжин", comment="отчество не указано")),
-                       marriage(7, 16,
+                       marriage(7, 16, reviewed=False,
                                 groom=person("Василий", "Феодотов", last_name_orig="Агафонов", status=PEASANT_BOY), groom_age=19,
                                 bride=person("Евфросиния", "Васильева", last_name_orig="Шерова", status=PEASANT_GIRL), bride_age="19 лет 5 мес",
                                 witness1=person("Петр", "Марков", last_name_orig="Купцев"),
                                 witness2=person("Иван", "Иванов", last_name_orig="Сандин"),
                                 witness3=person("Ефим", "Никифоров", last_name_orig="Букин"),
                                 witness4=person("Василий", "Петров", last_name_orig="Купцев")),
-                       marriage(9, 15,
+                       marriage(9, 15, reviewed=False,
                                 groom=person("Флор", "Иванов", last_name_orig="Деняпкин", status=PEASANT_BOY), groom_age="18 лет 6 мес",
                                 bride=person("Евдокия", "Филиппова", last_name_orig="Тишкина", status=PEASANT_GIRL), bride_age=21,
                                 witness1=person("Моисей", "Димитриев", last_name_orig="Деняпкин"),
@@ -47,7 +47,7 @@ zhuravkino_marriages_1915 = marriage_records(
                                 witness3=person("Алексей", "Гаврилов", last_name_orig="Марков"),
                                 witness4=person("Прокопий", last_name_orig="Цыбин", comment="Отчество не указано в источнике"),
                                 comment="Запись помечена как требующая проверки в источнике ⏳"),
-                       marriage(15, 19,
+                       marriage(15, 19, reviewed=False,
                                 groom=person("Тимофей", "Николаев", last_name_orig="Шумбасов", status=PEASANT_BOY), groom_age="18 лет 6 мес",
                                 bride=person("Мария", "Косьмина", last_name_orig="Тюжина", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Игнат", "?", last_name_orig="Шумбасов", comment="отчество не указано"),
@@ -56,14 +56,14 @@ zhuravkino_marriages_1915 = marriage_records(
                                 witness4=person("Косьма", "?", last_name_orig="Феодулов", comment="отчество не указано")),
           ),
           *marriage_month(Month.NOVEMBER,
-              marriage(21, 8,
+              marriage(21, 8, reviewed=False,
                                groom=person("Филипп", "Петров", last_name_orig="Чудайкин"), groom_age=23, groom_marriage_num=2,
                                bride=person("Васса", "Онисимова", last_name_orig="Котаева", status=PEASANT_GIRL), bride_age=21, bride_marriage_num=1,
                                witness1=person("Тимофей", "Васильев", last_name_orig="Чудайкин"),
                                witness2=person("Михаил", "Иванов", last_name_orig="Татаров"),
                                witness3=person("Михаил", "Феодоров", last_name_orig="Чудайкин"),
                                witness4=person("Николай", "Васильев", last_name_orig="Шеров")),
-                      marriage(24, 11,
+                      marriage(24, 11, reviewed=False,
                                groom=person("Петр", "Васильев", last_name_orig="Сураев", status=PEASANT_BOY), groom_age=18,
                                bride=person("Акилина", "Иванова", last_name_orig="Котаева", status=PEASANT_GIRL), bride_age=18,
                                witness1=person("Феодор", "Павлов", last_name_orig="Семкин"),
@@ -127,7 +127,8 @@ zhuravkino_marriages_1915 = marriage_records(
                              witness2=person("Ѳеодоръ", "Егоровъ", last_name_orig="Булдыжоновъ"),
                              witness3=person("Василій", "Ивановъ", last_name_orig="Татаровъ"),
                              witness4=person("Михаилъ", last_name_orig="Самогорскій", comment="фамилия читается неуверенно"),
-                             comment="⚠ въ DSL подъ № 9 этого года уже стоитъ бракъ Флора Иванова Деняпкина 15 января — это № 9 книги 1914 г. (57-8-87 л. 319об), попавшій сюда; въ книгѣ 1915 г. № 9 — этотъ"),
+                             comment="⚠ въ DSL подъ № 9 этого года уже стоитъ бракъ Флора Иванова Деняпкина 15 января — это № 9 книги 1914 г. (57-8-87 л. 319об), попавшій сюда; въ книгѣ 1915 г. № 9 — этотъ",
+                             tag="b"),
                        ),
           ),
     *page("83об",

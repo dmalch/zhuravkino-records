@@ -17,15 +17,15 @@ zhuravkino_deaths_1853 = death_records(
     1853,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(22, Gender.MALE, 23, 24,
+                       death(22, Gender.MALE, 23, 24, reviewed=False,
                              deceased=person("Андрей", status=KAZENNYJ_PEASANT_SON), age=None,
                              relatives=[relative(person("Евтихий", "Степанов", last_name_orig="Маркеев"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-        # Сплошной проход 01.11.2026 (reviewed=False): ч. 3 по копии ЦГАРМ 57-1-425а кн. 45, лл. 487об–495об
-    # (альбом «1853», кадры 27–35). Нумерация в книге раздельная по полу; итого м28, ж22.
-    # Выше выложенная м22 (Андрей Маркеевъ, 23.08) в книге стоит с возрастом «10 дней»(?).
+        # ai: Сплошной проход 01.11.2026 (reviewed=False): ч. 3 по копии ЦГАРМ 57-1-425а кн. 45, лл. 487об–495об
+    # ai: (альбом «1853», кадры 27–35). Нумерация в книге раздельная по полу; итого м28, ж22.
+    # ai: Выше выложенная м22 (Андрей Маркеевъ, 23.08) в книге стоит с возрастом «10 дней»(?).
     *page("487об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 16, 17, reviewed=False,

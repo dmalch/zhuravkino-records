@@ -33,11 +33,11 @@ zhuravkino_marriages_1833 = marriage_records(
                                    witness4=person("Федосья", "Сергеева")),
                           ),
           ),
-    # л. 798об (скан Яндекс.Архива 837, докачан 20.10.2026): браки №4–6, правая страница (л. 799) чистая.
-    # №4 без своего заголовка месяца — под апрелем №3, тот же день
+    # ai: л. 798об (скан Яндекс.Архива 837, докачан 20.10.2026): браки №4–6, правая страница (л. 799) чистая.
+    # ai: №4 без своего заголовка месяца — под апрелем №3, тот же день
     *page("798об", reviewed=False,
           *marriage_month(Month.APRIL,
-                          # ср. 1835 рожд.: Иван Алексеевич Вилков (Авдалово, крестьянин Л. А. Слепцовой) и Агафья Петровна
+                          # ai: ср. 1835 рожд.: Иван Алексеевич Вилков (Авдалово, крестьянин Л. А. Слепцовой) и Агафья Петровна
                           marriage(4, 9,
                                    groom=person("Иванъ", "Алексѣевъ", residence="Авдалово", status=SLEPTSOV_AT_PEASANT_MALE), groom_marriage_num=1,
                                    bride=person("Агафья", "Петрова", residence="Авдалово", status=SLEPTSOV_AT_PEASANT_DAUGHTER),
@@ -46,7 +46,7 @@ zhuravkino_marriages_1833 = marriage_records(
                                    witness4=person("Наталья", "Терентьева", residence="Авдалово", status=SLEPTSOV_AT_PEASANT_FEMALE)),
                           ),
           *marriage_month(Month.AUGUST,
-                          # жених вдов: первая жена Агрипина Григорьевна (брак 1829 №1); Ѳедосья Ѳокина — мать его детей 1836
+                          # ai: жених вдов: первая жена Агрипина Григорьевна (брак 1829 №1); Ѳедосья Ѳокина — мать его детей 1836
                           marriage(5, 27,
                                    groom=person("Спиридонъ", "Петровъ"), groom_marriage_num=2,
                                    bride=person("Ѳедосья", "Ѳокина", status=YASAK_PEASANT_MAIDEN),

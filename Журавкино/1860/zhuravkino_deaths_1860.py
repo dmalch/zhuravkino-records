@@ -20,14 +20,14 @@ zhuravkino_deaths_1860 = death_records(
     1860,
     *page("?",
           *death_month(Month.JUNE,
-                       death(14, Gender.FEMALE, 15, 17,
+                       death(14, Gender.FEMALE, 15, 17, reviewed=False,
                              deceased=person("Ирина", status=KAZENNYJ_PEASANT_DAUGHTER), age=1,
                              relatives=[relative(person("Антон", "Семенов", last_name_orig="Тюжин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-        # Сплошное чтение МК 1860 (ЦГАРМ 57-6-441), ч. 3, лл. 155об–163об: все записи, кроме выложенной ж14.
-    # reviewed=False: прочитано 02.11.2026 по сканам альбома «1860», не вычитано.
+        # ai: Сплошное чтение МК 1860 (ЦГАРМ 57-6-441), ч. 3, лл. 155об–163об: все записи, кроме выложенной ж14.
+    # ai: reviewed=False: прочитано 02.11.2026 по сканам альбома «1860», не вычитано.
     *page("155об",
           *death_month(Month.JANUARY,
                        death(1, Gender.MALE, 1, 2, reviewed=False,

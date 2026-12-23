@@ -2,47 +2,47 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, marriage, marriage_mont
                           page, person)
 from verso.ru.dsl.statuses import PEASANT_BOY, PEASANT_FEMALE, PEASANT_GIRL, PEASANT_MALE
 
-# Журавкино 1914 — ЦГАРМ 57-8-87, ч. 2 «о бракосочетавшихся», лл. 317об–325об (Photos «1914», pk 1236,
-# кадры 38–46; читано по сканамъ Яндекса 328–336 д. 87).
-# Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; семь записей page("?") внесены раньше и не
-# тронуты (№ 2, 6, 8, 11, 15, 23, 25). Итоги по мѣсяцамъ сходятся: январь 20, февраль 3, апрѣль 2,
-# май 1, октябрь 1, ноябрь 5 — 32 брака. Лѣта невѣсты стоятъ у корешка и видны не вездѣ.
-# Поручители: первые двое — со стороны жениха, вторые — невѣсты.
+# ai: Журавкино 1914 — ЦГАРМ 57-8-87, ч. 2 «о бракосочетавшихся», лл. 317об–325об (Photos «1914», pk 1236,
+# ai: кадры 38–46; читано по сканамъ Яндекса 328–336 д. 87).
+# ai: Прочитано 06.11.2026 сплошь, новыя записи reviewed=False; семь записей page("?") внесены раньше и не
+# ai: тронуты (№ 2, 6, 8, 11, 15, 23, 25). Итоги по мѣсяцамъ сходятся: январь 20, февраль 3, апрѣль 2,
+# ai: май 1, октябрь 1, ноябрь 5 — 32 брака. Лѣта невѣсты стоятъ у корешка и видны не вездѣ.
+# ai: Поручители: первые двое — со стороны жениха, вторые — невѣсты.
 
 zhuravkino_marriages_1914 = marriage_records(
     "ЦГАРМ", "57", "8", "87", "Журавкино", "Николаевская",
     1914,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(2, 10,
+                       marriage(2, 10, reviewed=False,
                                 groom=person("Сергей", "Васильев", last_name_orig="Сандин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Акилина", "Феодорова", last_name_orig="Шерова", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Феодор", "Павлов", last_name_orig="Сандин"),
                                 witness2=person("Георгий", "Павлов", last_name_orig="Сандин"),
                                 witness3=person("Михаил", "Иванов", last_name_orig="Татаров"),
                                 witness4=person("Феодор", "Иванов", last_name_orig="Атаев")),
-                       marriage(6, 13,
+                       marriage(6, 13, reviewed=False,
                                 groom=person("Алексей", "Игнатов", last_name_orig="Болтанков", status=PEASANT_BOY), groom_age="18 лет 6 месяцев",
                                 bride=person("Параскева", "Аггеева", last_name_orig="Никулкина", status=PEASANT_GIRL),
                                 witness1=person("Петр", "Яковлев", last_name_orig="Сандин"),
                                 witness2=person("Евдоким", "Сергеев", last_name_orig="Тюжин"),
                                 witness3=person("Сергей", "Иванов", last_name_orig="Болтанков"),
                                 witness4=person("Прокопий", "?", last_name_orig="Цыбин", comment="отчество не указано")),
-                       marriage(8, 15,
+                       marriage(8, 15, reviewed=False,
                                 groom=person("Феодот", "Яковлев", last_name_orig="Шумбасов", status=PEASANT_BOY), groom_age=19,
                                 bride=person("Евдокия", "Егорова", last_name_orig="Шипина", status=PEASANT_GIRL), bride_age="19 лет 6 месяцев",
                                 witness1=person("Иван", "Онисимов", last_name_orig="Филатов"),
                                 witness2=person("Иуда", "Фролов", comment="отчество не указано"),
                                 witness3=person("Иосиф", "Прокопьев", last_name_orig="Сандин"),
                                 witness4=person("Матвей", "Логинов", last_name_orig="Созонкин")),
-                       marriage(11, 17,
+                       marriage(11, 17, reviewed=False,
                                 groom=person("Леонтий", "Епифанов", last_name_orig="Тюжин", status=PEASANT_BOY), groom_age="18 лет 6 месяцев",
                                 bride=person("Дарья", "Гаврилова", last_name_orig="Сямакина", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Егор", "?", last_name_orig="Барьмин", last_name_modern_orth="Бармин", comment="отчество не указано"),
                                 witness2=person("Степан", "Димитриев", last_name_orig="Чудайкин"),
                                 witness3=person("Максим", "Гордеев", last_name_orig="Гордеев"),
                                 witness4=person("Антон", "Захаров", last_name_orig="Тарасов")),
-                       marriage(15, 19,
+                       marriage(15, 19, reviewed=False,
                                 groom=person("Афанасий", "Феодоров", last_name_orig="Майоров", status=PEASANT_BOY), groom_age=20,
                                 bride=person("Ксения", "Никифорова", last_name_orig="Мациалова", status=PEASANT_GIRL), bride_age=17,
                                 witness1=person("Онисим", "Гаврилов", last_name_orig="Марков"),
@@ -51,7 +51,7 @@ zhuravkino_marriages_1914 = marriage_records(
                                 witness4=person("Алексей", last_name_orig="Куликов", comment="отчество не указано")),
                        ),
           *marriage_month(Month.FEBRUARY,
-                       marriage(23, 15,
+                       marriage(23, 15, reviewed=False,
                                 groom=person("Степан", "Тимофеев", last_name_orig="Семашев", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Екатерина", "Андреева", last_name_orig="Зуйкова", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Григорий", "Мефодьев", last_name_orig="Якушкин"),
@@ -60,7 +60,7 @@ zhuravkino_marriages_1914 = marriage_records(
                                 witness4=person("Феодор", "?", last_name_orig="Якушкин", comment="отчество не указано")),
                        ),
           *marriage_month(Month.APRIL,
-                       marriage(25, 27,
+                       marriage(25, 27, reviewed=False,
                                 groom=person("Николай", "Михайлов", last_name_orig="Бычков", status=PEASANT_BOY), groom_age=25,
                                 bride=person("София", "Михайлова", last_name_orig="Феодулова", status=PEASANT_GIRL), bride_age=19,
                                 witness1=person("Никита", "?", last_name_orig="Кульков", comment="отчество не указано"),

@@ -17,13 +17,13 @@ zhuravkino_deaths_1849 = death_records(
     1849,
     *page("?",
       *death_month(Month.JULY,
-          death(14, Gender.MALE, 4, 5,
+          death(14, Gender.MALE, 4, 5, reviewed=False,
                 deceased=person("Трифилий", status=KAZENNYJ_PEASANT_SON), age=5,
                 relatives=[relative(person("Перфил", "Прокопьев", last_name_orig="Сандин"), Relationship.FATHER)],
                 cause_of_death=SMALLPOX),
       ),
     ),
-        # Сплошной проход 02.11.2026: остальные записи ч. 3 (лл. 279об–285об, кадры 26–32), reviewed=False
+        # ai: Сплошной проход 02.11.2026: остальные записи ч. 3 (лл. 279об–285об, кадры 26–32), reviewed=False
     *page("279об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 1, 2, reviewed=False,

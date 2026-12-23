@@ -220,7 +220,7 @@ zhuravkino_births_1841 = birth_records(
                              child=person("Сидоръ"),
                              father=person("Матвѣй", "Матвѣевъ", status=SLEPTSOV_AI_PEASANT_MALE),
                              mother=person("Елена", "Барисова", status=SLEPTSOV_AI_LEGAL_WIFE),
-                             god_parent1=person("Екатерина", "Иванова", "Митрошина", status=SLEPTSOV_GG_PEASANT_DAUGHTER)),
+                             god_parent1=person("Екатерина", "Иванова", "Митрошина", status=SLEPTSOV_GG_PEASANT_DAUGHTER, gender=Gender.FEMALE)),
                        birth(15, Gender.MALE, 14, 18,
                              child=person("Алексѣй"),
                              father=person("Романъ", "Ильинъ", "Безпаловъ"),

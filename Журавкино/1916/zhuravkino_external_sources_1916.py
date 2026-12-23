@@ -2,8 +2,8 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED, SINGLE
 
-# WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
-# and the familio.org gwarmil catalog — Журавкино natives, event year 1916.
+# ai: WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
+# ai: and the familio.org gwarmil catalog — Журавкино natives, event year 1916.
 zhuravkino_external_sources_1916 = external_source_records(
     "Журавкино",
     wwi_record(
@@ -21,7 +21,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 912, Списки потерь солдат 1 Заамурского пограничного конного полка, 2 Заамурского пограничного конного полка, 3 Заамурского пограничного конного полка, 4 Заамурского пограничного конного полка, 5 Заамурского пограничного конного полка, 6 Заамурского погранично",
         scan_file="scans/donesenie14534471.jpg",
-        comment="отряд ВЗС",
+        comment="отряд ВЗС", reviewed=False,
     ),
     wwi_record(
         person("Петръ", "Михайловъ", "Астаповъ", residence="Журавкино"),
@@ -36,7 +36,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 152-А",
-        scan_file="scans/gospital157662.jpg",
+        scan_file="scans/gospital157662.jpg", reviewed=False,
     ),
     wwi_record(
         person("Василій", "Алексѣевичъ", "Баландинъ", residence="Журавкино"),
@@ -51,7 +51,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 187-Б",
-        scan_file="scans/gospital2910.jpg",
+        scan_file="scans/gospital2910.jpg", reviewed=False,
     ),
     wwi_record(
         person("Александръ", "Михайловъ", "Гордѣевъ", residence="Журавкино", occupation="кузнец"),
@@ -69,7 +69,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 815-Г",
         scan_file="scans/gospital741955.jpg",
-        comment="грамотный",
+        comment="грамотный", reviewed=False,
     ),
     wwi_record(
         person("Петръ", "Исаевичъ", "Агафоновъ", residence="Журавкино", occupation="хлебопашец"),
@@ -87,7 +87,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 77-А",
         scan_file="scans/gospital234042.jpg",
-        comment="грамотный",
+        comment="грамотный", reviewed=False,
     ),
     wwi_record(
         person("Василий", "Феодотовъ", "Агафоновъ", residence="Журавкино"),
@@ -100,7 +100,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 77-А",
-        scan_file="scans/gospital231352.jpg",
+        scan_file="scans/gospital231352.jpg", reviewed=False,
     ),
     wwi_record(
         person("Григорій", "Сергѣевъ", "Болтанковъ", residence="Журавкино"),
@@ -118,7 +118,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 190-Б",
         scan_file="scans/gospital4814.jpg",
-        comment="грамотен",
+        comment="грамотен", reviewed=False,
     ),
     wwi_record(
         person("Власъ", "Алексѣевъ", "Баландинъ", residence="Журавкино"),
@@ -132,7 +132,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 187-Б",
-        scan_file="scans/gospital115.jpg",
+        scan_file="scans/gospital115.jpg", reviewed=False,
     ),
     wwi_record(
         person("Константинъ", last_name_orig="Невѣшкинъ", residence="Журавкино"),
@@ -145,7 +145,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 2396-Н",
-        scan_file="scans/gospital22586810.jpg",
+        scan_file="scans/gospital22586810.jpg", reviewed=False,
     ),
     wwi_record(
         person("Степанъ", "Тимофеевичъ", "Симощевъ", residence="Журавкино", occupation="земледелец"),
@@ -161,7 +161,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3122-С",
-        scan_file="scans/gospital23209474.jpg",
+        scan_file="scans/gospital23209474.jpg", reviewed=False,
     ),
     wwi_record(
         person("Иванъ", "Дмитріевъ", "Деняпкинъ", residence="Журавкино"),
@@ -177,7 +177,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 930-Д",
-        scan_file="scans/gospital1097655.jpg",
+        scan_file="scans/gospital1097655.jpg", reviewed=False,
     ),
     wwi_record(
         person("Степанъ", "Васильевичъ", "Баландинъ", residence="Журавкино"),
@@ -190,7 +190,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 187-Б",
-        scan_file="scans/gospital2671.jpg",
+        scan_file="scans/gospital2671.jpg", reviewed=False,
     ),
     wwi_record(
         person("Павелъ", "Тимофѣевъ", "Чудайкинъ", residence="Журавкино"),
@@ -205,7 +205,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3819-Ч",
-        scan_file="scans/gospital21069485.jpg",
+        scan_file="scans/gospital21069485.jpg", reviewed=False,
     ),
     wwi_record(
         person("Леонтій", "Епифановичъ", "Тюжинъ", residence="Журавкино"),
@@ -218,7 +218,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3497-Т",
-        scan_file="scans/gospital2003829.jpg",
+        scan_file="scans/gospital2003829.jpg", reviewed=False,
     ),
     wwi_record(
         person("Василій", "Алексѣевичъ", "Баландинъ", residence="Журавкино"),
@@ -235,7 +235,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 797, Списки потерь солдат 40 Сибирского стрелкового полка",
         scan_file="scans/donesenie12688548.jpg",
-        comment="лазарет 10 Сибирской стрелковой дивизии, 43 отряд Красного Креста",
+        comment="лазарет 10 Сибирской стрелковой дивизии, 43 отряд Красного Креста", reviewed=False,
     ),
     wwi_record(
         person("Иванъ", "Афонасьевъ", "Орловъ", residence="Журавкино"),
@@ -251,7 +251,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         fund="Ф. 16196, Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью или за ранами, а также пропавших без вести воинских чинах, действующих против неприятельских армий (1914 - 1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 456, Списки потерь солдат 270 пехотного Гатчинского полка",
-        scan_file="scans/donesenie13301713.jpg",
+        scan_file="scans/donesenie13301713.jpg", reviewed=False,
     ),
     wwi_record(
         person("Антонъ", "Захаровъ", "Тарасовъъ", residence="Журавкино"),
@@ -268,7 +268,7 @@ zhuravkino_external_sources_1916 = external_source_records(
         fund="Ф. 16196, Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью или за ранами, а также пропавших без вести воинских чинах, действующих против неприятельских армий (1914 - 1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 319, Именные списки потерь солдат 162 пехотного Ахалцыхского полка",
-        scan_file="scans/donesenie13809077.jpg",
+        scan_file="scans/donesenie13809077.jpg", reviewed=False,
     ),
     wwi_record(
         person("Василій", "Семеновъ", "Козловъ", residence="Журавкино"),
@@ -284,6 +284,6 @@ zhuravkino_external_sources_1916 = external_source_records(
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 584, Списки потерь солдат 446 пехотного Цнинского полка, 144 пехотного Каширского полка",
         scan_file="scans/donesenie14779839.jpg",
-        comment="пер. отряд 112 пехотной дивизии",
+        comment="пер. отряд 112 пехотной дивизии", reviewed=False,
     ),
 )

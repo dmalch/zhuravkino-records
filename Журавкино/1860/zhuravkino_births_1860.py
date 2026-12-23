@@ -23,7 +23,7 @@ zhuravkino_births_1860 = birth_records(
     1860,
     *page("?",
           *birth_month(Month.JULY,
-                       birth(33, Gender.FEMALE, 15, 17,
+                       birth(33, Gender.FEMALE, 15, 17, reviewed=False,
                              child=person("Марья"),
                              father=person("Михаил", "Григорьев", last_name_orig="Козлов"),
                              mother=person("Марфа", "Васильева"),
@@ -31,8 +31,8 @@ zhuravkino_births_1860 = birth_records(
                              god_parent2=person("Праскева", "Антонова", last_name_orig="Тюжина", comment="Отчество в документе в современной форме: Антоновна")),
                        ),
           ),
-        # Сплошное чтение МК 1860 (ЦГАРМ 57-6-441), ч. 1, лл. 128об–148об: все записи, кроме выложенной ж33.
-    # reviewed=False: прочитано 02.11.2026 по сканам альбома «1860», не вычитано.
+        # ai: Сплошное чтение МК 1860 (ЦГАРМ 57-6-441), ч. 1, лл. 128об–148об: все записи, кроме выложенной ж33.
+    # ai: reviewed=False: прочитано 02.11.2026 по сканам альбома «1860», не вычитано.
     *page("128об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 1, 1, reviewed=False,

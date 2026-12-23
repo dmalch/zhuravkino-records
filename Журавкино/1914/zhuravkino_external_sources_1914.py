@@ -2,8 +2,8 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
-# and the familio.org gwarmil catalog — Журавкино natives, event year 1914.
+# ai: WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
+# ai: and the familio.org gwarmil catalog — Журавкино natives, event year 1914.
 zhuravkino_external_sources_1914 = external_source_records(
     "Журавкино",
     wwi_record(
@@ -19,7 +19,7 @@ zhuravkino_external_sources_1914 = external_source_records(
         inventory="Оп. 3, Военно-походная канцелярия при Императорской главной квартире. 1883-1917 гг.",
         case="Д. 1907, Списки солдат, награжденных Георгиевскими крестами и медалями в период 1 Мировой войны",
         scan_file="scans/nagrazhdenie35140203.jpg",
-        date=EventDate(1915, Month.AUGUST, 31),
+        date=EventDate(1915, Month.AUGUST, 31), reviewed=False,
     ),
     wwi_record(
         person("Давидъ", "Евдокимовъ", "Казинъ", residence="Журавкино"),
@@ -33,7 +33,7 @@ zhuravkino_external_sources_1914 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 1363-К",
         scan_file="scans/gospital2044947.jpg",
-        comment="5 окт 1915 эвакуирован в лазарет при д. Военного Министра г. Петроград, Ковенский пер. 17",
+        comment="5 окт 1915 эвакуирован в лазарет при д. Военного Министра г. Петроград, Ковенский пер. 17", reviewed=False,
     ),
     wwi_record(
         person("Иванъ", "Семеновъ", "Чепаевъ", residence="Журавкино"),
@@ -45,7 +45,7 @@ zhuravkino_external_sources_1914 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (пленные)",
         archive_location="Шкаф без номера, ящик 5922-У",
         scan_file="scans/plen30154410.jpg",
-        comment="номер 820; 11/193",
+        comment="номер 820; 11/193", reviewed=False,
     ),
     wwi_record(
         person("Иванъ", "Васильевъ", "Шаровъ", residence="Журавкино"),
@@ -59,7 +59,7 @@ zhuravkino_external_sources_1914 = external_source_records(
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3902-Ш",
         scan_file="scans/gospital20174427.jpg",
-        comment="выбыл в отпуск; ув. на зсп. через Калужск. У. В. Нка",
+        comment="выбыл в отпуск; ув. на зсп. через Калужск. У. В. Нка", reviewed=False,
     ),
     wwi_record(
         person("Александръ", last_name_orig="Козин-Сазоновъ", residence="Журавкино"),
@@ -75,6 +75,6 @@ zhuravkino_external_sources_1914 = external_source_records(
         fund="Ф. 16196, Особое делопроизводство по сбору и регистрации сведений о выбывших за смертью или за ранами, а также пропавших без вести воинских чинах, действующих против неприятельских армий (1914 - 1918)",
         inventory="Оп. 1, Именные списки потерь солдат и офицеров 1 мировой войны 1914-1918 гг. (по полкам и бригадам)",
         case="Д. 756, Списки потерь солдат 10 Сибирского стрелкового полка",
-        scan_file="scans/donesenie14561033.jpg",
+        scan_file="scans/donesenie14561033.jpg", reviewed=False,
     ),
 )

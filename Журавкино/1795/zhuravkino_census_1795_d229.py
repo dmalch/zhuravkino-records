@@ -446,8 +446,8 @@ census = census_records(
                            comment="взята вдовой из той же округи села Матвеевский Майдан будницкая"),
                     member(33, person("Михаила", "Кузьмин"), CensusRole.SON, ref_member=20,
                            age=10,
-                           # b.~1785 — сын 1-й жены Василисы Леонтьевой (м31, умерла
-                           # 1787), не 2-й жены Авдотьи. Иначе в оба род. союза.
+                           # ai: b.~1785 — сын 1-й жены Василисы Леонтьевой (м31, умерла
+                           # ai: 1787), не 2-й жены Авдотьи. Иначе в оба род. союза.
                            secondary_role=CensusRole.SON, secondary_ref_member=31),
                     member(34, person("Агафья", "Федорова"), CensusRole.WIFE,
                            ref_member=21,
@@ -624,8 +624,8 @@ census = census_records(
                     member(9, person("Василиса"), CensusRole.DAUGHTER, ref_member=2, age=17, previous_age=4),
                     member(10, person("Аксинья", "Ильина"), CensusRole.WIFE, ref_member=4, age=30, comment="взята в том же селе, ясачная"),
                     member(11, person("Гаврила"), CensusRole.SON, ref_member=4, age=12),
-                    # Без birth_year: 1781 внесла миграция 58fad432a из расчётного столбца CSV (1782 − 1.5 —
-                    # от года ПРОШЛОЙ ревизии); родился после неё — крещён 20.06.1794 (МК 1794 № 7).
+                    # ai: Без birth_year: 1781 внесла миграция 58fad432a из расчётного столбца CSV (1782 − 1.5 —
+                    # ai: от года ПРОШЛОЙ ревизии); родился после неё — крещён 20.06.1794 (МК 1794 № 7).
                     member(12, person("Мефодий"), CensusRole.SON, ref_member=4, age="1.5"),
                     member(13, person("Анисья"), CensusRole.DAUGHTER, ref_member=4, age=3),
                     member(14, person("Малания", "Масеева"), CensusRole.WIFE, ref_member=5,
@@ -1114,15 +1114,15 @@ census = census_records(
                     member(1, person("Гаврила", "Иванов"), CensusRole.HEAD, age=69, previous_age=56),
                     member(2, person("Ефросинья", "Васильева"), CensusRole.WIFE, previous_age=47, departure_year=1787, departure_reason="умер"),
                     member(3, person("Авдотья", "Иванова"), CensusRole.WIFE, age=40, comment="записана как третья жена, взята вдовой в том же селе, ясачная"),
-                    # Потап (р. ~1766) и Архип (р. ~1773) — дети НЕ чл. 3: Авдотья
-                    # записана третьей женой и родилась ~1755, ей было бы 11 и 18.
-                    # Без пина оба союза главы получают всех детей, и она выходит
-                    # матерью обоих (make age-conflicts ловил это как «возраст 11»).
-                    # Расписаны на чл. 2 по образцу семьи 24 того же дела: старшие
-                    # дети — на покойную предыдущую жену. Оговорка: чья они мать
-                    # ТОЧНО, источники не решают — в РС 1762 женой записана Софья
-                    # Сергеева (р. ~1745), а previous_age=47 у Ефросиньи говорит
-                    # лишь о том, что она была в доме к 1782 году.
+                    # ai: Потап (р. ~1766) и Архип (р. ~1773) — дети НЕ чл. 3: Авдотья
+                    # ai: записана третьей женой и родилась ~1755, ей было бы 11 и 18.
+                    # ai: Без пина оба союза главы получают всех детей, и она выходит
+                    # ai: матерью обоих (make age-conflicts ловил это как «возраст 11»).
+                    # ai: Расписаны на чл. 2 по образцу семьи 24 того же дела: старшие
+                    # ai: дети — на покойную предыдущую жену. Оговорка: чья они мать
+                    # ai: ТОЧНО, источники не решают — в РС 1762 женой записана Софья
+                    # ai: Сергеева (р. ~1745), а previous_age=47 у Ефросиньи говорит
+                    # ai: лишь о том, что она была в доме к 1782 году.
                     member(4, person("Потап", "Гаврилов"), CensusRole.SON, age=28, previous_age=15, secondary_role=CensusRole.SON, secondary_ref_member=2),
                     member(5, person("Архип", "Гаврилов"), CensusRole.SON, age=22, previous_age=9, secondary_role=CensusRole.SON, secondary_ref_member=2),
                     member(6, person("Афимья", "Васильева"), CensusRole.WIFE, ref_member=4, age=30, comment="взята вдовой в том же селе, ясачная"),

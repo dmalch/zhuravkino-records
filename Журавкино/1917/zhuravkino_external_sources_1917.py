@@ -1,8 +1,8 @@
 from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_records, person,
                           wwi_record)
 
-# WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
-# and the familio.org gwarmil catalog — Журавкино natives, event year 1917.
+# ai: WWI participant records from gwar.mil.ru («Памяти героев Великой войны»)
+# ai: and the familio.org gwarmil catalog — Журавкино natives, event year 1917.
 zhuravkino_external_sources_1917 = external_source_records(
     "Журавкино",
     wwi_record(
@@ -16,7 +16,7 @@ zhuravkino_external_sources_1917 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 3-А",
-        scan_file="scans/gospital101947.jpg",
+        scan_file="scans/gospital101947.jpg", reviewed=False,
     ),
     wwi_record(
         person("Егоръ", "Степановичъ", "Атаевъ", residence="Журавкино"),
@@ -31,7 +31,7 @@ zhuravkino_external_sources_1917 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 4514-А",
-        scan_file="scans/gospital21714188.jpg",
+        scan_file="scans/gospital21714188.jpg", reviewed=False,
     ),
     wwi_record(
         person("Федоръ", "Павловъ", "Семкинъ", residence="Журавкино"),
@@ -46,7 +46,7 @@ zhuravkino_external_sources_1917 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 606-В",
-        scan_file="scans/gospital475440.jpg",
+        scan_file="scans/gospital475440.jpg", reviewed=False,
     ),
     wwi_record(
         person("Тимофѣй", "Николаевъ", "Шумбасовъ", residence="Журавкино"),
@@ -61,6 +61,6 @@ zhuravkino_external_sources_1917 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 4003-Ш",
-        scan_file="scans/gospital21320070.jpg",
+        scan_file="scans/gospital21320070.jpg", reviewed=False,
     ),
 )

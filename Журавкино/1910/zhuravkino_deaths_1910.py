@@ -5,11 +5,11 @@ from verso.ru.dsl.causes_of_death import (CHILDBIRTH, CONSUMPTION, DIARRHEA, DRO
 from verso.ru.dsl.statuses import (MESHCHANIN, MESHCHANIN_SON, MESHCHANIN_WIDOW, MESHCHANIN_WIFE,
                                    PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW, SOLDIER)
 
-# Журавкино 1910 — ЦГАРМ 57-8-87, ч. 3 «объ умершихъ», лл. 191об–209об (Photos «1910», pk 1173,
-# кадры 54–72; кадръ k = л. (k+137)об, по фоліаціи не сверено). Прочитано 06.11.2026 сплошь,
-# все записи reviewed=False. Лѣта стоятъ у корешка и почти не видны — внесены только читаемые;
-# причины — по краю корешка, многія съ «(?)». На л. 209об годовая вѣдомость (м64 ж53 = 117) закрываетъ
-# лѣта и причины послѣднихъ шести записей.
+# ai: Журавкино 1910 — ЦГАРМ 57-8-87, ч. 3 «объ умершихъ», лл. 191об–209об (Photos «1910», pk 1173,
+# ai: кадры 54–72; кадръ k = л. (k+137)об, по фоліаціи не сверено). Прочитано 06.11.2026 сплошь,
+# ai: все записи reviewed=False. Лѣта стоятъ у корешка и почти не видны — внесены только читаемые;
+# ai: причины — по краю корешка, многія съ «(?)». На л. 209об годовая вѣдомость (м64 ж53 = 117) закрываетъ
+# ai: лѣта и причины послѣднихъ шести записей.
 
 zhuravkino_deaths_1910 = death_records(
     "ЦГАРМ", "57", "8", "87", "Журавкино", "Николаевская",
@@ -590,7 +590,8 @@ zhuravkino_deaths_1910 = death_records(
                        death(56, Gender.MALE, 12, 13, reviewed=False,
                              deceased=person("Аѳанасій", "Ѳеодоровъ", last_name_orig="Тюрькинъ", comment="имя и фамилия читаются неуверенно"),
                              cause_of_death=NATURAL,
-                             comment="кадр 71; «отъ естественной»"),
+                             comment="кадр 71; «отъ естественной»",
+                             tag="b"),
                        death(57, Gender.MALE, 13, 14, reviewed=False,
                              deceased=person("Петръ", "Игнатовъ", last_name_orig="Булаевъ"),
                              cause_of_death=NATURAL,

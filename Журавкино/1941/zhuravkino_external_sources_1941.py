@@ -1,7 +1,7 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1941 г. (призыв, пересыльные пункты).
-# Тюжин Михаил Иванович (1907) — брат Евдокии Ивановны Тюжиной; его судьба — в 1942/.
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1941 г. (призыв, пересыльные пункты).
+# ai: Тюжин Михаил Иванович (1907) — брат Евдокии Ивановны Тюжиной; его судьба — в 1942/.
 zhuravkino_external_sources_1941 = external_source_records(
     "Журавкино",
     wwii_record(
@@ -22,7 +22,7 @@ zhuravkino_external_sources_1941 = external_source_records(
             "Место рождения по карточке: Мордовия, Зубово-Полянский р-н, с. Журавкино. "
             "Фамилия в списке — «Тюшин»; тот же Тюжин Михаил Иванович 1907 г. р. "
             "Скан на сайте не выложен (документ в ЦАМО)."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Михаил", "Иванович", "Тюжин", residence="Журавкино"),
@@ -40,7 +40,7 @@ zhuravkino_external_sources_1941 = external_source_records(
         comment=(
             "Строка 89: «Тюжин М. И., 1907, ВУС 116», призван Зубово-Полянским РВК; "
             "выбыл из пункта 16.10.1941."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Михаил", "Иванович", "Тюжин", residence="Журавкино"),
@@ -59,10 +59,10 @@ zhuravkino_external_sources_1941 = external_source_records(
         comment=(
             "Строка 64: «Тюжин М. И., 1907, б/п, ВУС 116, рядовой», призван Зубово-Полянским РВК; "
             "29.10.1941 выбыл с пересыльного пункта Московского ГВК в 46 зсбр."
-        ),
+        ), reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Алексей", "Осипович", "Бармин", residence="Журавкино"),
         source_url="https://pamyat-naroda.ru/heroes/isp-chelovek_spisok11280298/",

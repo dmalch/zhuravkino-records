@@ -1,8 +1,8 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1944 г.
-# Катаев (в МК — Котаев) Михаил Иванович — сын Ивана Гаврииловича, брат Степана Ивановича
-# Маркова; на памятнике «Катаев М. И.». В МК родился 17.05.1907, карточки пишут 1906.
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1944 г.
+# ai: Катаев (в МК — Котаев) Михаил Иванович — сын Ивана Гаврииловича, брат Степана Ивановича
+# ai: Маркова; на памятнике «Катаев М. И.». В МК родился 17.05.1907, карточки пишут 1906.
 zhuravkino_external_sources_1944 = external_source_records(
     "Журавкино",
     wwii_record(
@@ -26,10 +26,10 @@ zhuravkino_external_sources_1944 = external_source_records(
             "Зубово-Полянский р-н, село Журавкино; призван 2.7.41; считать пропавшим без вести в "
             "декабре 1944 г.» (указатель сайта — 02.1945). Жена: Катаева Евгения Ивановна, "
             "с. Журавкино. В Книге памяти Мордовии — то же село."
-        ),
+        ), reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Иван", "Кузьмич", "Агапов", residence="Авдалово"),
         source_url="https://pamyat-naroda.ru/heroes/isp-chelovek_spisok12527844/",

@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, Relationship, death, death_month, death
 from verso.ru.dsl.causes_of_death import WEAKNESS
 from verso.ru.dsl.statuses import PEASANT_DAUGHTER, PEASANT_MALE
 
-# Журавкинка въ книгѣ чужого прихода 1911 г. — ЦГАРМ 57-4-1042 (Темниковскій у., с. Шалы), найдено по OCR
-# Яндексъ.Архива, прочитано по оригиналу 07.11.2026; reviewed=False.
+# ai: Журавкинка въ книгѣ чужого прихода 1911 г. — ЦГАРМ 57-4-1042 (Темниковскій у., с. Шалы), найдено по OCR
+# ai: Яндексъ.Архива, прочитано по оригиналу 07.11.2026; reviewed=False.
 
 other_deaths_1911_shaly = death_records(
     "ЦГАРМ", "57", "4", "1042", "Шалы", "",

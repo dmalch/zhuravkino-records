@@ -21,14 +21,14 @@ zhuravkino_births_1846 = birth_records(
     1846,
     *page("?",
       *birth_month(Month.JANUARY,
-          birth(2, Gender.FEMALE, 15, 17,
+          birth(2, Gender.FEMALE, 15, 17, reviewed=False,
                 child=person("Ксения", comment="незаконнорожденная"),
                 mother=person("Мелания", "Иванова", last_name_orig="Игнашкина", status=SOLDIER_WIFE),
                 god_parent1=person("Деомид", "Семенов", last_name_orig="Сандин"),
                 god_parent2=person("Неонила", "Андреева", last_name_orig="Игнашкина")),
       ),
       *birth_month(Month.JULY,
-          birth(15, Gender.MALE, 1, 8,
+          birth(15, Gender.MALE, 1, 8, reviewed=False,
                 child=person("Прокопий"),
                 father=person("Трофим", "Никитин", last_name_orig="Сандин"),
                 mother=person("Марья", "Галактионова"),
@@ -36,7 +36,7 @@ zhuravkino_births_1846 = birth_records(
                 god_parent2=person("Васса", "Никитина", last_name_orig="Сандина")),
       ),
       *birth_month(Month.SEPTEMBER,
-          birth(27, Gender.MALE, 1, 1,
+          birth(27, Gender.MALE, 1, 1, reviewed=False,
                 child=person("Иван"),
                 father=person("Роман", "Ильин", last_name_orig="Безпалов"),
                 mother=person("Ксения", "Васильева"),
@@ -44,7 +44,7 @@ zhuravkino_births_1846 = birth_records(
                 god_parent2=person("Марья", "Галактионова", last_name_orig="Сандина")),
       ),
       *birth_month(Month.DECEMBER,
-          birth(42, Gender.FEMALE, 1, 6,
+          birth(42, Gender.FEMALE, 1, 6, reviewed=False,
                 child=person("Варвара"),
                 father=person("Антон", "Михайлов", last_name_orig="Сямин"),
                 mother=person("Евдокия", "Иванова"),
@@ -52,10 +52,10 @@ zhuravkino_births_1846 = birth_records(
                 god_parent2=person("Пелагея", "Михайлова", last_name_orig="Сандина")),
       ),
     ),
-        # Сплошной проход 01.11.2026 (альбом Photos pk 1176, 27 кадров 20240425_*; кадр k = разворот (369+k)об–(370+k),
-    # сверено по карандашной фолиации; кадр 18 = 387об–388): все остальные крещения книги, reviewed=False —
-    # ждут вычитки владельцем. Четыре записи выше (ж2, м15, м27, ж42), уже бывшие на Geni, не тронуты.
-    # Итог книги: м45 ж42. Восприемники записаны на обороте вместе с родителями.
+        # ai: Сплошной проход 01.11.2026 (альбом Photos pk 1176, 27 кадров 20240425_*; кадр k = разворот (369+k)об–(370+k),
+    # ai: сверено по карандашной фолиации; кадр 18 = 387об–388): все остальные крещения книги, reviewed=False —
+    # ai: ждут вычитки владельцем. Четыре записи выше (ж2, м15, м27, ж42), уже бывшие на Geni, не тронуты.
+    # ai: Итог книги: м45 ж42. Восприемники записаны на обороте вместе с родителями.
     *page("371об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 1, 1, reviewed=False,

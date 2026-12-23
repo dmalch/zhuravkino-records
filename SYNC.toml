@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "66d260c4c93da08b2205361c572d82e17c94f705"
-made_at = "2026-12-03T12:16:01+00:00"
-verso_tag = "v0.1.62"
-verso_commit = "74f7aec19efb49b83c999aa67e1a6163ecde6cb1"
+source_commit = "85f86ded72625b97689d735e439a08cb8120f558"
+made_at = "2026-12-23T20:55:11+00:00"
+verso_tag = "v0.1.89"
+verso_commit = "7d57b6faf950a37df3b9674b1053308137ecf33f"
 dsl_files = 358
 files = [
   ".github/workflows/ci.yml",
@@ -395,5 +395,6 @@ files = [
   "Журавкино/docs/naming.md",
   "Журавкино/docs/places.md",
   "Журавкино/docs/timeline.md",
+  "Журавкино/unreviewed_on_geni.tsv",
   "Журавкино/village.toml",
 ]

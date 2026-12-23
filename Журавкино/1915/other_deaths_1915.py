@@ -2,8 +2,8 @@ from verso.ru.dsl import (Gender, Month, Relationship, death, death_month, death
                           relative)
 from verso.ru.dsl.statuses import PEASANT_MALE, PEASANT_SON
 
-# Журавкинецъ въ книгѣ чужого прихода 1915 г. — ЦГАРМ 57-7-54 (Подлясово), найдено по OCR Яндексъ.Архива,
-# прочитано по скану 07.11.2026; reviewed=False.
+# ai: Журавкинецъ въ книгѣ чужого прихода 1915 г. — ЦГАРМ 57-7-54 (Подлясово), найдено по OCR Яндексъ.Архива,
+# ai: прочитано по скану 07.11.2026; reviewed=False.
 
 other_deaths_1915_podlyasovo = death_records(
     "ЦГАРМ", "57", "7", "54", "Подлясово", "",

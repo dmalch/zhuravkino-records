@@ -19,34 +19,34 @@ zhuravkino_deaths_1843 = death_records(
     1843,
     *page("?",
           *death_month(Month.FEBRUARY,
-                       death(1, Gender.FEMALE, 9, 9,
+                       death(1, Gender.FEMALE, 9, 9, reviewed=False,
                              deceased=person("Феодосия", "Савельева", last_name_orig="Маркеева"), age=28,
                              relatives=[relative(person("Ананий", "Стефанов", last_name_orig="Маркеев"), Relationship.HUSBAND)],
                              cause_of_death=CONSUMPTION),
                        ),
           *death_month(Month.APRIL,
-                       death(7, Gender.FEMALE, 30, 30,
+                       death(7, Gender.FEMALE, 30, 30, reviewed=False,
                              deceased=person("Праскева", status=KAZENNYJ_PEASANT_DAUGHTER), age="полгода",
                              relatives=[relative(person("Евдокия", "Матвеева", last_name_orig="Маркева", status=SOLDIER_WIFE), Relationship.MOTHER)],
                              cause_of_death=SMALLPOX),
                        ),
           *death_month(Month.MAY,
-                       death(14, Gender.MALE, 11, None,
+                       death(14, Gender.MALE, 11, None, reviewed=False,
                              deceased=person("Никифор", status=KAZENNYJ_PEASANT_SON), age=2,
                              relatives=[relative(person("Егор", "Семенов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=SMALLPOX),
                        ),
           *death_month(Month.JULY,
-                       death(21, Gender.MALE, 29, 29,
+                       death(21, Gender.MALE, 29, 29, reviewed=False,
                              deceased=person("Никита", status=KAZENNYJ_PEASANT_SON), age="2 мес",
                              relatives=[relative(person("Михаил", "Стефанов", last_name_orig="Маркеев"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-    # Сплошной проход 01.11.2026 (альбом Photos pk 1191, кадры 24–36 = лл. 254об–266об): остальные
-    # погребения книги, reviewed=False — ждут вычитки владельцем. Четыре записи выше (ж1, ж7, м14, м21)
-    # не тронуты. В книге одна графа даты — день смерти. Итог книги: м49 ж32 (в сводной ведомости
-    # л. 266об писец вывел «49 / 48 / 97»; по счёту записей женщин 32).
+    # ai: Сплошной проход 01.11.2026 (альбом Photos pk 1191, кадры 24–36 = лл. 254об–266об): остальные
+    # ai: погребения книги, reviewed=False — ждут вычитки владельцем. Четыре записи выше (ж1, ж7, м14, м21)
+    # ai: не тронуты. В книге одна графа даты — день смерти. Итог книги: м49 ж32 (в сводной ведомости
+    # ai: л. 266об писец вывел «49 / 48 / 97»; по счёту записей женщин 32).
     *page("254об",
           *death_month(Month.JANUARY,
                        death(1, Gender.MALE, 4, reviewed=False, deceased=person("Василій", "Стефановъ", "Тачковъ"), age=63),

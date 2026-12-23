@@ -24,8 +24,8 @@ zhuravkino_deaths_1832 = death_records(
                              deceased=person("Демид", residence="Авдалово", status=KUGUSHEV_AI_PEASANT_SON), age="6 м",
                              relatives=[relative(person("Иван", "Ульянов", status=KUGUSHEV_AI_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=SMALLPOX),
-                       # Возраст перечитан по скану 25.09.2026 (л. 317, альбом pk 1130 кадр 18, снят боком): «1»,
-                       # не «7» — у цифры нет перекладины, её пересекает черта-заполнитель. Крещён 04.12.1830.
+                       # ai: Возраст перечитан по скану 25.09.2026 (л. 317, альбом pk 1130 кадр 18, снят боком): «1»,
+                       # ai: не «7» — у цифры нет перекладины, её пересекает черта-заполнитель. Крещён 04.12.1830.
                        death(2, Gender.MALE, 13, None,
                              deceased=person("Даниил", status=YASAK_PEASANT_SON), age=1,
                              relatives=[relative(person("Иуда", "Иванов"), Relationship.FATHER)],

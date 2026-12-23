@@ -244,7 +244,8 @@ zhuravkino_deaths_1835 = death_records(
                        death(26, Gender.MALE, 16, None,
                              deceased=person("Иосиф", last_name_orig="Бычков", status=YASAK_PEASANT_SON, last_name_in_book=False), age="4 м",
                              relatives=[relative(person("Михаил", "Климов", last_name_orig="Бычков"), Relationship.FATHER)],
-                             cause_of_death=PLEURISY),
+                             cause_of_death=PLEURISY,
+                             tag="b"),
                        ),
           ),
     defaults=RecordDefaults(

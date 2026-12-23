@@ -21,7 +21,7 @@ zhuravkino_births_1855 = birth_records(
     1855,
     *page("?",
           *birth_month(Month.JANUARY,
-                       birth(8, Gender.FEMALE, 17, 23,
+                       birth(8, Gender.FEMALE, 17, 23, reviewed=False,
                              child=person("Ксения"),
                              father=person("Ларион", "Платонов"),
                              mother=person("Ирина", "Васильева"),
@@ -29,7 +29,7 @@ zhuravkino_births_1855 = birth_records(
                              god_parent2=person("Евдокия", "Ефимова", last_name_orig="Чижаева")),
                        ),
           *birth_month(Month.FEBRUARY,
-                       birth(10, Gender.FEMALE, 18, 20,
+                       birth(10, Gender.FEMALE, 18, 20, reviewed=False,
                              child=person("Евдокия"),
                              father=person("Трофим", "Никитин", last_name_orig="Сандин"),
                              mother=person("Мария", "Галактионова"),
@@ -37,7 +37,7 @@ zhuravkino_births_1855 = birth_records(
                              god_parent2=person("Марья", status=SOLDIER_WIFE)),
                        ),
           *birth_month(Month.JUNE,
-                       birth(19, Gender.FEMALE, 28, 29,
+                       birth(19, Gender.FEMALE, 28, 29, reviewed=False,
                              child=person("Марфа"),
                              father=person("Яков", "Михайлов", last_name_orig="Сандин"),
                              mother=person("Пелагея", "Михайлова"),
@@ -45,7 +45,7 @@ zhuravkino_births_1855 = birth_records(
                              god_parent2=person("Степанида", "Григорьева", last_name_orig="Пятрина")),
                        ),
           *birth_month(Month.JULY,
-                       birth(21, Gender.FEMALE, 7, 8,
+                       birth(21, Gender.FEMALE, 7, 8, reviewed=False,
                              child=person("Ольга"),
                              father=person("Савелий", "Феоктистов"),
                              mother=person("Евдокия", "Михайлова"),
@@ -53,7 +53,7 @@ zhuravkino_births_1855 = birth_records(
                              god_parent2=person("Ольга", "Васильева", last_name_orig="Балданкова")),
                        ),
           *birth_month(Month.AUGUST,
-                       birth(27, Gender.FEMALE, 20, 27,
+                       birth(27, Gender.FEMALE, 20, 27, reviewed=False,
                              child=person("Наталия"),
                              father=person("Михаил", "Григорьев", last_name_orig="Козлов"),
                              mother=person("Марфа", "Васильева"),
@@ -61,9 +61,9 @@ zhuravkino_births_1855 = birth_records(
                              god_parent2=person("Параскева", "Антонова", last_name_orig="Тюжина")),
                        ),
           ),
-    # МК 1855, ЦГАРМ 57-1-431, ч. 1 лл. 301об–319об (альбом Photos «1855», pk 1217, кадры 2–20).
-    # Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-    # Итог книги: мужеска 50, женска 42; выше (page «?») — пять уже выложенных записей.
+    # ai: МК 1855, ЦГАРМ 57-1-431, ч. 1 лл. 301об–319об (альбом Photos «1855», pk 1217, кадры 2–20).
+    # ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+    # ai: Итог книги: мужеска 50, женска 42; выше (page «?») — пять уже выложенных записей.
     *page("301об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 2, 4, reviewed=False,
@@ -366,7 +366,10 @@ zhuravkino_births_1855 = birth_records(
           *birth_month(Month.JUNE,
                        birth(27, Gender.MALE, 3, 5, reviewed=False,
                              child=person("Тимоѳей"),
-                             father=person("Сила", "Тимоновъ", "Сураевъ"),
+                             # ai: отчество сверено со сканом 21.12.2026 (окно ч.1 № 27, кадр 11): «Силы Пимонова
+                             # ai: Сураева» — первая буква двуногое «П» с перекладиной, а «т» в «Тимоѳей» той же
+                             # ai: записи трёхногое; прежнее чтение «Тимоновъ». Пимонъ = Пименъ (РС 1850, двор 57).
+                             father=person("Сила", "Пимоновъ", "Сураевъ"),
                              mother=person("Васса", "Николаева", comment="отчество читается неуверенно"),
                              god_parent1=person("Авраамъ", "Ѳедоровъ", "Тиркинъ", comment="фамилия читается неуверенно"),
                              god_parent2=person("Матрена", "Михайлова", "Сураева", comment="отчество читается неуверенно")),

@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Журавкинцы въ книгѣ чужого прихода 1916 г. — ЦГАРМ 57-4-1266 (Инсарскій у., с. Ускляй), найдено по OCR
-# Яндексъ.Архива, прочитано по оригиналу 07.11.2026; reviewed=False.
+# ai: Журавкинцы въ книгѣ чужого прихода 1916 г. — ЦГАРМ 57-4-1266 (Инсарскій у., с. Ускляй), найдено по OCR
+# ai: Яндексъ.Архива, прочитано по оригиналу 07.11.2026; reviewed=False.
 
 other_births_1916_usklyai = birth_records(
     "ЦГАРМ", "57", "4", "1266", "Ускляй", "",

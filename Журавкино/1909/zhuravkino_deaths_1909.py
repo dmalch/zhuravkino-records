@@ -13,19 +13,19 @@ zhuravkino_deaths_1909 = death_records(
     1909,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(33, Gender.FEMALE, 8, 9,
+                       death(33, Gender.FEMALE, 8, 9, reviewed=False,
                              deceased=person("Елена", status=PEASANT_DAUGHTER), age="3 мес",
                              relatives=[relative(person("Григорий", "Феодоров", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           *death_month(Month.SEPTEMBER,
-                       death(49, Gender.FEMALE, 30, 1, b_month=Month.OCTOBER,
+                       death(49, Gender.FEMALE, 30, 1, reviewed=False, b_month=Month.OCTOBER,
                              deceased=person("Дарья", status=PEASANT_DAUGHTER), age=1,
                              relatives=[relative(person("Иван", "Григорьев", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-        # Ч. 3 (умершіе): въ альбомѣ только два разворота — л. 65об–66 (іюль–августъ, кадръ 56) и л. 69об–70 (сентябрь–октябрь, кадръ 57); остальные листы ч. 3 не сняты. Прочитано 02.11.2026, reviewed=False.
+        # ai: Ч. 3 (умершіе): въ альбомѣ только два разворота — л. 65об–66 (іюль–августъ, кадръ 56) и л. 69об–70 (сентябрь–октябрь, кадръ 57); остальные листы ч. 3 не сняты. Прочитано 02.11.2026, reviewed=False.
     *page("120об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 2, 3, reviewed=False,
@@ -284,7 +284,10 @@ zhuravkino_deaths_1909 = death_records(
                        death(25, Gender.MALE, 27, 30, reviewed=False,
                              deceased=person("Александръ", "Васильевъ", last_name_orig="Шеровъ"), age=53,
                              cause_of_death=STRUCK_BY_LIGHTNING,
-                             comment="«убитъ молніей»(?); вскрытъ по предписанію (… Спасскаго уѣзда); итогъ іюня по книгѣ: м3"),
+                             # ai: сверено со сканом 21.12.2026 (Яндекс 57-8-87 скан 133 = кадр 65 альбома): «Крестьянинъ
+                             # ai: села Журавкина Александръ Васильевъ Шеровъ», жена в записи не названа; погребён по
+                             # ai: предписанію г. пристава 1 стана Спасскаго уѣзда Лунина отъ 30 іюня за № 1340.
+                             comment="«убитъ молніей»(?); вскрытъ по предписанію г. пристава 1 стана Спасскаго уѣзда Лунина, отъ 30 іюня за № 1340; итогъ іюня по книгѣ: м3"),
                        ),
           *death_month(Month.JULY,
                        death(25, Gender.FEMALE, 30, 1, d_month=Month.JUNE, reviewed=False,

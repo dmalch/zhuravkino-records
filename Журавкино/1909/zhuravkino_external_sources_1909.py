@@ -1,15 +1,15 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Челомеев Никита Ильин — Боково-Майданская волость, Спасский уезд, Тамбовская губ.
-# UNCERTAIN whether «с. Журовки» is our с. Журавкино (same волость, but the printed
-# settlement name differs) — to be verified on reconciliation.
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Челомеев Никита Ильин — Боково-Майданская волость, Спасский уезд, Тамбовская губ.
+# ai: UNCERTAIN whether «с. Журовки» is our с. Журавкино (same волость, but the printed
+# ai: settlement name differs) — to be verified on reconciliation.
 zhuravkino_external_sources_1909 = external_source_records(
     "Журавкино",
     criminal_record(
         person("Никита", "Ильинъ", "Челомѣевъ", status=PEASANT_MALE, residence="Журавкино"),
-        age=17,  # → birth year derived: 1909 − 17 = 1892
+        age=17,  # ai: → birth year derived: 1909 − 17 = 1892
         record_number=72493,
         date=EventDate(1909, Month.MARCH, 14),
         source_url="https://viewer.rsl.ru/ru/rsl01005469227?page=213",

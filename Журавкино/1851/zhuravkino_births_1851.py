@@ -20,7 +20,7 @@ zhuravkino_births_1851 = birth_records(
     1851,
     *page("?",
           *birth_month(Month.JANUARY,
-                       birth(3, Gender.MALE, 24, 28,
+                       birth(3, Gender.MALE, 24, 28, reviewed=False,
                              child=person("Игнатий"),
                              father=person("Евтихий", "Стефанов", last_name_orig="Маркеев"),
                              mother=person("Васса", "Филиппова"),
@@ -28,7 +28,7 @@ zhuravkino_births_1851 = birth_records(
                              god_parent2=person("Марфа", "Стефанова", last_name_orig="Булаева")),
                        ),
           *birth_month(Month.FEBRUARY,
-                       birth(6, Gender.FEMALE, 17, 18,
+                       birth(6, Gender.FEMALE, 17, 18, reviewed=False,
                              child=person("Евдокия"),
                              father=person("Антон", "Семенов", last_name_orig="Тюжин"),
                              mother=person("Настасья", "Григорьева"),
@@ -36,7 +36,7 @@ zhuravkino_births_1851 = birth_records(
                              god_parent2=person("Дарья", "Григорьева", last_name_orig="Козлова")),
                        ),
           ),
-        # reviewed=False: сплошной проход 02.11.2026, ч. 1 лл. 350об–365об прочитана целиком; записи, уже выложенные на Geni (м3, ж6), — в page("?") выше
+        # ai: reviewed=False: сплошной проход 02.11.2026, ч. 1 лл. 350об–365об прочитана целиком; записи, уже выложенные на Geni (м3, ж6), — в page("?") выше
     *page("350об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 1, 1, reviewed=False,

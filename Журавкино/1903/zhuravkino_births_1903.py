@@ -11,41 +11,41 @@ zhuravkino_births_1903 = birth_records(
     1903,
     *page("?",
           *birth_month(Month.MAY,
-                       birth(48, Gender.MALE, 29, 30,
+                       birth(48, Gender.MALE, 29, 30, reviewed=False,
                              child=person("Никифор"),
                              father=person("Иван", "Дмитриев", last_name_orig="Деняпкин"),
                              mother=person("Мария", "Леонтьева"),
                              god_parent1=person("Павел", "Ермолаев", last_name_orig="Наумкин"),
                              god_parent2=person("Екатерина", "Алексеева", last_name_orig="Котаева", status=MAIDEN)),
-                       birth(50, Gender.FEMALE, 12, 13,
+                       birth(50, Gender.FEMALE, 12, 13, reviewed=False,
                              child=person("Елена"),
                              father=person("Феодор", "Игнатов", last_name_orig="Котаев"),
                              mother=person("Александра", "Евдокимова"),
                              god_parent1=person("Иван", "?окимов", last_name_orig="Шумарин", comment="отчество частично неразборчиво"),
                              god_parent2=person("Васса", "Игнатьева", last_name_orig="Баландина")),
-                       birth(54, Gender.FEMALE, 21, 22,
+                       birth(54, Gender.FEMALE, 21, 22, reviewed=False,
                              child=person("Феодосия"),
                              father=person("Давид", "Антонов", last_name_orig="Гобзов", status=SOLDIER, comment="уволенный в запас армии"),
-                             mother=person("Ксения", "Гаврилова"), # возможно Котаева
+                             mother=person("Ксения", "Гаврилова"), # ai: возможно Котаева
                              god_parent1=person("Онисим", "Гаврилов", last_name_orig="Котаев"),
                              god_parent2=person("Параскева", "Антонова", last_name_orig="Шлепина")),
                        ),
           *birth_month(Month.FEBRUARY,
-                       birth(19, Gender.MALE, 22, 23,
+                       birth(19, Gender.MALE, 22, 23, reviewed=False,
                              child=person("Тимофей"),
                              father=person("Яков", "?", last_name_orig="Суряев", last_name_modern_orth="Сураев", comment="отчество неразборчиво"),
-                             mother=person("Стефанида", "Александрова"), # возможно Шерова
+                             mother=person("Стефанида", "Александрова"), # ai: возможно Шерова
                              god_parent1=person("Яков", "Александров", last_name_orig="Шеров"),
                              god_parent2=person("Пелагея", "Александрова", last_name_orig="Тюжина")),
                        ),
           *birth_month(Month.NOVEMBER,
-                       birth(104, Gender.FEMALE, 1, 1,
+                       birth(104, Gender.FEMALE, 1, 1, reviewed=False,
                              child=person("Матрона"),
                              father=person("Василий", "Васильев", last_name_orig="Рузиев", last_name_modern_orth="Рузаев", status=SOLDIER),
                              mother=person("Евдокия", "Васильева"),
                              god_parent1=person("Тимофей", "Васильев", last_name_orig="Чудайкин"),
                              god_parent2=person("Анисия", "Иванова", last_name_orig="Тюжина")),
-                       birth(105, Gender.FEMALE, 1, 1,
+                       birth(105, Gender.FEMALE, 1, 1, reviewed=False,
                              child=person("Екатерина"),
                              father=person("Косьма", "Герасимов", last_name_orig="Лескин", residence="Авдалово"),
                              mother=person("Параскева", "Иванова"),
@@ -53,8 +53,8 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Анастасия", "Иванова", last_name_orig="Чудайкина", status=MAIDEN)),
                        ),
           ),
-    # Сплошной проход 02.11.2026: лл. 2–4 (январь–февраль), reviewed=False.
-    # Лл. 2–3 повреждены: правая часть строк родителей скрыта под сгибом листа.
+    # ai: Сплошной проход 02.11.2026: лл. 2–4 (январь–февраль), reviewed=False.
+    # ai: Лл. 2–3 повреждены: правая часть строк родителей скрыта под сгибом листа.
     *page("2",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 1, 2, reviewed=False,
@@ -187,7 +187,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты «тож» — как у записи ж11"),
                        ),
           ),
-    # л. 5 (кадр 5 снят вверх ногами)
+    # ai: л. 5 (кадр 5 снят вверх ногами)
     *page("5",
           *birth_month(Month.FEBRUARY,
                        birth(13, Gender.FEMALE, 7, 8, reviewed=False,
@@ -231,7 +231,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Параскева", "Филиппова", last_name_orig="Ревкина", status=MAIDEN, comment="читано по оторванному куску л. 5 на кадре 6")),
                        ),
           ),
-    # л. 6: январские записи (ж6–7, м3–5), подшиты после л. 5; м6 (Григорій) закрыт оторванным куском л. 5 — не внесён
+    # ai: л. 6: январские записи (ж6–7, м3–5), подшиты после л. 5; м6 (Григорій) закрыт оторванным куском л. 5 — не внесён
     *page("6",
           *birth_month(Month.JANUARY,
                        birth(6, Gender.FEMALE, 15, 16, reviewed=False,
@@ -268,7 +268,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Марія", "Иванова", residence=None, comment="«дѣвица, дочь кр-на …»; фамилия видна частично «Шап…»")),
                        ),
           ),
-    # л. 7 (кадр 7 снят вверх ногами); м19 (Тимоѳей, 22/23 февраля) уже выложен — в наборе выше
+    # ai: л. 7 (кадр 7 снят вверх ногами); м19 (Тимоѳей, 22/23 февраля) уже выложен — в наборе выше
     *page("7",
           *birth_month(Month.FEBRUARY,
                        birth(16, Gender.FEMALE, 19, 20, reviewed=False,
@@ -305,7 +305,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Евдокія", "Исаева", last_name_orig="Наумкина", status=MAIDEN, comment="в книге «Исаіева»")),
                        ),
           ),
-    # л. 8 (кадр 8 снят вверх ногами). Итого в феврале: м 13, ж 12
+    # ai: л. 8 (кадр 8 снят вверх ногами). Итого в феврале: м 13, ж 12
     *page("8",
           *birth_month(Month.FEBRUARY,
                        birth(19, Gender.FEMALE, 24, 25, reviewed=False,
@@ -350,7 +350,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="день рождения в книге не виден («1»?) — читается неуверенно"),
                        ),
           ),
-    # л. 9 (кадр 9 снят вверх ногами)
+    # ai: л. 9 (кадр 9 снят вверх ногами)
     *page("9",
           *birth_month(Month.MARCH,
                        birth(22, Gender.MALE, 2, 3, reviewed=False,
@@ -394,7 +394,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у записи м24"),
                        ),
           ),
-    # л. 10 (кадр 10 снят вверх ногами)
+    # ai: л. 10 (кадр 10 снят вверх ногами)
     *page("10",
           *birth_month(Month.MARCH,
                        birth(26, Gender.FEMALE, 8, 9, reviewed=False,
@@ -445,7 +445,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты «тож» — как у ж29"),
                        ),
           ),
-    # л. 11 (кадр 11 снят вверх ногами)
+    # ai: л. 11 (кадр 11 снят вверх ногами)
     *page("11",
           *birth_month(Month.MARCH,
                        birth(28, Gender.MALE, 14, 15, reviewed=False,
@@ -495,7 +495,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Александра", "Ѳеодотова", last_name_orig="Антропова", residence="Авдалово", comment="«кр-ка ж…»")),
                        ),
           ),
-    # л. 12 (кадр 12 снят вверх ногами)
+    # ai: л. 12 (кадр 12 снят вверх ногами)
     *page("12",
           *birth_month(Month.MARCH,
                        birth(34, Gender.FEMALE, 24, 25, reviewed=False,
@@ -541,7 +541,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у м33"),
                        ),
           ),
-    # л. 13 (кадр 13 снят вверх ногами)
+    # ai: л. 13 (кадр 13 снят вверх ногами)
     *page("13",
           *birth_month(Month.APRIL,
                        birth(37, Gender.FEMALE, 7, 8, reviewed=False,
@@ -584,7 +584,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Анастасія", "Максимова", last_name_orig="Преведенцева", residence="Авдалово", comment="«кр-ка женка»")),
                        ),
           ),
-    # л. 14 (кадр 14 снят вверх ногами)
+    # ai: л. 14 (кадр 14 снят вверх ногами)
     *page("14",
           *birth_month(Month.APRIL,
                        birth(42, Gender.FEMALE, 13, 14, reviewed=False,
@@ -626,7 +626,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у ж44"),
                        ),
           ),
-    # л. 15 (кадр 15 снят вверх ногами)
+    # ai: л. 15 (кадр 15 снят вверх ногами)
     *page("15",
           *birth_month(Month.APRIL,
                        birth(37, Gender.MALE, 16, 27, reviewed=False,
@@ -671,7 +671,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Александра", "Павлова", last_name_orig="Мещерякова", residence="Авдалово", comment="«кр-ка женка»; отчество читается неуверенно")),
                        ),
           ),
-    # л. 16 (кадр 16 снят вверх ногами); ж50 (Елена, 12/13 мая) уже выложена — в наборе выше
+    # ai: л. 16 (кадр 16 снят вверх ногами); ж50 (Елена, 12/13 мая) уже выложена — в наборе выше
     *page("16",
           *birth_month(Month.MAY,
                        birth(49, Gender.FEMALE, 4, 5, reviewed=False,
@@ -707,7 +707,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="номер записи в книге закрыт пометой о выдаче справки — 52 по счёту; даты «тож» — как у ж51"),
                        ),
           ),
-    # л. 17 (кадр 17 снят вверх ногами); ж54 (Ѳеодосія, 21/22 мая) уже выложена — в наборе выше
+    # ai: л. 17 (кадр 17 снят вверх ногами); ж54 (Ѳеодосія, 21/22 мая) уже выложена — в наборе выше
     *page("17",
           *birth_month(Month.MAY,
                        birth(53, Gender.FEMALE, 16, 17, reviewed=False,
@@ -743,7 +743,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Анна", "Прокопьева", last_name_orig="Костина", residence="Авдалово", comment="«кр-ка женка»")),
                        ),
           ),
-    # л. 18 (кадры 18–21, сняты вверх ногами; лист закрыт вклеенными справками 1940-х — левая часть читана на кадре 18, восприемники на кадре 21)
+    # ai: л. 18 (кадры 18–21, сняты вверх ногами; лист закрыт вклеенными справками 1940-х — левая часть читана на кадре 18, восприемники на кадре 21)
     *page("18",
           *birth_month(Month.MAY,
                        birth(57, Gender.FEMALE, 24, 25, reviewed=False,
@@ -790,7 +790,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге закрыты пометой о выдаче справки — взяты как у м45, НЕУВЕРЕННО; восприемники на кадре 21"),
                        ),
           ),
-    # л. 19 (кадр 22 снят вверх ногами); м48 (Никифоръ, 29/30 мая) уже выложен — в наборе выше
+    # ai: л. 19 (кадр 22 снят вверх ногами); м48 (Никифоръ, 29/30 мая) уже выложен — в наборе выше
     *page("19",
           *birth_month(Month.MAY,
                        birth(47, Gender.MALE, 26, 27, reviewed=False,
@@ -829,7 +829,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у ж61"),
                        ),
           ),
-    # л. 20 (кадр 24 снят вверх ногами; кадр 23 — повторный снимок л. 19)
+    # ai: л. 20 (кадр 24 снят вверх ногами; кадр 23 — повторный снимок л. 19)
     *page("20",
           *birth_month(Month.JUNE,
                        birth(62, Gender.FEMALE, 2, 4, reviewed=False,
@@ -871,7 +871,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у м52"),
                        ),
           ),
-    # л. 21 (кадр 25 снят вверх ногами)
+    # ai: л. 21 (кадр 25 снят вверх ногами)
     *page("21",
           *birth_month(Month.JUNE,
                        birth(54, Gender.MALE, 17, 18, reviewed=False,
@@ -913,7 +913,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Агафія", "Ефремова", last_name_orig="Ляскова", residence=None, comment="«кр-ка …»; фамилия читается неуверенно")),
                        ),
           ),
-    # л. 22 (кадр 26 снят вверх ногами)
+    # ai: л. 22 (кадр 26 снят вверх ногами)
     *page("22",
           *birth_month(Month.JUNE,
                        birth(66, Gender.FEMALE, 26, 27, reviewed=False,
@@ -957,7 +957,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="даты в книге «тож» — как у ж67"),
                        ),
           ),
-    # л. 23 (кадр 27 снят вверх ногами)
+    # ai: л. 23 (кадр 27 снят вверх ногами)
     *page("23",
           *birth_month(Month.JUNE,
                        birth(70, Gender.FEMALE, 28, 29, reviewed=False,
@@ -996,7 +996,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Дарія", "Ильина", last_name_orig="Сергѣева", residence="Авдалово", comment="«крестьянская женка»")),
                        ),
           ),
-    # л. 24 (кадр 28 снят вверх ногами)
+    # ai: л. 24 (кадр 28 снят вверх ногами)
     *page("24",
           *birth_month(Month.JULY,
                        birth(73, Gender.FEMALE, 4, 5, reviewed=False,
@@ -1038,7 +1038,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Марѳа", "Ермолаева", last_name_orig="Кузнецова", residence=None, comment="«крестьянская женка»")),
                        ),
           ),
-    # л. 25 (кадр 29 снят вверх ногами). кадр 29
+    # ai: л. 25 (кадр 29 снят вверх ногами). кадр 29
     *page("25",
           *birth_month(Month.JULY,
                        birth(76, Gender.FEMALE, 16, 17, reviewed=False,
@@ -1083,7 +1083,7 @@ zhuravkino_births_1903 = birth_records(
                              god_parent2=person("Анна", "Васильева", last_name_orig="Букина", comment="«крестьянская женка»")),
                        ),
           ),
-    # л. 26 (кадр 30 снят вверх ногами)
+    # ai: л. 26 (кадр 30 снят вверх ногами)
     *page("26",
           *birth_month(Month.JULY,
                        birth(70, Gender.MALE, 23, 24, reviewed=False,
@@ -1136,7 +1136,7 @@ zhuravkino_births_1903 = birth_records(
                              comment="близнецы Матвѣй и Евдокія (м74 / ж79); см. м74"),
                        ),
           ),
-    # л. 27 (кадр 31 снят вверх ногами). На этом чтение 02.11 остановлено (кадр 31, август м79, 15/16 августа)
+    # ai: л. 27 (кадр 31 снят вверх ногами). На этом чтение 02.11 остановлено (кадр 31, август м79, 15/16 августа)
     *page("27",
           *birth_month(Month.AUGUST,
                        birth(75, Gender.MALE, 4, 5, reviewed=False,
@@ -1178,8 +1178,8 @@ zhuravkino_births_1903 = birth_records(
                              comment="имя ребёнка закрыто пометой о выдаче справки — читается неуверенно"),
                        ),
           ),
-        # Сплошной проход 02.11.2026 (координатор): лл. 28–43 (август с 18-го – декабрь), reviewed=False; кадры 32–48 альбома «1903».
-    # Восприемники и отчества часто уходят в корешок — «?» с комментарием.
+        # ai: Сплошной проход 02.11.2026 (координатор): лл. 28–43 (август с 18-го – декабрь), reviewed=False; кадры 32–48 альбома «1903».
+    # ai: Восприемники и отчества часто уходят в корешок — «?» с комментарием.
     *page("28",
           *birth_month(Month.AUGUST,
                        birth(80, Gender.MALE, 18, 19, reviewed=False,

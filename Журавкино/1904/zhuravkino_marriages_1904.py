@@ -9,7 +9,7 @@ zhuravkino_marriages_1904 = marriage_records(
     1904,
     *page("?",
           *marriage_month(Month.JANUARY,
-                       marriage(12, 28,
+                       marriage(12, 28, reviewed=False,
                                 groom=person("Иван", "Феодотов", last_name_orig="Черемисов", status=PEASANT_BOY), groom_age=21,
                                 bride=person("Екатерина", "Филиппова", last_name_orig="Абмашкина", comment="возраст невесты в источнике: 2х; вероятно второй брак; статус невесты не указан явно"), bride_marriage_num=2,
                                 witness1=person("Онисим", "Гаврилов", last_name_orig="Котаев"),
@@ -18,7 +18,7 @@ zhuravkino_marriages_1904 = marriage_records(
                                 witness4=person("Василий", "Феодотов", last_name_orig="Пушкин")),
                        ),
           ),
-        # Прочитано по скану 02.11.2026 (сплошной проход), reviewed=False. Кадр 38 = л. 117об–118 (ч. 2 начинается; л. 116об–117 на снимках нет).
+        # ai: Прочитано по скану 02.11.2026 (сплошной проход), reviewed=False. Кадр 38 = л. 117об–118 (ч. 2 начинается; л. 116об–117 на снимках нет).
     *page("117об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 7, reviewed=False,
@@ -47,7 +47,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="графа возраста невесты на снимке не видна (сгиб)"),
                        ),
           ),
-        # Кадр 39 (л. 118об–119).
+        # ai: Кадр 39 (л. 118об–119).
     *page("118об",
           *marriage_month(Month.JANUARY,
                        marriage(4, 9, reviewed=False,
@@ -76,7 +76,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="номер записи обрезан краем снимка — принят по порядку"),
                        ),
           ),
-        # Кадр 40 (л. 119об–120).
+        # ai: Кадр 40 (л. 119об–120).
     *page("119об",
           *marriage_month(Month.JANUARY,
                        marriage(7, 23, reviewed=False,
@@ -105,7 +105,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="кадр снят издалека; чтение по полному кадру"),
                        ),
           ),
-        # Кадр 41 (л. 120об–121); №12 (28 января, Черемисовъ) — уже выложенная запись выше. Итого в январе 12 браков (по книге).
+        # ai: Кадр 41 (л. 120об–121); №12 (28 января, Черемисовъ) — уже выложенная запись выше. Итого в январе 12 браков (по книге).
     *page("120об",
           *marriage_month(Month.JANUARY,
                        marriage(10, 26, reviewed=False,
@@ -124,7 +124,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              witness4=person("Петръ", "Ивановъ", last_name_orig="Миловановъ", status="мещанин города Спасска", residence=None, side=Side.BRIDE)),
                        ),
           ),
-        # Кадр 42 (л. 121об–122).
+        # ai: Кадр 42 (л. 121об–122).
     *page("121об",
           *marriage_month(Month.APRIL,
                        marriage(13, 25, reviewed=False,
@@ -147,7 +147,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="возраст невесты в сгибе не читается («2…»). Итого в мае один брак"),
                        ),
           ),
-        # Кадр 43 (л. 122об–123).
+        # ai: Кадр 43 (л. 122об–123).
     *page("122об",
           *marriage_month(Month.JULY,
                        marriage(15, 16, reviewed=False,
@@ -179,7 +179,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              witness4=person("Михаилъ", "Ивановъ", last_name_orig="Татаровъ", side=Side.BRIDE)),
                        ),
           ),
-        # Кадр 44 (л. 123об–124).
+        # ai: Кадр 44 (л. 123об–124).
     *page("123об",
           *marriage_month(Month.NOVEMBER,
                        marriage(18, 8, reviewed=False,
@@ -206,7 +206,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="возраст жениха читается «12» или «18» — принято 18"),
                        ),
           ),
-        # Кадр 45 (л. 124об–125).
+        # ai: Кадр 45 (л. 124об–125).
     *page("124об",
           *marriage_month(Month.NOVEMBER,
                        marriage(21, 10, reviewed=False,
@@ -235,7 +235,7 @@ zhuravkino_marriages_1904 = marriage_records(
                              comment="номер записи обрезан краем снимка — принят по порядку"),
                        ),
           ),
-        # Кадр 46 (л. 125об–126; конец ч. 2).
+        # ai: Кадр 46 (л. 125об–126; конец ч. 2).
     *page("125об",
           *marriage_month(Month.NOVEMBER,
                        marriage(24, 12, reviewed=False,

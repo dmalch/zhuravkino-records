@@ -1,15 +1,15 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Денянкин Фёдот Андреев — с. Жеравкина, Майданская волость, Спасский уезд,
-# Тамбовская губ. Surname Денянкин is likely the Журавкино family Деняпин
-# (п↔н scribal/OCR variant); to be confirmed on reconciliation.
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Денянкин Фёдот Андреев — с. Жеравкина, Майданская волость, Спасский уезд,
+# ai: Тамбовская губ. Surname Денянкин is likely the Журавкино family Деняпин
+# ai: (п↔н scribal/OCR variant); to be confirmed on reconciliation.
 zhuravkino_external_sources_1908 = external_source_records(
     "Журавкино",
     criminal_record(
         person("Федотъ", "Андреевъ", "Денянкинъ", status=PEASANT_MALE, residence="Журавкино"),
-        age=53,  # → birth year derived: 1908 − 53 = 1855
+        age=53,  # ai: → birth year derived: 1908 − 53 = 1855
         record_number=58492,
         date=EventDate(1908, Month.FEBRUARY, 1),
         source_url="https://viewer.rsl.ru/ru/rsl01005470081?page=33",

@@ -1,15 +1,15 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Булдышев Павел Степанов — printed «Байдановск. в., с. Журавнина» = Майдановская
-# волость, с. Журавкина (OCR: Б↔М, в↔к); surname Булдышев/Булдышов is a Журавкино
-# family. Спасский уезд, Тамбовская губ.
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Булдышев Павел Степанов — printed «Байдановск. в., с. Журавнина» = Майдановская
+# ai: волость, с. Журавкина (OCR: Б↔М, в↔к); surname Булдышев/Булдышов is a Журавкино
+# ai: family. Спасский уезд, Тамбовская губ.
 zhuravkino_external_sources_1913 = external_source_records(
     "Журавкино",
     criminal_record(
         person("Павелъ", "Степановъ", "Булдышевъ", status=PEASANT_MALE, residence="Журавкино"),
-        age=19,  # → birth year derived: 1913 − 19 = 1894
+        age=19,  # ai: → birth year derived: 1913 − 19 = 1894
         record_number=153238,
         date=EventDate(1913, Month.SEPTEMBER, 18),
         source_url="https://viewer.rsl.ru/ru/rsl01005494680?page=33",

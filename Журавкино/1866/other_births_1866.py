@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_LEGAL_WIFE, KAZENNYJ_PEASANT_MALE, MAIDEN
 
-# Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498а (сводная книга Спасскаго уѣзда),
-# найдены по OCR Яндексъ.Архива (docs/research/2026-10-30-yandex-other-parishes.md), прочитаны по сканамъ
-# 07.11.2026; reviewed=False. Внесены только записи, гдѣ журавкинецъ — родитель.
+# ai: Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498а (сводная книга Спасскаго уѣзда),
+# ai: найдены по OCR Яндексъ.Архива (docs/research/2026-10-30-yandex-other-parishes.md), прочитаны по сканамъ
+# ai: 07.11.2026; reviewed=False. Внесены только записи, гдѣ журавкинецъ — родитель.
 
 other_births_1866_korgoshino = birth_records(
     "ЦГАРМ", "57", "6", "498а", "Коргошино", "Троицкая",

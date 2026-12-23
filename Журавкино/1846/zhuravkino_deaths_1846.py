@@ -18,15 +18,15 @@ zhuravkino_deaths_1846 = death_records(
     1846,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(12, Gender.MALE, 27, 28,
+                       death(12, Gender.MALE, 27, 28, reviewed=False,
                              deceased=person("Карп", status=KAZENNYJ_PEASANT_SON), age="полгода",
                              relatives=[relative(person("Михаил", last_name_orig="Маркеев"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        ),
           ),
-        # Сплошной проход 01.11.2026 (кадры 23–27 = лл. 395об–399об): все остальные погребения книги до октября,
-    # reviewed=False — ждут вычитки владельцем. Запись м12 выше (Карпъ Маркеевъ) не тронута. Ноябрь и декабрь
-    # (лл. 400об и далее) в альбоме не сняты. Дни — смерть / погребение.
+        # ai: Сплошной проход 01.11.2026 (кадры 23–27 = лл. 395об–399об): все остальные погребения книги до октября,
+    # ai: reviewed=False — ждут вычитки владельцем. Запись м12 выше (Карпъ Маркеевъ) не тронута. Ноябрь и декабрь
+    # ai: (лл. 400об и далее) в альбоме не сняты. Дни — смерть / погребение.
     *page("395об",
           *death_month(Month.FEBRUARY,
                        death(1, Gender.MALE, 4, 5, reviewed=False,

@@ -1,13 +1,13 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 
-# Судимость («Ведомости справок о судимости», familio.org /catalogs/vss/) — Soviet-era
-# выпуск. Сямин Пётр Семёнович — с. Журавкина, Майданская волость, б. Спасский уезд,
-# Тамбовская губ. (no estate recorded in the 1926 gazette).
+# ai: Судимость («Ведомости справок о судимости», familio.org /catalogs/vss/) — Soviet-era
+# ai: выпуск. Сямин Пётр Семёнович — с. Журавкина, Майданская волость, б. Спасский уезд,
+# ai: Тамбовская губ. (no estate recorded in the 1926 gazette).
 zhuravkino_external_sources_1926 = external_source_records(
     "Журавкино",
     criminal_record(
         person("Пётр", "Семёнов", "Сямин", residence="Журавкино"),
-        age=29,  # → birth year derived: 1926 − 29 = 1897
+        age=29,  # ai: → birth year derived: 1926 − 29 = 1897
         record_number=12316,
         date=EventDate(1926, Month.DECEMBER, 16),
         source_url="https://viewer.rsl.ru/ru/rsl01005499645?page=161",

@@ -13,9 +13,9 @@ from verso.ru.dsl.statuses import (DEACON, DEACON_DAUGHTER, DYACHOK, DYACHOK_SON
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIDOW, MESHCHANIN,
                                    PRIEST, PRIEST_DAUGHTER_MAIDEN, SEXTON)
 
-# МК 1844, ЦГАРМ 57-1-412, кн. № 98, ч. 2 лл. 111об–115 (альбом Photos pk 3762; л. 115об чистый).
-# Прочитано сплошь 01.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-# Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+# ai: МК 1844, ЦГАРМ 57-1-412, кн. № 98, ч. 2 лл. 111об–115 (альбом Photos pk 3762; л. 115об чистый).
+# ai: Прочитано сплошь 01.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+# ai: Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
 
 zhuravkino_marriages_1844 = marriage_records(
     "ЦГАРМ", "57", "1", "412", "Журавкино", "Николаевская",

@@ -85,9 +85,9 @@ census = census_records(
                            age="?", parent_member=1, hidden=True,
                            comment="Отсутствует в РС 1834; супруга Фрола Андреева, дочь Лукьяна Михайлова — реконструировано для генеалогической цепочки"))
           , day=6, month=Month.MARCH),
-    # Семья 9 (Прокопий Иакимович) is recorded on лист 283 in the
-    # original document but numbered 9 in the source CSV — placed after
-    # семьи 7–8 to match the document's logical ordering.
+    # ai: Семья 9 (Прокопий Иакимович) is recorded on лист 283 in the
+    # ai: original document but numbered 9 in the source CSV — placed after
+    # ai: семьи 7–8 to match the document's logical ordering.
     *page("283",
           household("9",
                     member(1, person("Пракофий", "Акимов"), CensusRole.HEAD, age=43,

@@ -1,14 +1,14 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Булаев Егор Петров — с. Жеравкина, Майдановская волость, Спасский уезд,
-# Тамбовская губ.
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Булаев Егор Петров — с. Жеравкина, Майдановская волость, Спасский уезд,
+# ai: Тамбовская губ.
 zhuravkino_external_sources_1911 = external_source_records(
     "Журавкино",
     criminal_record(
         person("Егоръ", "Петровъ", "Булаевъ", status=PEASANT_MALE, residence="Журавкино"),
-        age=50,  # → birth year derived: 1911 − 50 = 1861
+        age=50,  # ai: → birth year derived: 1911 − 50 = 1861
         record_number=92044,
         date=EventDate(1911, Month.FEBRUARY, 25),
         source_url="https://viewer.rsl.ru/ru/rsl01005491878?page=27",

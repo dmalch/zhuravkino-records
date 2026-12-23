@@ -114,9 +114,9 @@ census = census_records(
                     member(7, person("Ольга"), CensusRole.DAUGHTER, ref_member=2, age=9),
                     member(8, person("Прасковья"), CensusRole.DAUGHTER, ref_member=2, age=2),
                     member(9, person("Ирина"), CensusRole.DAUGHTER, ref_member=2, age="0.5", birth_year=1849),
-                    # Жена Ерофея Прокофьева — сверено по скану. Раньше стояла
-                    # роль DAUGHTER, из-за чего она оказывалась дочерью
-                    # человека на год себя младше (make age-conflicts).
+                    # ai: Жена Ерофея Прокофьева — сверено по скану. Раньше стояла
+                    # ai: роль DAUGHTER, из-за чего она оказывалась дочерью
+                    # ai: человека на год себя младше (make age-conflicts).
                     member(10, person("Настасья", "Спиридонова"), CensusRole.WIFE, ref_member=5, age=20)),
           household("13",
                     member(1, person("Федот", "Герасимов"), CensusRole.HEAD, previous_age=64, departure_year=1848, departure_reason="умер"),
@@ -178,19 +178,19 @@ census = census_records(
                     member(11, person("Авдотья"), CensusRole.DAUGHTER, ref_member=4, age=1),
                     member(12, person("Иван"), CensusRole.SON, ref_member=3, age="0.5", birth_day=25, birth_month=Month.JANUARY, birth_year=1850, comment="От второй жены сын"),
                     member(13, person("Калина"), CensusRole.SON, ref_member=2, age=42, previous_age=25, birth_day=20, birth_month=Month.JULY, birth_year=1808),
-                    # В документе «Климов сын Родион» — описка писаря: отец
-                    # (член 13) Калина Егоров, ср. соседнюю запись «Калины
-                    # Егорова доч Настасья». Написанное сохраняем в patr_orig,
-                    # а отчество в дереве выводим от Калины через patr_old.
+                    # ai: В документе «Климов сын Родион» — описка писаря: отец
+                    # ai: (член 13) Калина Егоров, ср. соседнюю запись «Калины
+                    # ai: Егорова доч Настасья». Написанное сохраняем в patr_orig,
+                    # ai: а отчество в дереве выводим от Калины через patr_old.
                     member(14, person("Родион", "Климов", patr_old="Калинин"), CensusRole.SON,
                            ref_member=13,
                            age="0.5", departure_year=1836, departure_reason="умер", birth_year=1832,
                            comment="прошлая РС: 0.5 лет"),
                     member(15, person("Авдотья", "Киреева"), CensusRole.WIFE, ref_member=13, age=44),
-                    # В документе: «Калины Егорова доч Настасья» — отчества при
-                    # ней нет, оно выводится от отца (член 13). Раньше стояло
-                    # ref_member=14 — брат Родион, умерший в 1836 году, тогда
-                    # как Настасье в 1850 восемь лет.
+                    # ai: В документе: «Калины Егорова доч Настасья» — отчества при
+                    # ai: ней нет, оно выводится от отца (член 13). Раньше стояло
+                    # ai: ref_member=14 — брат Родион, умерший в 1836 году, тогда
+                    # ai: как Настасье в 1850 восемь лет.
                     member(16, person("Настасья"), CensusRole.DAUGHTER, ref_member=13, age=8)),
           ),
     *page("195об-196",
@@ -208,13 +208,13 @@ census = census_records(
                     member(11, person("Ирина", "Агафонова"), CensusRole.WIFE, ref_member=3, age=43),
                     member(12, person("Неонила"), CensusRole.DAUGHTER, ref_member=3, age=13),
                     member(13, person("Пелагея"), CensusRole.DAUGHTER, ref_member=3, age=6),
-                    # parent_member=18 снят 2026-08-20: он вешал ей отцом Никиту
-                    # Семёновича (м18, отца племянника Павла) — очевидно, по
-                    # совпадению отчества «Никитина». Венчание 1842 зап. 20
-                    # называет отца невесты: «Никита Осиповъ», т.е. Никита
-                    # Иосифович Рузаев, чья дочь Прасковья р. 20.07.1820 стоит в
-                    # РС 1834 двор 55 м10 — тот же 1820 год, что и age=30 здесь.
-                    # В этом дворе её отца нет, поэтому родительской ссылки нет.
+                    # ai: parent_member=18 снят 2026-08-20: он вешал ей отцом Никиту
+                    # ai: Семёновича (м18, отца племянника Павла) — очевидно, по
+                    # ai: совпадению отчества «Никитина». Венчание 1842 зап. 20
+                    # ai: называет отца невесты: «Никита Осиповъ», т.е. Никита
+                    # ai: Иосифович Рузаев, чья дочь Прасковья р. 20.07.1820 стоит в
+                    # ai: РС 1834 двор 55 м10 — тот же 1820 год, что и age=30 здесь.
+                    # ai: В этом дворе её отца нет, поэтому родительской ссылки нет.
                     member(14, person("Прасковья", "Никитина"), CensusRole.WIFE, ref_member=6, age=30),
                     member(15, person("Авдотья", "Иванова"), CensusRole.WIFE, ref_member=8, age=27),
                     member(16, person("Меланья"), CensusRole.DAUGHTER, ref_member=8, age=4),
@@ -589,12 +589,12 @@ census = census_records(
                     member(11, person("Михаил"), CensusRole.SON, ref_member=10, age=6, birth_day=4, birth_month=Month.JANUARY, birth_year=1844),
                     member(12, person("Матвей"), CensusRole.SON, ref_member=10, age=1, birth_day=8, birth_month=Month.NOVEMBER, birth_year=1846),
                     member(13, person("Ирина"), CensusRole.DAUGHTER, ref_member=4, age=9,
-                           # Ревизия пишет только «его же дочь Ирина» — матери не называет,
-                           # а жён у Флора две (чл. 5 и чл. 19), поэтому без явной привязки
-                           # генератор кладёт девочку в ОБА его союза. Мать даёт метрика:
-                           # МК 1842 зап. 14 — «Агафья Гаврилова», то есть чл. 19, первая
-                           # жена. Прежний secondary_ref_member=5 (Федосья) не опирался ни
-                           # на один источник.
+                           # ai: Ревизия пишет только «его же дочь Ирина» — матери не называет,
+                           # ai: а жён у Флора две (чл. 5 и чл. 19), поэтому без явной привязки
+                           # ai: генератор кладёт девочку в ОБА его союза. Мать даёт метрика:
+                           # ai: МК 1842 зап. 14 — «Агафья Гаврилова», то есть чл. 19, первая
+                           # ai: жена. Прежний secondary_ref_member=5 (Федосья) не опирался ни
+                           # ai: на один источник.
                            secondary_role=CensusRole.DAUGHTER, secondary_ref_member=19),
                     member(14, person("Авдотья", "Тарасова"), CensusRole.STEPDAUGHTER, ref_member=8, age=8),
                     member(15, person("Агафья", "Никитина"), CensusRole.WIFE, ref_member=8, age=29),
@@ -602,8 +602,8 @@ census = census_records(
                     member(17, person("Дарья"), CensusRole.DAUGHTER, ref_member=10, age=10),
                     member(18, person("Васса"), CensusRole.DAUGHTER, ref_member=10, age=4),
                     member(19, person("Агафья", "Гавриилова"), CensusRole.WIFE, ref_member=4, age="?", hidden=True,
-                           # departure_year=1840 снят: основания нет ни в РС (её там нет вовсе),
-                           # ни в метриках — а в МК 1842 зап. 14 она ещё мать новорождённой.
+                           # ai: departure_year=1840 снят: основания нет ни в РС (её там нет вовсе),
+                           # ai: ни в метриках — а в МК 1842 зап. 14 она ещё мать новорождённой.
                            )),
           ),
     *page("209об-210",
@@ -662,13 +662,13 @@ census = census_records(
                            ref_member=6, age=12, birth_day=28,
                            birth_month=Month.SEPTEMBER, birth_year=1838,
                            comment="Сын от первой жены",
-                           # 1-я жена = Ирина Алексеевна (ум.1838), скрытая м25.
+                           # ai: 1-я жена = Ирина Алексеевна (ум.1838), скрытая м25.
                            secondary_role=CensusRole.SON,
                            secondary_ref_member=25),
                     member(8, person("Демид"), CensusRole.SON,
                            ref_member=6, age=4, birth_day=8, birth_month=Month.AUGUST, birth_year=1846,
                            comment="Сын от второй жены",
-                           # 2-я жена = Настасья Артемова (м23).
+                           # ai: 2-я жена = Настасья Артемова (м23).
                            secondary_role=CensusRole.SON, secondary_ref_member=23),
                     member(9, person("Иван"), CensusRole.SON, ref_member=6, age="0.5", birth_day=1, birth_month=Month.JANUARY, birth_year=1850, secondary_role=CensusRole.SON, secondary_ref_member=23),
                     member(10, person("Федор", "Иванов", "Цыбин"), CensusRole.BROTHER, age=15,
@@ -836,7 +836,7 @@ census = census_records(
                     member(2, person("Матвей"), CensusRole.SON, previous_age=46, departure_year=1842, departure_reason="умер"),
                     member(3, person("Михаилъ"), CensusRole.SON, ref_member=2, age=36, previous_age=20),
                     member(4, person("Иванъ"), CensusRole.SON, ref_member=3, age=13, birth_day=1, birth_month=Month.JANUARY, birth_year=1838),
-                    # В книге «Михайлов» — отец Михаил (3), не Иван 13 лет (4): ref_member исправлен, отчество выводится (CPL012, 28.10.2026).
+                    # ai: В книге «Михайлов» — отец Михаил (3), не Иван 13 лет (4): ref_member исправлен, отчество выводится (CPL012, 28.10.2026).
                     member(5, person("Панфилъ"), CensusRole.SON, ref_member=3, age="0.5", birth_day=10, birth_month=Month.FEBRUARY, birth_year=1850),
                     member(6, person("Савелій", "Федоровъ"), CensusRole.GRANDSON, ref_member=2, age=19, previous_age=4, birth_day=13, birth_month=Month.AUGUST, birth_year=1831, parent_member=13),
                     member(7, person("Матвей"), CensusRole.SON, ref_member=6, age="2 мес", birth_day=30, birth_month=Month.JULY, birth_year=1850),

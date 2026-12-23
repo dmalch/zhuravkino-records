@@ -9,7 +9,7 @@ zhuravkino_births_1904 = birth_records(
     1904,
     *page("?",
           *birth_month(Month.MARCH,
-                       birth(30, Gender.MALE, 29, 30,
+                       birth(30, Gender.MALE, 29, 30, reviewed=False,
                              child=person("Георгий"),
                              father=person("Захар", "Иванов", last_name_orig="Тарасов"),
                              mother=person("Евдокия", "Антонова"),
@@ -17,14 +17,14 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("София", "Семенова", last_name_orig="Цыбезова")),
                        ),
           *birth_month(Month.MAY,
-                       birth(38, Gender.FEMALE, 12, 13,
+                       birth(38, Gender.FEMALE, 12, 13, reviewed=False,
                              child=person("Елена"),
                              father=person("Гавриил", "Яковлев", last_name_orig="Никулкин", status=SOLDIER, comment="уволенный в запас армии"),
                              mother=person("Параскева", "Егорова"),
                              god_parent1=person("Иван", "Гаврилов", last_name_orig="Марков", status=SOLDIER, comment="уволенный в запас армии"),
                              god_parent2=person("Александра", "Аггеева", last_name_orig="Никулкина", status=MAIDEN),
                              comment="Близнец; см. запись #39"),
-                       birth(39, Gender.MALE, 12, 13,
+                       birth(39, Gender.MALE, 12, 13, reviewed=False,
                              child=person("Петр"),
                              father=person("Гавриил", "Яковлев", last_name_orig="Никулкин", status=SOLDIER, comment="уволенный в запас армии"),
                              mother=person("Параскева", "Егорова"),
@@ -33,7 +33,7 @@ zhuravkino_births_1904 = birth_records(
                              comment="Близнец; см. запись #38"),
                        ),
           *birth_month(Month.SEPTEMBER,
-                       birth(81, Gender.MALE, 26, 27,
+                       birth(81, Gender.MALE, 26, 27, reviewed=False,
                              child=person("Иаков"),
                              father=person("Яков", "Филиппов", last_name_orig="Чудайкин"),
                              mother=person("Параскева", "Гаврилова"),
@@ -41,7 +41,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Параскева", "Костмина", last_name_orig="Тюжина")),
                        ),
           *birth_month(Month.DECEMBER,
-                       birth(98, Gender.MALE, 25, 26,
+                       birth(98, Gender.MALE, 25, 26, reviewed=False,
                              child=person("Стефан"),
                              father=person("Иван", "Гаврилов", last_name_orig="Котаев", status=SOLDIER, comment="уволенный в запас армии"),
                              mother=person("Агафья", "Тимофеева"),
@@ -49,7 +49,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Параскева", "Гаврилова", last_name_orig="Чудайкина")),
                        ),
           ),
-        # Прочитано по скану 02.11.2026 (сплошной проход), reviewed=False. Кадр k = развёрнутый лист (79+k)об–(80+k) для кадров 1–26; кадр 27 — повтор разворота 105об–106 (справка отогнута); кадры 28–37 = (78+k)об–(79+k).
+        # ai: Прочитано по скану 02.11.2026 (сплошной проход), reviewed=False. Кадр k = развёрнутый лист (79+k)об–(80+k) для кадров 1–26; кадр 27 — повтор разворота 105об–106 (справка отогнута); кадры 28–37 = (78+k)об–(79+k).
     *page("80об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 1, 1, reviewed=False,
@@ -130,7 +130,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Варвара", "Петрова", last_name_orig="Евланова", status=MAIDEN, residence="Авдалово")),
                        ),
           ),
-        # Кадры 3–5 (лл. 82об–84об).
+        # ai: Кадры 3–5 (лл. 82об–84об).
     *page("82об",
           *birth_month(Month.JANUARY,
                        birth(9, Gender.MALE, 19, 20, reviewed=False,
@@ -261,7 +261,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Марія", "Григорьева", last_name_orig="Сураева", status=MAIDEN, comment="отчество на сгибе")),
                        ),
           ),
-        # Кадры 6–7 (лл. 85об–86об).
+        # ai: Кадры 6–7 (лл. 85об–86об).
     *page("85об",
           *birth_month(Month.FEBRUARY,
                        birth(15, Gender.MALE, 17, 18, reviewed=False,
@@ -344,7 +344,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Евдокія", "Григорьева", last_name_orig="Тиброва", status="вдова священника", residence=None, comment="«вдова священническая села … Инсарскаго уѣзда Пензенской губерніи»")),
                        ),
           ),
-        # Кадры 8–10 (лл. 87об–89об); м30 (29/30 марта) — уже выложенная запись выше.
+        # ai: Кадры 8–10 (лл. 87об–89об); м30 (29/30 марта) — уже выложенная запись выше.
     *page("87об",
           *birth_month(Month.MARCH,
                        birth(23, Gender.FEMALE, 6, 7, reviewed=False,
@@ -443,7 +443,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Евдокія", "Никитина", last_name_orig="Блохина", residence="Авдалово")),
                        ),
           ),
-        # Кадры 10–11 (лл. 89об–90об).
+        # ai: Кадры 10–11 (лл. 89об–90об).
     *page("89об",
           *birth_month(Month.APRIL,
                        birth(32, Gender.MALE, 1, 2, reviewed=False,
@@ -514,7 +514,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Варвара", "Павлова", last_name_orig="Чепаева", status=MAIDEN)),
                        ),
           ),
-        # Кадр 12 (л. 91об).
+        # ai: Кадр 12 (л. 91об).
     *page("91об",
           *birth_month(Month.APRIL,
                        birth(35, Gender.FEMALE, 21, 22, reviewed=False,
@@ -557,7 +557,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Агафія", "Павлова", last_name_orig="Новикова", residence="Авдалово")),
                        ),
           ),
-        # Кадр 13 (л. 92об); м39/ж38 (близнецы 12/13 мая) — уже выложены выше.
+        # ai: Кадр 13 (л. 92об); м39/ж38 (близнецы 12/13 мая) — уже выложены выше.
     *page("92об",
           *birth_month(Month.MAY,
                        birth(38, Gender.MALE, 9, 10, reviewed=False,
@@ -593,7 +593,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Евфимія", "Яковлева", last_name_orig="Остапова", comment="отчество на сгибе («…ковлева»)")),
                        ),
           ),
-        # Кадры 14–15 (лл. 93об–94об).
+        # ai: Кадры 14–15 (лл. 93об–94об).
     *page("93об",
           *birth_month(Month.MAY,
                        birth(42, Gender.FEMALE, 25, 26, reviewed=False,
@@ -670,7 +670,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Дарія", "Михайлова", last_name_orig="Шлепина")),
                        ),
           ),
-        # Кадр 16 (л. 95об).
+        # ai: Кадр 16 (л. 95об).
     *page("95об",
           *birth_month(Month.JUNE,
                        birth(50, Gender.FEMALE, 14, 15, reviewed=False,
@@ -711,7 +711,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Татіана", "Николаева", last_name_orig="Лисова", residence="Авдалово", comment="фамилия читается неуверенно")),
                        ),
           ),
-        # Кадр 17 (л. 96об).
+        # ai: Кадр 17 (л. 96об).
     *page("96об",
           *birth_month(Month.JUNE,
                        birth(44, Gender.MALE, 22, 26, reviewed=False,
@@ -752,7 +752,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Акилина", "Петрова", last_name_orig="Сенаторова", residence="Авдалово")),
                        ),
           ),
-        # Кадр 18 (л. 97об).
+        # ai: Кадр 18 (л. 97об).
     *page("97об",
           *birth_month(Month.JUNE,
                        birth(47, Gender.MALE, 28, 28, reviewed=False,
@@ -795,7 +795,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Агафія", "Иванова", last_name_orig="Авксентьева", status=MAIDEN)),
                        ),
           ),
-        # Кадр 19 (л. 98об).
+        # ai: Кадр 19 (л. 98об).
     *page("98об",
           *birth_month(Month.JULY,
                        birth(61, Gender.FEMALE, 7, 8, reviewed=False,
@@ -844,7 +844,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Акилина", "Иванова", last_name_orig="Шлепина")),
                        ),
           ),
-        # Кадр 20 (л. 99об).
+        # ai: Кадр 20 (л. 99об).
     *page("99об",
           *birth_month(Month.JULY,
                        birth(53, Gender.MALE, 12, 13, reviewed=False,
@@ -885,7 +885,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анастасія", "Никифорова", last_name_orig="Минякова", status=MAIDEN, comment="фамилия читается неуверенно")),
                        ),
           ),
-        # Кадр 21 (л. 100об).
+        # ai: Кадр 21 (л. 100об).
     *page("100об",
           *birth_month(Month.JULY,
                        birth(56, Gender.MALE, 19, 20, reviewed=False,
@@ -926,7 +926,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Параскева", "Гавріилова", last_name_orig="Пуштаева", status=MAIDEN)),
                        ),
           ),
-        # Кадр 22 (л. 101об).
+        # ai: Кадр 22 (л. 101об).
     *page("101об",
           *birth_month(Month.JULY,
                        birth(60, Gender.MALE, 28, 29, reviewed=False,
@@ -969,7 +969,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Наталія", "Михайлова", last_name_orig="Сенькина", comment="отчество на сгибе")),
                        ),
           ),
-        # Кадр 23 (л. 102об).
+        # ai: Кадр 23 (л. 102об).
     *page("102об",
           *birth_month(Month.AUGUST,
                        birth(71, Gender.FEMALE, 9, 10, reviewed=False,
@@ -1010,7 +1010,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Пелагія", "Леонтьева", last_name_orig="Гришаткина", status=MAIDEN, residence=None)),
                        ),
           ),
-        # Кадр 24 (л. 103об).
+        # ai: Кадр 24 (л. 103об).
     *page("103об",
           *birth_month(Month.AUGUST,
                        birth(74, Gender.FEMALE, 14, 15, reviewed=False,
@@ -1051,7 +1051,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Параскева", "Семенова", last_name_orig="Бычкова")),
                        ),
           ),
-        # Кадр 25 (л. 104об).
+        # ai: Кадр 25 (л. 104об).
     *page("104об",
           *birth_month(Month.AUGUST,
                        birth(77, Gender.FEMALE, 27, 28, reviewed=False,
@@ -1094,7 +1094,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Ольга", "Ѳеодорова", last_name_orig="Чудайкина")),
                        ),
           ),
-        # Кадр 26 (л. 105об); на л. 106 (правая страница) подклеена справка сельсовета 1927 г.
+        # ai: Кадр 26 (л. 105об); на л. 106 (правая страница) подклеена справка сельсовета 1927 г.
     *page("105об",
           *birth_month(Month.SEPTEMBER,
                        birth(81, Gender.FEMALE, 4, 5, reviewed=False,
@@ -1138,7 +1138,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анна", "Ильина", last_name_orig="Кепляева", status=MAIDEN, residence=None, comment="отчество на сгибе")),
                        ),
           ),
-        # Кадр 28 (л. 106об).
+        # ai: Кадр 28 (л. 106об).
     *page("106об",
           *birth_month(Month.SEPTEMBER,
                        birth(85, Gender.FEMALE, 15, 16, reviewed=False,
@@ -1179,7 +1179,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Параскева", "Петрова", last_name_orig="Абмашкина", status=MAIDEN)),
                        ),
           ),
-        # Кадр 29 (л. 107об); м81 (26/27 сентября) — уже выложенная запись выше.
+        # ai: Кадр 29 (л. 107об); м81 (26/27 сентября) — уже выложенная запись выше.
     *page("107об",
           *birth_month(Month.SEPTEMBER,
                        birth(80, Gender.MALE, 24, 25, reviewed=False,
@@ -1208,7 +1208,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Елена", "Матвѣева", last_name_orig="Шлепина")),
                        ),
           ),
-        # Кадр 30 (л. 108об).
+        # ai: Кадр 30 (л. 108об).
     *page("108об",
           *birth_month(Month.OCTOBER,
                        birth(89, Gender.FEMALE, None, None, reviewed=False,
@@ -1250,7 +1250,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анна", "Павлова", last_name_orig="Морозова", status=MAIDEN, residence="Авдалово", comment="имя на сгибе («Ан…»); фамилия читается неуверенно («Мошкова»?)")),
                        ),
           ),
-        # Кадр 31 (л. 109об).
+        # ai: Кадр 31 (л. 109об).
     *page("109об",
           *birth_month(Month.OCTOBER,
                        birth(86, Gender.MALE, 9, 10, reviewed=False,
@@ -1291,7 +1291,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Варвара", "Яковлева", last_name_orig="Пушкина", status=MAIDEN, comment="«и дѣ[вица]» на сгибе")),
                        ),
           ),
-        # Кадр 32 (л. 110об).
+        # ai: Кадр 32 (л. 110об).
     *page("110об",
           *birth_month(Month.OCTOBER,
                        birth(97, Gender.FEMALE, 18, 19, reviewed=False,
@@ -1332,7 +1332,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анастасія", "Егорова", last_name_orig="Чудайкина", status=MAIDEN)),
                        ),
           ),
-        # Кадр 33 (л. 111об).
+        # ai: Кадр 33 (л. 111об).
     *page("111об",
           *birth_month(Month.NOVEMBER,
                        birth(101, Gender.FEMALE, 1, 1, reviewed=False,
@@ -1374,7 +1374,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анна", "?", last_name_orig="Авдѣева", status=MAIDEN, residence="Авдалово", comment="отчество на сгибе")),
                        ),
           ),
-        # Кадр 34 (л. 112об).
+        # ai: Кадр 34 (л. 112об).
     *page("112об",
           *birth_month(Month.NOVEMBER,
                        birth(90, Gender.MALE, 10, 11, reviewed=False,
@@ -1415,7 +1415,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Анастасія", "?", last_name_orig="Кузнецова", status=MAIDEN, comment="отчество на сгибе («…ланова»?), фамилия читается неуверенно")),
                        ),
           ),
-        # Кадр 35 (л. 113об).
+        # ai: Кадр 35 (л. 113об).
     *page("113об",
           *birth_month(Month.NOVEMBER,
                        birth(93, Gender.MALE, 27, 28, reviewed=False,
@@ -1458,7 +1458,7 @@ zhuravkino_births_1904 = birth_records(
                              god_parent2=person("Васса", "Митрофанова", last_name_orig="Чудайкина", comment="отчество на сгибе")),
                        ),
           ),
-        # Кадр 36 (л. 114об); м98 (25/26 декабря) — уже выложенная запись выше.
+        # ai: Кадр 36 (л. 114об); м98 (25/26 декабря) — уже выложенная запись выше.
     *page("114об",
           *birth_month(Month.DECEMBER,
                        birth(96, Gender.MALE, 19, 20, reviewed=False,
@@ -1494,7 +1494,7 @@ zhuravkino_births_1904 = birth_records(
                              comment="даты под знаком повтора; приняты по предыдущей записи (м98 — 25/26 декабря)"),
                        ),
           ),
-        # Кадр 37 (л. 115об; кадр снят издалека, весь разворот).
+        # ai: Кадр 37 (л. 115об; кадр снят издалека, весь разворот).
     *page("115об",
           *birth_month(Month.DECEMBER,
                        birth(114, Gender.FEMALE, 26, 27, reviewed=False,

@@ -18,15 +18,15 @@ zhuravkino_deaths_1848 = death_records(
     1848,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(31, Gender.MALE, 18, 19,
+                       death(31, Gender.MALE, 18, 19, reviewed=False,
                              deceased=person("Тит", status=KAZENNYJ_PEASANT_SON), age="полгода",
                              relatives=[relative(person("Михаил", "Стефанов", last_name_orig="Марков"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           ),
-        # Сплошной проход 02.11.2026 (кадры 24–33 = лл. 570об–579об; л. 569об–570 в альбоме нет): все остальные
-    # погребения книги, reviewed=False — ждут вычитки владельцем. Запись выше (м31 Тит, 18/19 августа) в книге та же.
-    # Июль–сентябрь 1848 — холерная эпидемия. Итог книги по нумерации: м47 ж31.
+        # ai: Сплошной проход 02.11.2026 (кадры 24–33 = лл. 570об–579об; л. 569об–570 в альбоме нет): все остальные
+    # ai: погребения книги, reviewed=False — ждут вычитки владельцем. Запись выше (м31 Тит, 18/19 августа) в книге та же.
+    # ai: Июль–сентябрь 1848 — холерная эпидемия. Итог книги по нумерации: м47 ж31.
     *page("570об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 13, 14, reviewed=False,

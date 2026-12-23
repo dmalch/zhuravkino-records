@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import KAZENNYJ_PEASANT_MALE, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Журавкинецъ въ книгѣ чужого прихода 1878 г. — ЦГАРМ 57-2-138 (сводная книга Темниковскаго уѣзда, разделъ
-# «Чершных» = с. Чермные), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
-# Церковь въ заголовкѣ книги не названа.
+# ai: Журавкинецъ въ книгѣ чужого прихода 1878 г. — ЦГАРМ 57-2-138 (сводная книга Темниковскаго уѣзда, разделъ
+# ai: «Чершных» = с. Чермные), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
+# ai: Церковь въ заголовкѣ книги не названа.
 
 other_births_1878_chermnye = birth_records(
     "ЦГАРМ", "57", "2", "138", "Чермные", "",

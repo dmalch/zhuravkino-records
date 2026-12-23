@@ -19,7 +19,7 @@ zhuravkino_births_1861 = birth_records(
     1861,
     *page("?",
           *birth_month(Month.MARCH,
-                       birth(10, Gender.FEMALE, 7, 12,
+                       birth(10, Gender.FEMALE, 7, 12, reviewed=False,
                              child=person("Дарья"),
                              father=person("Савелий", "Федоров"),
                              mother=person("Ирина", "Кирилова"),
@@ -27,7 +27,7 @@ zhuravkino_births_1861 = birth_records(
                              god_parent2=person("Наталья", "Калинникова", last_name_orig="Рузиева", last_name_modern_orth="Рузаева")),
                        ),
           *birth_month(Month.MAY,
-                       birth(20, Gender.MALE, 2, 7,
+                       birth(20, Gender.MALE, 2, 7, reviewed=False,
                              child=person("Епифан"),
                              father=person("Антон", "Семенов", last_name_orig="Тюжин"),
                              mother=person("Настасья", "Григорьева"),
@@ -35,7 +35,7 @@ zhuravkino_births_1861 = birth_records(
                              god_parent2=person("Васса", "Леонтьева")),
                        ),
           *birth_month(Month.JUNE,
-                       birth(20, Gender.FEMALE, 8, 11,
+                       birth(20, Gender.FEMALE, 8, 11, reviewed=False,
                              child=person("Акилина"),
                              father=person("Яков", "Перфилов", last_name_orig="Сандин"),
                              mother=person("Евдокия", "Григорьева"),
@@ -43,7 +43,7 @@ zhuravkino_births_1861 = birth_records(
                              god_parent2=person("Мавра", "Федотова")),
                        ),
           *birth_month(Month.JULY,
-                       birth(22, Gender.FEMALE, 8, 9,
+                       birth(22, Gender.FEMALE, 8, 9, reviewed=False,
                              child=person("Ольга"),
                              father=person("Трофим", "Никитин", last_name_orig="Сандин"),
                              mother=person("Марья", "Галактионова"),
@@ -51,9 +51,9 @@ zhuravkino_births_1861 = birth_records(
                              god_parent2=person("Васса", "Никитина", status=SOLDIER_WIFE)),
                        ),
           ),
-        # Ниже — записи, дочитанные сплошь 02.11.2026 по сканам (альбом Photos «1861», pk 1187, кадры 2–18; кадр k = лл. (116+k)об и (117+k)), reviewed=False — ждут вычитки владельцем.
-    # Восприемники записаны на обороте; лицевая сторона — только «кто совершалъ таинство» и подписи.
-    # С июля 1861 помещичьи крестьяне в книге местами названы «временнообязанными» — так и записано строкой.
+        # ai: Ниже — записи, дочитанные сплошь 02.11.2026 по сканам (альбом Photos «1861», pk 1187, кадры 2–18; кадр k = лл. (116+k)об и (117+k)), reviewed=False — ждут вычитки владельцем.
+    # ai: Восприемники записаны на обороте; лицевая сторона — только «кто совершалъ таинство» и подписи.
+    # ai: С июля 1861 помещичьи крестьяне в книге местами названы «временнообязанными» — так и записано строкой.
     *page("118об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.FEMALE, 1, 1, reviewed=False,

@@ -26,21 +26,21 @@ zhuravkino_deaths_1847 = death_records(
     1847,
     *page("?",
       *death_month(Month.AUGUST,
-          death(31, Gender.MALE, 16, 17,
+          death(31, Gender.MALE, 16, 17, reviewed=False,
                 deceased=person("Деомид", status=KAZENNYJ_PEASANT_SON), age=7,
                 relatives=[relative(person("Перфил", "Прокопьев", last_name_orig="Сандин"), Relationship.FATHER)],
                 cause_of_death=CONSUMPTION),
       ),
       *death_month(Month.OCTOBER,
-          death(42, Gender.MALE, 6, 7,
+          death(42, Gender.MALE, 6, 7, reviewed=False,
                 deceased=person("Петр", status=KAZENNYJ_PEASANT_SON), age="6 м",
                 relatives=[relative(person("Антон", "Семенов", last_name_orig="Сандин"), Relationship.FATHER)],
                 cause_of_death=PLEURISY),
       ),
     ),
-        # Сплошной проход 02.11.2026 (кадры 27–38 = лл. 796об–807об): все остальные погребения книги, reviewed=False —
-    # ждут вычитки владельцем. Записи м31 и м42 выше не тронуты. Зимой 1847 — эпидемия кори («отъ коря»),
-    # летом — оспа. Итог книги: м45 ж60. Дни — смерть / погребение.
+        # ai: Сплошной проход 02.11.2026 (кадры 27–38 = лл. 796об–807об): все остальные погребения книги, reviewed=False —
+    # ai: ждут вычитки владельцем. Записи м31 и м42 выше не тронуты. Зимой 1847 — эпидемия кори («отъ коря»),
+    # ai: летом — оспа. Итог книги: м45 ж60. Дни — смерть / погребение.
     *page("796об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 1, 2, reviewed=False,

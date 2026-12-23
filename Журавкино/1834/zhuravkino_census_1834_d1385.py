@@ -29,7 +29,7 @@ census = census_records(
                     member(2, person("Ефросинья", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, age=48),
                     member(3, person("Федоръ", status=YASAK_PEASANT_MALE), CensusRole.SON, age=24, previous_age=6, comment="Киреев сын Федор"),
                     member(4, person("Степанида", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, ref_member=3, age=25),
-                    # Сверено со сканом 28.10.2026: дочь Федора (3); отчество «Киреева» было вписано ошибочно, теперь выводится от отца (CPL012).
+                    # ai: Сверено со сканом 28.10.2026: дочь Федора (3); отчество «Киреева» было вписано ошибочно, теперь выводится от отца (CPL012).
                     member(5, person("Наталья", status=YASAK_PEASANT_FEMALE), CensusRole.DAUGHTER, 3, age=5)),
           household("4",
                     member(1, person("Емельян", "Егоров", status=YASAK_PEASANT_MALE), CensusRole.HEAD, age=67, previous_age=49),
@@ -674,8 +674,8 @@ census = census_records(
                     member(2, person("Гардей", status=YASAK_PEASANT_MALE), CensusRole.SON, age=66, previous_age=48, comment="Федотов сын Гардей"),
                     member(3, person("Наталья", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, ref_member=2, age=63),
                     member(4, person("Пимон", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=2, age=35, previous_age=17, comment="Гардеев сын Пимон"),
-                    # Возраст перечитан по скану 24.09.2026 (л. 230, кадр 16): «25» — петлевая «2», как в «25»
-                    # Михаила Гардеева, не «3» из «35» мужа; было 35. Сходится с РС 1850 (41) и детьми 1835–1845.
+                    # ai: Возраст перечитан по скану 24.09.2026 (л. 230, кадр 16): «25» — петлевая «2», как в «25»
+                    # ai: Михаила Гардеева, не «3» из «35» мужа; было 35. Сходится с РС 1850 (41) и детьми 1835–1845.
                     member(5, person("Анна", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, ref_member=4, age=25, comment="вторая жена"),
                     member(6, person("Феофан", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=4, age=12, comment="Пимонов сын Феофан"),
                     member(7, person("Силантий", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=4, age=9, comment="Пимонов сын Силантий"),
@@ -709,7 +709,7 @@ census = census_records(
                     member(7, person("Аксинья", status=YASAK_PEASANT_FEMALE), CensusRole.DAUGHTER, ref_member=4, age=1, comment="от второй жены")),
           household("54",
                     member(1, person("Осип", "Иванов", status=YASAK_PEASANT_MALE), CensusRole.HEAD, age=50, previous_age=32),
-                    # «65» (прежде читалось «63»: у второй цифры плоский верх, не как у «3» в «33» ниже; кадр 17)
+                    # ai: «65» (прежде читалось «63»: у второй цифры плоский верх, не как у «3» в «33» ниже; кадр 17)
                     member(2, person("Екатерина", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, age=65),
                     member(3, person("Антроп", status=YASAK_PEASANT_MALE), CensusRole.SON, age=31, previous_age=13, comment="Осипа Иванова сын Антроп"),
                     member(4, person("Марья", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, ref_member=3, age=33),
@@ -943,16 +943,16 @@ census = census_records(
                     member(6, person("Митрофан", "Кондратьев", status=YASAK_PEASANT_MALE), CensusRole.SON, age=17,
                            previous_age=17, departure_year=1820, departure_reason="отдан в рекруты",
                            comment="Кандратия Артемова другой сын Митрофан")),
-          # Строка 3 («вторая жена Наталья, 35») прочитана по скану 19.09.2026 (ГАТО
-          # 12-1-1385, л. 236, кадр 22) — расшифровка верна, имя в подлиннике именно
-          # «Наталья». Но это имя ПЕРВОЙ жены, поставленное писцом против строки второй:
-          # метрики называют законной женой Егора Иванова Кулькова Параскеву Степанову
-          # и за полтора года до ревизии (1832, рожд. №17 — Васса), и через полтора после
-          # (1835 №32, 1837 №17, 1840 №10), а умирает она женой в 1842 (смерть №10, 45 лет
-          # ⇒ род. ок. 1797, что и даёт ревизские 35). Невеста 1811 года при брачном
-          # возрасте 16–21 рождена ок. 1790–1795 и в 1834 ей 39–44. Идентификация строки 3
-          # с Параскевой записана в generate_config_names.py; здесь имя оставлено как в
-          # источнике. Дети распределены так, как их делит сама сказка.
+          # ai: Строка 3 («вторая жена Наталья, 35») прочитана по скану 19.09.2026 (ГАТО
+          # ai: 12-1-1385, л. 236, кадр 22) — расшифровка верна, имя в подлиннике именно
+          # ai: «Наталья». Но это имя ПЕРВОЙ жены, поставленное писцом против строки второй:
+          # ai: метрики называют законной женой Егора Иванова Кулькова Параскеву Степанову
+          # ai: и за полтора года до ревизии (1832, рожд. №17 — Васса), и через полтора после
+          # ai: (1835 №32, 1837 №17, 1840 №10), а умирает она женой в 1842 (смерть №10, 45 лет
+          # ai: ⇒ род. ок. 1797, что и даёт ревизские 35). Невеста 1811 года при брачном
+          # ai: возрасте 16–21 рождена ок. 1790–1795 и в 1834 ей 39–44. Идентификация строки 3
+          # ai: с Параскевой записана в generate_config_names.py; здесь имя оставлено как в
+          # ai: источнике. Дети распределены так, как их делит сама сказка.
           household("75",
                     member(1, person("Иван", "Федоров", status=YASAK_PEASANT_MALE), CensusRole.HEAD, previous_age=57, departure_year=1831, departure_reason="умер"),
                     member(2, person("Егор", status=YASAK_PEASANT_MALE), CensusRole.SON, age=39, previous_age=21, comment="Ивана Федорова сын Егор"),
@@ -1217,9 +1217,9 @@ census = census_records(
                     member(17, person("Марфа", status=YASAK_PEASANT_FEMALE), CensusRole.DAUGHTER, ref_member=14, age=7),
                     member(18, person("Мартын", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=14, age=5, comment="Алексеев сын Мартын"),
                     member(19, person("Родион", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=14, age=2, comment="Алексеев сын Родион"),
-                    # Ни возраста, ни года рождения: сказка его не называет (скан л. 241 —
-                    # внуки Иван и Алексей Егоровы записаны без отца), а 1832 внесла миграция
-                    # из расчётного столбца CSV. Родился ок. 1772 по РС 1795, умер до ревизии 1816.
+                    # ai: Ни возраста, ни года рождения: сказка его не называет (скан л. 241 —
+                    # ai: внуки Иван и Алексей Егоровы записаны без отца), а 1832 внесла миграция
+                    # ai: из расчётного столбца CSV. Родился ок. 1772 по РС 1795, умер до ревизии 1816.
                     member(20, person("Егор", "Никифоров", status=YASAK_PEASANT_MALE), CensusRole.SON, age="?",
                            hidden=True,
                            comment="Отсутствует в РС 1834; персона добавлена вручную по другим материалам.")),

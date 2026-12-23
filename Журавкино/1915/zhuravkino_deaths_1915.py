@@ -1,16 +1,16 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
-from verso.ru.dsl.causes_of_death import (CONSUMPTION, DIARRHEA, DROPSY, MEASLES, NATURAL, PARALYSIS,
-                                          PNEUMONIA, SCARLATINA, SEIZURE, STOMACH, WEAKNESS)
+from verso.ru.dsl.causes_of_death import (CONSUMPTION, DIARRHEA, DROPSY, DYSENTERY, MEASLES, NATURAL,
+                                          PARALYSIS, PNEUMONIA, SCARLATINA, SEIZURE, STOMACH, WEAKNESS)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_SON, PEASANT_WIDOW
 
-# Журавкино 1915 — ЦГАРМ 57-4-1244, ч. 3 «объ умершихъ», лл. 91об–107об (альбомъ Photos «1915»,
-# pk 1221, файлы 92–108; файлъ N = разворотъ (N−1)об + N). Прочитано 06.11.2026 сплошь, новыя
-# записи reviewed=False; шесть записей page("?") внесены раньше и не тронуты (м22, м35, м36, м45,
-# м48, м63). Итоги мѣсяцевъ сходятся со счетомъ: м68, ж38 — всѣ номера на мѣстѣ (итогъ ноября
-# писецъ не дописалъ). Лѣта младенцевъ сличены съ крещеніями 1915 г., гдѣ ребенокъ нашелся.
-# Второй экземпляръ — ЦГАРМ 57-8-87 (сканы Яндекса 389–416): 07.11.2026 по нему сверены сомнительныя
-# мѣста; расхожденія исправлены и помѣчены «по 2-му экз. 57-8-87 (сканъ N)».
+# ai: Журавкино 1915 — ЦГАРМ 57-4-1244, ч. 3 «объ умершихъ», лл. 91об–107об (альбомъ Photos «1915»,
+# ai: pk 1221, файлы 92–108; файлъ N = разворотъ (N−1)об + N). Прочитано 06.11.2026 сплошь, новыя
+# ai: записи reviewed=False; шесть записей page("?") внесены раньше и не тронуты (м22, м35, м36, м45,
+# ai: м48, м63). Итоги мѣсяцевъ сходятся со счетомъ: м68, ж38 — всѣ номера на мѣстѣ (итогъ ноября
+# ai: писецъ не дописалъ). Лѣта младенцевъ сличены съ крещеніями 1915 г., гдѣ ребенокъ нашелся.
+# ai: Второй экземпляръ — ЦГАРМ 57-8-87 (сканы Яндекса 389–416): 07.11.2026 по нему сверены сомнительныя
+# ai: мѣста; расхожденія исправлены и помѣчены «по 2-му экз. 57-8-87 (сканъ N)».
 
 
 zhuravkino_deaths_1915 = death_records(
@@ -18,34 +18,34 @@ zhuravkino_deaths_1915 = death_records(
     1915,
     *page("?",
           *death_month(Month.APRIL,
-                       death(22, Gender.MALE, 23, 24,
+                       death(22, Gender.MALE, 23, 24, reviewed=False,
                              deceased=person("Карп", "Яковлев", last_name_orig="Сандин"), age=53,
                              cause_of_death=SEIZURE),
                        ),
           *death_month(Month.JULY,
-                       death(35, Gender.MALE, 17, 18,
+                       death(35, Gender.MALE, 17, 18, reviewed=False,
                              deceased=person("Петр", status=PEASANT_SON), age="8 мес",
                              relatives=[relative(person("Егор", "Павлов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
-                       death(36, Gender.MALE, 18, 19,
+                       death(36, Gender.MALE, 18, 19, reviewed=False,
                              deceased=person("Косьма", status=PEASANT_SON), age="8 мес",
                              relatives=[relative(person("Софроний", "Павлов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           *death_month(Month.AUGUST,
-                       death(45, Gender.MALE, 18, 19,
+                       death(45, Gender.MALE, 18, 19, reviewed=False,
                              deceased=person("Матвей", status=PEASANT_SON), age=1,
                              relatives=[relative(person("Степан", "Феодоров", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           *death_month(Month.SEPTEMBER,
-                       death(48, Gender.MALE, 2, 3,
+                       death(48, Gender.MALE, 2, 3, reviewed=False,
                              deceased=person("Иван", status=PEASANT_SON), age="1 нед",
                              relatives=[relative(person("Прохор", "Иванов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=WEAKNESS),
                        ),
           *death_month(Month.NOVEMBER,
-                       death(63, Gender.MALE, 25, 26,
+                       death(63, Gender.MALE, 25, 26, reviewed=False,
                              deceased=person("Иван", status=PEASANT_SON), age="2 м",
                              relatives=[relative(person("Евдоким", "Сергеев", last_name_orig="Тюжин"), Relationship.FATHER)],
                              cause_of_death=WEAKNESS),
@@ -323,7 +323,7 @@ zhuravkino_deaths_1915 = death_records(
                        death(18, Gender.FEMALE, 9, 10, reviewed=False,
                              deceased=person("Александра"), age=5,
                              relatives=[relative(person("Андрей", "Давыдовъ", last_name_orig="Сураевъ"), Relationship.FATHER)],
-                             cause_of_death="дизентерія",
+                             cause_of_death=DYSENTERY,
                              comment="«отъ дизентеріи»"),
                        death(33, Gender.MALE, 11, 12, reviewed=False,
                              deceased=person("Григорій", "Григорьевъ", last_name_orig="Якушкинъ"), age=70,

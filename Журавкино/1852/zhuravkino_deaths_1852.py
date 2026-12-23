@@ -11,9 +11,9 @@ from verso.ru.dsl.causes_of_death import (CHILDBIRTH, COLD, COLIC, DIARRHEA, DRO
 from verso.ru.dsl.statuses import (DEACON, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, PRIEST,
                                    PRIEST_DAUGHTER, SOLDIER_WIFE, WIDOW)
 
-# МК 1852, ЦГАРМ 57-1-425а (кн. № 45), ч. 3 лл. 809об–816об (альбом Photos «1852», pk 1162, кадры 28–35).
-# Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-# 48 погребений (м27, ж21); в декабре умерших не было.
+# ai: МК 1852, ЦГАРМ 57-1-425а (кн. № 45), ч. 3 лл. 809об–816об (альбом Photos «1852», pk 1162, кадры 28–35).
+# ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+# ai: 48 погребений (м27, ж21); в декабре умерших не было.
 
 zhuravkino_deaths_1852 = death_records(
     "ЦГАРМ", "57", "1", "425а", "Журавкино", "Николаевская",

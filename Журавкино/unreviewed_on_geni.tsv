@@ -1,0 +1,372 @@
+# Unreviewed records already on Geni — the review ratchet (verso/core/ratchet.py).
+# A record with reviewed=False reaches Geni only while its fingerprint is here; a new
+# one, or one changed without a review, is held. Lines only shrink: a review in Verso
+# and `verso review-ratchet --prune` strike them; never add one by hand.
+# A record changed without a review stays on Geni only if its line is rebound
+# (`verso review-ratchet --rebind`): the same call, number, sex and leaf, line for line.
+# file	fingerprint	record
+1843/zhuravkino_births_1843.py	7f1cfab86ff9e9f9	birth 15 м, л. ?
+1843/zhuravkino_births_1843.py	913bcc0d4b3fe1b5	birth 14 м, л. ?
+1843/zhuravkino_births_1843.py	c7667a4f35164dbf	birth 26 м, л. ?
+1843/zhuravkino_births_1843.py	25064ae3a7ce40e9	birth 32 м, л. ?
+1843/zhuravkino_deaths_1843.py	75dd58b546276ec3	death 1 ж, л. ?
+1843/zhuravkino_deaths_1843.py	ab8961c54e7b56cf	death 7 ж, л. ?
+1843/zhuravkino_deaths_1843.py	8d44e8ff58566708	death 14 м, л. ?
+1843/zhuravkino_deaths_1843.py	08377000773d4a46	death 21 м, л. ?
+1845/zhuravkino_births_1845.py	91438d15978a13ea	birth 13 ж, л. ?
+1845/zhuravkino_births_1845.py	7b1e301cff0dfc1a	birth 19 м, л. ?
+1845/zhuravkino_births_1845.py	e2170f390d099a0c	birth 20 м, л. ?
+1845/zhuravkino_births_1845.py	ee40bab42156a384	birth 23 ж, л. ?
+1845/zhuravkino_births_1845.py	2494fe34d91bab39	birth 42 м, л. ?
+1845/zhuravkino_deaths_1845.py	162208a90e64eb73	death 26 м, л. ?
+1845/zhuravkino_marriages_1845.py	f8eb0620750c12dd	marriage 17, л. ?
+1846/zhuravkino_births_1846.py	ee948cc7c2a49c5e	birth 2 ж, л. ?
+1846/zhuravkino_births_1846.py	7c99f1df4c20a0ee	birth 15 м, л. ?
+1846/zhuravkino_births_1846.py	725ee7c861716669	birth 27 м, л. ?
+1846/zhuravkino_births_1846.py	d52b1443866806d1	birth 42 ж, л. ?
+1846/zhuravkino_deaths_1846.py	97e36362e36e0aff	death 12 м, л. ?
+1847/zhuravkino_births_1847.py	6a26530aa13d2102	birth 13 м, л. ?
+1847/zhuravkino_births_1847.py	cc2f8aa54ebaa4ed	birth 18 м, л. ?
+1847/zhuravkino_births_1847.py	a0ea99679c35f7d0	birth 19 ж, л. ?
+1847/zhuravkino_births_1847.py	f1ccf4102ba2a2da	birth 32 ж, л. ?
+1847/zhuravkino_deaths_1847.py	d9278e2fe35b90e7	death 31 м, л. ?
+1847/zhuravkino_deaths_1847.py	49303dc8a4645dd9	death 42 м, л. ?
+1847/zhuravkino_marriages_1847.py	ba0fa28e8ed77dcb	marriage 16, л. ?
+1848/zhuravkino_births_1848.py	88e9794939311599	birth 3 м, л. ?
+1848/zhuravkino_births_1848.py	e893d879943296a8	birth 7 м, л. ?
+1848/zhuravkino_births_1848.py	02fca13cfa41807e	birth 15 ж, л. ?
+1848/zhuravkino_births_1848.py	cf349f76bb259776	birth 14 м, л. ?
+1848/zhuravkino_births_1848.py	64b229373f26e1f3	birth 23 м, л. ?
+1848/zhuravkino_births_1848.py	95bdabdfde0de41a	birth 28 ж, л. ?
+1848/zhuravkino_births_1848.py	bc9c52b5dae522dc	birth 35 ж, л. ?
+1848/zhuravkino_deaths_1848.py	c0b026bc9c181466	death 31 м, л. ?
+1848/zhuravkino_marriages_1848.py	036ac8f77d01e8fd	marriage 11, л. ?
+1849/zhuravkino_births_1849.py	17357b37982fb6a8	birth 16 ж, л. ?
+1849/zhuravkino_births_1849.py	ba10f6da2a8ed27e	birth 15 м, л. ?
+1849/zhuravkino_births_1849.py	0c40183797e03465	birth 21 м, л. ?
+1849/zhuravkino_births_1849.py	60ea0b6719e200a8	birth 31 ж, л. ?
+1849/zhuravkino_births_1849.py	042fe5934d6e4c64	birth 24 м, л. ?
+1849/zhuravkino_births_1849.py	27ecb21370e3d93d	birth 32 ж, л. ?
+1849/zhuravkino_births_1849.py	df4b3823e29bc6c0	birth 30 м, л. ?
+1849/zhuravkino_deaths_1849.py	5a9465b10be3e70f	death 14 м, л. ?
+1849/zhuravkino_marriages_1849.py	4cc9af61a51c438c	marriage 8, л. ?
+1850/zhuravkino_births_1850.py	c2f60bf03333ff0b	birth 2 м, л. ?
+1850/zhuravkino_births_1850.py	0e3271a81733d3f4	birth 30 ж, л. ?
+1850/zhuravkino_births_1850.py	0ab061ea6498617c	birth 41 м, л. ?
+1850/zhuravkino_deaths_1850.py	4a6dda16b02faaa1	death 36 м, л. ?
+1850/zhuravkino_deaths_1850.py	fc126ba3ad7c5282	death 37 м, л. ?
+1851/zhuravkino_births_1851.py	a595c9d8f635394b	birth 3 м, л. ?
+1851/zhuravkino_births_1851.py	54679d43837697f7	birth 6 ж, л. ?
+1851/zhuravkino_deaths_1851.py	708c5e5fcb3c1fde	death 8 ж, л. ?
+1851/zhuravkino_deaths_1851.py	73ba96ac7e09eb9e	death 13 м, л. ?
+1851/zhuravkino_deaths_1851.py	20867f5a3877363a	death 41 ж, л. ?
+1851/zhuravkino_deaths_1851.py	6c1e9aa71ac27e9c	death 45 ж, л. ?
+1851/zhuravkino_marriages_1851.py	3d59d45701ab5e6b	marriage 13, л. ?
+1852/zhuravkino_births_1852.py	67e6f2dc31acc507	birth 9 ж, л. ?
+1852/zhuravkino_births_1852.py	4a52390bcd02e7a2	birth 10 ж, л. 785
+1852/zhuravkino_births_1852.py	0a59deba3fb61b4a	birth 17 м, л. ?
+1852/zhuravkino_births_1852.py	705f208fe62a49ed	birth 37 м, л. ?
+1853/zhuravkino_births_1853.py	e9efc4157082fcf7	birth 4 м, л. ?
+1853/zhuravkino_births_1853.py	05a44d24c93481d2	birth 7 ж, л. ?
+1853/zhuravkino_births_1853.py	ae4ed8da7c7d828e	birth 11 м, л. ?
+1853/zhuravkino_births_1853.py	53a440151e37a6fd	birth 18 м, л. ?
+1853/zhuravkino_births_1853.py	2d0d13bae70a9340	birth 23 м, л. ?
+1853/zhuravkino_births_1853.py	1eec3cfc1d29ed58	birth 24 м, л. ?
+1853/zhuravkino_births_1853.py	71e57f7c1d5c90ed	birth 31 м, л. ?
+1853/zhuravkino_births_1853.py	9117bf6ebd6e7af7	birth 39 ж, л. ?
+1853/zhuravkino_births_1853.py	26875699fb9002ff	birth 41 ж, л. ?
+1853/zhuravkino_deaths_1853.py	b6ab5abcb3579986	death 22 м, л. ?
+1853/zhuravkino_marriages_1853.py	17bca90244788786	marriage 10, л. ?
+1854/zhuravkino_births_1854.py	67aeda74298898fd	birth 12 м, л. ?
+1854/zhuravkino_births_1854.py	0f619899be63d983	birth 13 м, л. 21
+1854/zhuravkino_births_1854.py	e18e19ee8276b54f	birth 46 ж, л. ?
+1854/zhuravkino_deaths_1854.py	eeaee54aa3887078	death 1 ж, л. ?
+1854/zhuravkino_deaths_1854.py	d1ccf012367c5261	death 4 м, л. ?
+1854/zhuravkino_deaths_1854.py	64d5d8025d087785	death 19 ж, л. ?
+1854/zhuravkino_marriages_1854.py	1c825ca1de1d6eeb	marriage 8, л. ?
+1855/zhuravkino_births_1855.py	2d31774cbaa9aa16	birth 8 ж, л. ?
+1855/zhuravkino_births_1855.py	96de30e5c194bc30	birth 10 ж, л. ?
+1855/zhuravkino_births_1855.py	06818d985ab7ffb4	birth 19 ж, л. ?
+1855/zhuravkino_births_1855.py	1da7c0323fc8fdb4	birth 21 ж, л. ?
+1855/zhuravkino_births_1855.py	020d095c8b1149de	birth 27 ж, л. ?
+1856/zhuravkino_births_1856.py	bf07f9273392b4d2	birth 4 м, л. ?
+1856/zhuravkino_births_1856.py	42635b39dd58789c	birth 22 м, л. ?
+1856/zhuravkino_deaths_1856.py	dd42f5cd3ff03900	death 14 ж, л. ?
+1856/zhuravkino_marriages_1856.py	e87d57838a19df3d	marriage 3, л. 176об
+1856/zhuravkino_marriages_1856.py	578adbd8b2d9e3ec	marriage 16, л. 180об
+1856/zhuravkino_marriages_1856.py	b671fa0cf04433e7	marriage 20, л. 180об
+1857/zhuravkino_births_1857.py	a4346dc89dbfeb86	birth 3 ж, л. ?
+1857/zhuravkino_births_1857.py	861ef643a4159279	birth 17 м, л. ?
+1857/zhuravkino_births_1857.py	2a453be3b99520ae	birth м, л. ?
+1857/zhuravkino_births_1857.py	4b39785e182c1a14	birth 38 м, л. ?
+1858/zhuravkino_births_1858.py	3e2be6993e5b9ef5	birth 8 м, л. ?
+1858/zhuravkino_births_1858.py	06035c3ee35b2cc5	birth 9 м, л. ?
+1858/zhuravkino_births_1858.py	a224f8bdf9817e14	birth 15 м, л. ?
+1858/zhuravkino_births_1858.py	11ecc8cc78c8c23f	birth 18 ж, л. ?
+1859/zhuravkino_births_1859.py	874f419861de146e	birth 11 м, л. 482
+1859/zhuravkino_births_1859.py	980730ca7a92f565	birth 14 ж, л. ?
+1859/zhuravkino_births_1859.py	da429e017d830c68	birth 13 м, л. ?
+1859/zhuravkino_births_1859.py	6d0d887b48767fe6	birth 37 м, л. ?
+1859/zhuravkino_deaths_1859.py	cef62da76e39eccc	death 3 м, л. ?
+1859/zhuravkino_deaths_1859.py	5ca5cde00f5cb032	death 1 ж, л. ?
+1860/zhuravkino_births_1860.py	c00918f3a6583c1d	birth 33 ж, л. ?
+1860/zhuravkino_deaths_1860.py	bdee84d898064e33	death 14 ж, л. ?
+1860/zhuravkino_marriages_1860.py	b10665d5df4091c7	marriage 6, л. ?
+1861/zhuravkino_births_1861.py	f9d47594bd0ca522	birth 10 ж, л. ?
+1861/zhuravkino_births_1861.py	8504bd7aa919dca5	birth 20 м, л. ?
+1861/zhuravkino_births_1861.py	ac2a6bf5197ab20f	birth 20 ж, л. ?
+1861/zhuravkino_births_1861.py	3ba9bb327d0a2da2	birth 22 ж, л. ?
+1861/zhuravkino_deaths_1861.py	94a97477a5609d74	death 15 м, л. ?
+1863/zhuravkino_births_1863.py	34dea752850cbc71	birth 1 м, л. ?
+1866/zhuravkino_births_1866.py	ac671274e75f933e	birth 2 м, л. 308об
+1866/zhuravkino_births_1866.py	6fe74e4ce6d73d06	birth 11 м, л. 311об
+1866/zhuravkino_births_1866.py	b18bbf69ac97c713	birth 10 ж, л. 312об
+1866/zhuravkino_births_1866.py	5fb5e16cbfbb3e2c	birth 17 ж, л. 316об
+1866/zhuravkino_births_1866.py	1e17539aadaf7c38	birth 32 м, л. 318об
+1866/zhuravkino_deaths_1866.py	d52cbeb9057d5017	death 6 ж, л. ?
+1866/zhuravkino_deaths_1866.py	4dcf12c9933437fb	death 9 ж, л. ?
+1866/zhuravkino_deaths_1866.py	26d9f0e098af4b52	death 20 ж, л. ?
+1866/zhuravkino_marriages_1866.py	6bce0a0a8e794359	marriage 17, л. ?
+1866/zhuravkino_marriages_1866.py	1370c7cce7a2c304	marriage 18, л. ?
+1880/zhuravkino_births_1880.py	a4872ae984ed80a5	birth 27 ж, л. ?
+1880/zhuravkino_births_1880.py	1ba5f6edb6a79f45	birth 34 м, л. ?
+1880/zhuravkino_births_1880.py	296e6cca0d4c9e4b	birth 40 ж, л. ?
+1880/zhuravkino_births_1880.py	1d79ca60fceb1b23	birth 63 м, л. ?
+1880/zhuravkino_deaths_1880.py	b653b20dd5321a83	death 15 ж, л. ?
+1880/zhuravkino_deaths_1880.py	acfe618e22a771fb	death 24 м, л. ?
+1880/zhuravkino_deaths_1880.py	db5ce442a2a72f1d	death 6 м, л. ?
+1880/zhuravkino_deaths_1880.py	9571847df9999022	death 13 м, л. ?
+1880/zhuravkino_deaths_1880.py	eddc3333b26c853b	death 14 м, л. ?
+1880/zhuravkino_deaths_1880.py	55f431dd497d06b3	death 17 ж, л. ?
+1880/zhuravkino_marriages_1880.py	4cbfdc9b521d5a10	marriage 2, л. ?
+1880/zhuravkino_marriages_1880.py	b449ae53532a64b1	marriage 6, л. ?
+1880/zhuravkino_marriages_1880.py	ad2f4c91759d218f	marriage 20, л. ?
+1880/zhuravkino_marriages_1880.py	3c3894a6d399afb4	marriage 27, л. ?
+1880/zhuravkino_marriages_1880.py	1c0988674af85186	marriage 32, л. ?
+1880/zhuravkino_marriages_1880.py	dca4c1e382f95d75	marriage 34, л. ?
+1903/zhuravkino_births_1903.py	529f003346455fc7	birth 48 м, л. ?
+1903/zhuravkino_births_1903.py	0f6a2fb80cf48d2a	birth 50 ж, л. ?
+1903/zhuravkino_births_1903.py	4a3ebb550fd96410	birth 54 ж, л. ?
+1903/zhuravkino_births_1903.py	c2f49e1562c9e72f	birth 19 м, л. ?
+1903/zhuravkino_births_1903.py	cd671601b3664865	birth 104 ж, л. ?
+1903/zhuravkino_births_1903.py	792fc1c60c451775	birth 105 ж, л. ?
+1903/zhuravkino_deaths_1903.py	05cc0bee653c1606	death 19 м, л. ?
+1903/zhuravkino_deaths_1903.py	62da151741880ae5	death 20 м, л. ?
+1903/zhuravkino_deaths_1903.py	2564ec065e9a7dbc	death 52 ж, л. ?
+1903/zhuravkino_deaths_1903.py	95fb7ecaa91ff91f	death 68 ж, л. ?
+1903/zhuravkino_marriages_1903.py	a3b695f6aee26787	marriage 9, л. ?
+1903/zhuravkino_marriages_1903.py	695b9e9338b77264	marriage 10, л. ?
+1903/zhuravkino_marriages_1903.py	c79aec06ba116dd8	marriage 14, л. ?
+1904/zhuravkino_births_1904.py	c966ff32bd680b3b	birth 30 м, л. ?
+1904/zhuravkino_births_1904.py	24047e729ba56121	birth 38 ж, л. ?
+1904/zhuravkino_births_1904.py	a6f753567e8545c2	birth 39 м, л. ?
+1904/zhuravkino_births_1904.py	bff0e602a3b0a7db	birth 81 м, л. ?
+1904/zhuravkino_births_1904.py	bc8440a244efe15f	birth 98 м, л. ?
+1904/zhuravkino_deaths_1904.py	1220181da2a79385	death 41 ж, л. ?
+1904/zhuravkino_deaths_1904.py	a72c284001cbf054	death 43 ж, л. ?
+1904/zhuravkino_marriages_1904.py	1a3e5781ca3832cf	marriage 12, л. ?
+1905/zhuravkino_births_1905.py	a94dbc891efa50bc	birth 17 ж, л. ?
+1905/zhuravkino_births_1905.py	eb50900339afe6bb	birth 25 ж, л. ?
+1905/zhuravkino_births_1905.py	761e67f88be21b4c	birth 26 ж, л. ?
+1905/zhuravkino_births_1905.py	9a95bfa7a17e970d	birth 34 м, л. ?
+1905/zhuravkino_births_1905.py	802a86bb8582b123	birth 37 ж, л. ?
+1905/zhuravkino_births_1905.py	e613eb1f4fbdb036	birth 77 ж, л. ?
+1905/zhuravkino_births_1905.py	396c0fea53c449a9	birth 78 м, л. ?
+1905/zhuravkino_births_1905.py	86f2ac000148cfb1	birth 99 ж, л. ?
+1905/zhuravkino_deaths_1905.py	a409bab0c8b3ec5b	death 8 м, л. ?
+1905/zhuravkino_deaths_1905.py	86831c0a5a72bbab	death 12 ж, л. ?
+1905/zhuravkino_marriages_1905.py	8dcd81819941568c	marriage 5, л. ?
+1905/zhuravkino_marriages_1905.py	5bd444eb0d42a12f	marriage 16, л. ?
+1906/zhuravkino_births_1906.py	a8c323f3e4b07d1b	birth 1 ж, л. ?
+1906/zhuravkino_births_1906.py	d6cb83c0ab12cc13	birth 65 ж, л. ?
+1906/zhuravkino_births_1906.py	950ab3f88feeb773	birth 91 м, л. ?
+1906/zhuravkino_births_1906.py	19acc6b791ca4abc	birth 96 м, л. ?
+1906/zhuravkino_births_1906.py	d0f4eda703c0b7f1	birth 103 м, л. ?
+1906/zhuravkino_births_1906.py	1f15bcc4be293e6c	birth 94 ж, л. ?
+1906/zhuravkino_deaths_1906.py	a83569b3cb5f4ca8	death 1 ж, л. ?
+1906/zhuravkino_deaths_1906.py	17c7698b9790afcb	death 4 м, л. ?
+1906/zhuravkino_deaths_1906.py	a5f65c372d60be94	death 14 м, л. ?
+1906/zhuravkino_marriages_1906.py	cfe290fee8027dd0	marriage 26, л. ?
+1906/zhuravkino_marriages_1906.py	31998a4ac0e777de	marriage 33, л. ?
+1906/zhuravkino_marriages_1906.py	5990aedb21459cc8	marriage 38, л. ?
+1907/zhuravkino_births_1907.py	b24cde093a0be67c	birth 17 ж, л. ?
+1907/zhuravkino_births_1907.py	56fed2ab43729710	birth 34 м, л. ?
+1907/zhuravkino_births_1907.py	33125cc6bb4ece54	birth 35 м, л. ?
+1907/zhuravkino_births_1907.py	9b9ed3a73c24fedb	birth 42 м, л. ?
+1907/zhuravkino_births_1907.py	d61b37ab8d76a4a9	birth 29 ж, л. ?
+1907/zhuravkino_births_1907.py	be1eb3688aabac18	birth 56 м, л. ?
+1907/zhuravkino_births_1907.py	a8fa578f0bf9e39d	birth 43 ж, л. ?
+1907/zhuravkino_births_1907.py	dde34ba3384f9823	birth 44 ж, л. ?
+1907/zhuravkino_births_1907.py	cf1e03d82dfb8fbc	birth 46 ж, л. ?
+1907/zhuravkino_births_1907.py	e293367e2700ee29	birth 62 м, л. ?
+1907/zhuravkino_births_1907.py	110b32078c4c8b9b	birth 56 ж, л. ?
+1907/zhuravkino_births_1907.py	06abd108f6143c76	birth 74 м, л. ?
+1907/zhuravkino_births_1907.py	abd26a519f7c62c1	birth 80 м, л. ?
+1907/zhuravkino_births_1907.py	20f41a6ac5be2707	birth 82 м, л. ?
+1907/zhuravkino_births_1907.py	d5e559ff2e0f15a0	birth 89 м, л. ?
+1907/zhuravkino_births_1907.py	7e942e231a1461c5	birth 90 м, л. ?
+1907/zhuravkino_births_1907.py	b85294bec4cabe47	birth 92 м, л. ?
+1907/zhuravkino_births_1907.py	e1c5851dfff4d1aa	birth 82 ж, л. ?
+1907/zhuravkino_births_1907.py	ed81787a5535c922	birth 87 ж, л. ?
+1907/zhuravkino_births_1907.py	bf240e7e20b29749	birth 96 ж, л. ?
+1907/zhuravkino_births_1907.py	13d45562be3a3410	birth 116 м, л. ?
+1907/zhuravkino_births_1907.py	2cc125f710df6bc4	birth 120 м, л. ?
+1907/zhuravkino_births_1907.py	e8ff4221a6a24a70	birth 125 м, л. ?
+1907/zhuravkino_births_1907.py	f4d09039c407b349	birth 100 ж, л. ?
+1907/zhuravkino_births_1907.py	990556a3160951c2	birth 101 ж, л. ?
+1907/zhuravkino_births_1907.py	3a605f0acbd64571	birth 130 м, л. ?
+1907/zhuravkino_births_1907.py	1e97ed6fc91335a2	birth 135 м, л. ?
+1907/zhuravkino_deaths_1907.py	47290cad8ffb3c84	death 2 ж, л. ?
+1907/zhuravkino_deaths_1907.py	d7d677bfaf9d1ced	death 36 ж, л. ?
+1907/zhuravkino_deaths_1907.py	2ca6e76924e0b078	death 38 ж, л. ?
+1907/zhuravkino_deaths_1907.py	d8180e51c833227d	death 81 м, л. ?
+1907/zhuravkino_marriages_1907.py	9cca5e1c5d31e49e	marriage 4, л. ?
+1907/zhuravkino_marriages_1907.py	41261589ef6ea6f0	marriage 9, л. ?
+1907/zhuravkino_marriages_1907.py	46edbc0d2b566b25	marriage 17, л. ?
+1907/zhuravkino_marriages_1907.py	70f8caad13d8eacb	marriage 24, л. ?
+1907/zhuravkino_marriages_1907.py	eabaefe1267c9446	marriage 29, л. ?
+1909/zhuravkino_births_1909.py	d90a4f13d36ab6e3	birth 2 м, л. ?
+1909/zhuravkino_births_1909.py	5c5cb2aa24e78df8	birth 10 м, л. ?
+1909/zhuravkino_births_1909.py	c3dae7342b78769e	birth 17 м, л. ?
+1909/zhuravkino_births_1909.py	9fa4f25f8e34ed8e	birth 21 ж, л. ?
+1909/zhuravkino_births_1909.py	2c4456ac95c9b4ed	birth 22 ж, л. ?
+1909/zhuravkino_births_1909.py	0c4a1f79057f63bd	birth 25 ж, л. ?
+1909/zhuravkino_births_1909.py	833d185cf3838765	birth 27 м, л. ?
+1909/zhuravkino_births_1909.py	4c001ebcd7935b20	birth 27 ж, л. ?
+1909/zhuravkino_births_1909.py	e00c68ea1c62c00b	birth 28 ж, л. ?
+1909/zhuravkino_births_1909.py	de66fd84530f6f54	birth 41 м, л. ?
+1909/zhuravkino_births_1909.py	56058d26064af0ae	birth 43 м, л. ?
+1909/zhuravkino_births_1909.py	b046be44e29294be	birth 33 ж, л. ?
+1909/zhuravkino_births_1909.py	eb2a4a1775e8635a	birth 38 ж, л. ?
+1909/zhuravkino_births_1909.py	320bb3860798df92	birth 52 м, л. ?
+1909/zhuravkino_births_1909.py	aa8c23deac118057	birth 55 м, л. ?
+1909/zhuravkino_births_1909.py	9b34981afdba3281	birth 57 м, л. ?
+1909/zhuravkino_births_1909.py	f3ed42e49de52502	birth 59 ж, л. ?
+1909/zhuravkino_births_1909.py	0f61430e29d6ef62	birth 59 м, л. ?
+1909/zhuravkino_births_1909.py	c8aeb691102585a1	birth 64 м, л. ?
+1909/zhuravkino_births_1909.py	8c95ff563d1cff0c	birth 75 м, л. ?
+1909/zhuravkino_births_1909.py	5a1961018b8c2eec	birth 83 ж, л. ?
+1909/zhuravkino_births_1909.py	48f4d9f705770f9c	birth 96 ж, л. ?
+1909/zhuravkino_deaths_1909.py	e533b3419e042c2d	death 33 ж, л. ?
+1909/zhuravkino_deaths_1909.py	1da3995be54175be	death 49 ж, л. ?
+1909/zhuravkino_marriages_1909.py	d41c702876e5637c	marriage 11, л. ?
+1909/zhuravkino_marriages_1909.py	f2cd090bb5dcffa3	marriage 12, л. ?
+1909/zhuravkino_marriages_1909.py	cb3ec48f2c1a79f3	marriage 20, л. ?
+1909/zhuravkino_marriages_1909.py	db552442ec8db1f4	marriage 31, л. ?
+1911/zhuravkino_births_1911.py	eb7f94be2a3f13d8	birth 32 м, л. ?
+1911/zhuravkino_births_1911.py	966a08ce2718b9a4	birth 40 м, л. ?
+1911/zhuravkino_births_1911.py	48490d29cec59c22	birth 66 м, л. ?
+1911/zhuravkino_births_1911.py	cccc51bfb6c4b6c1	birth 69 м, л. ?
+1914/zhuravkino_births_1914.py	a6d7dd7f5d5db145	birth 12 м, л. ?
+1914/zhuravkino_births_1914.py	af6a4236e714e01d	birth 22 м, л. ?
+1914/zhuravkino_births_1914.py	37dc86177f4abdc3	birth 34 м, л. ?
+1914/zhuravkino_births_1914.py	250f990e3942497c	birth 23 ж, л. ?
+1914/zhuravkino_births_1914.py	4527c8b17960d564	birth 72 м, л. ?
+1914/zhuravkino_births_1914.py	b3a3074584f1ffe7	birth 74 м, л. ?
+1914/zhuravkino_births_1914.py	33001a70a83356f0	birth 80 м, л. ?
+1914/zhuravkino_births_1914.py	229334a11de767d7	birth 87 м, л. ?
+1914/zhuravkino_births_1914.py	4cd1496fcb141609	birth 69 ж, л. ?
+1914/zhuravkino_births_1914.py	16c6df44e346badd	birth 106 м, л. ?
+1914/zhuravkino_births_1914.py	a6a9c647338e811e	birth 122 м, л. ?
+1914/zhuravkino_births_1914.py	cad84e86dae0d3b8	birth 87 ж, л. ?
+1914/zhuravkino_births_1914.py	9bf655d2aaccd8fe	birth 133 м, л. ?
+1914/zhuravkino_births_1914.py	ecfef1905be11c34	birth 134 м, л. ?
+1914/zhuravkino_deaths_1914.py	add7dc55b2241461	death 33 ж, л. ?
+1914/zhuravkino_marriages_1914.py	e8db0ef416651388	marriage 2, л. ?
+1914/zhuravkino_marriages_1914.py	fb887666c5558b3e	marriage 6, л. ?
+1914/zhuravkino_marriages_1914.py	591333a19ddbd0fd	marriage 8, л. ?
+1914/zhuravkino_marriages_1914.py	4c7fd180f5557754	marriage 11, л. ?
+1914/zhuravkino_marriages_1914.py	794d62b65800b781	marriage 15, л. ?
+1914/zhuravkino_marriages_1914.py	106224c89646e967	marriage 23, л. ?
+1914/zhuravkino_marriages_1914.py	1b44a3e3a3296e5e	marriage 25, л. ?
+1915/zhuravkino_births_1915.py	67faf68139f7d6fb	birth 4 ж, л. ?
+1915/zhuravkino_births_1915.py	174160c87587d46d	birth 5 м, л. ?
+1915/zhuravkino_births_1915.py	c3b7886ece41b760	birth 18 ж, л. ?
+1915/zhuravkino_births_1915.py	ea3bcba66f079cfc	birth 18 м, л. ?
+1915/zhuravkino_births_1915.py	28c8c301bd3bf340	birth 20 ж, л. ?
+1915/zhuravkino_births_1915.py	6cdce62430019bfc	birth 28 м, л. ?
+1915/zhuravkino_births_1915.py	56d397a2ec003651	birth 33 ж, л. ?
+1915/zhuravkino_births_1915.py	c3a509fca3b5b3c7	birth 35 ж, л. ?
+1915/zhuravkino_births_1915.py	d4656979b9d243d1	birth 39 м, л. ?
+1915/zhuravkino_births_1915.py	8c13cea1205af243	birth 48 м, л. ?
+1915/zhuravkino_births_1915.py	0ed90b5382a2b250	birth 53 ж, л. ?
+1915/zhuravkino_births_1915.py	5c71737961a4cc08	birth 58 м, л. ?
+1915/zhuravkino_births_1915.py	1c9b871c7f88972a	birth 59 м, л. ?
+1915/zhuravkino_births_1915.py	6a2256881c8a6e4b	birth 60 м, л. ?
+1915/zhuravkino_births_1915.py	c647ed5b6c4a82d2	birth 64 м, л. ?
+1915/zhuravkino_births_1915.py	5eedae3184b02eb6	birth 64 ж, л. ?
+1915/zhuravkino_births_1915.py	cca8f786f07823d9	birth 80 ж, л. ?
+1915/zhuravkino_births_1915.py	954946836e4e2540	birth 74 м, л. ?
+1915/zhuravkino_births_1915.py	62477f61f216bf72	birth 88 м, л. ?
+1915/zhuravkino_births_1915.py	3d56d77b69e6e1c4	birth 90 ж, л. ?
+1915/zhuravkino_births_1915.py	bf0bfc6e0700c158	birth 100 ж, л. ?
+1915/zhuravkino_deaths_1915.py	d03752cdb1d85390	death 22 м, л. ?
+1915/zhuravkino_deaths_1915.py	4a56bcdbe65f8747	death 35 м, л. ?
+1915/zhuravkino_deaths_1915.py	41888de022ba3f07	death 36 м, л. ?
+1915/zhuravkino_deaths_1915.py	1272679e9d13829b	death 45 м, л. ?
+1915/zhuravkino_deaths_1915.py	4dbb1448521be185	death 48 м, л. ?
+1915/zhuravkino_deaths_1915.py	ce0f698119137477	death 63 м, л. ?
+1915/zhuravkino_marriages_1915.py	e8c51795d4b836d1	marriage 2, л. ?
+1915/zhuravkino_marriages_1915.py	4712b0f5356f6dbd	marriage 5, л. ?
+1915/zhuravkino_marriages_1915.py	36201b9ea3a27aea	marriage 7, л. ?
+1915/zhuravkino_marriages_1915.py	5b5f0b77142b9cbf	marriage 9, л. ?
+1915/zhuravkino_marriages_1915.py	10397db482fbbbc5	marriage 15, л. ?
+1915/zhuravkino_marriages_1915.py	6f8fb7b073464f39	marriage 21, л. ?
+1915/zhuravkino_marriages_1915.py	05f095a58c24731a	marriage 24, л. ?
+1914/zhuravkino_external_sources_1914.py	b51d694399c08c29	wwi_record https://gwar.mil.ru/heroes/chelovek_nagrazhdenie35140203/
+1914/zhuravkino_external_sources_1914.py	011392e8d82c0031	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2044947/
+1914/zhuravkino_external_sources_1914.py	e9aaa1cebc75df7f	wwi_record https://gwar.mil.ru/heroes/chelovek_plen30154410/
+1914/zhuravkino_external_sources_1914.py	f5b81babf9631546	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20174427/
+1914/zhuravkino_external_sources_1914.py	c29c38c5c01a9edf	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14561033/
+1915/zhuravkino_external_sources_1915.py	8a9c085087330068	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie15940081/
+1915/zhuravkino_external_sources_1915.py	97d6feb12bd274e0	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14895250/
+1915/zhuravkino_external_sources_1915.py	a51e8bcca49677c0	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14432638/
+1915/zhuravkino_external_sources_1915.py	ad009a1e1d44da4e	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22772515/
+1915/zhuravkino_external_sources_1915.py	1be6c341cae22a86	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2046421/
+1915/zhuravkino_external_sources_1915.py	f4152e78030a8a22	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital160140/
+1915/zhuravkino_external_sources_1915.py	2afdb56667149f2e	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22778601/
+1915/zhuravkino_external_sources_1915.py	1924df6123d080c1	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital1176/
+1915/zhuravkino_external_sources_1915.py	e18ab5a95f4fda9f	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20146887/
+1915/zhuravkino_external_sources_1915.py	b3eee717e2a0d090	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie15934405/
+1915/zhuravkino_external_sources_1915.py	6c54372a3cea7107	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21477023/
+1915/zhuravkino_external_sources_1915.py	2b37ada52412c78a	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital20488792/
+1915/zhuravkino_external_sources_1915.py	3fcacef7bd77fab7	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21729502/
+1915/zhuravkino_external_sources_1915.py	79f9cc6d71698b7e	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22452555/
+1915/zhuravkino_external_sources_1915.py	02f6fe26ef9856b9	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie10206448/
+1915/zhuravkino_external_sources_1915.py	1b50759cb90ad34f	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12892713/
+1915/zhuravkino_external_sources_1915.py	0eb4f6230053b4f7	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie10691463/
+1915/zhuravkino_external_sources_1915.py	a964a12fcbaa7ac9	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14552634/
+1915/zhuravkino_external_sources_1915.py	9200bfb1b2230d89	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie11575247/
+1915/zhuravkino_external_sources_1915.py	5947db1c1cc96576	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12683366/
+1915/zhuravkino_external_sources_1915.py	e3308d0e593d7fcb	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14173630/
+1915/zhuravkino_external_sources_1915.py	788844404abb10fc	wwi_record https://gwar.mil.ru/heroes/chelovek_nagrazhdenie35139783/
+1916/zhuravkino_external_sources_1916.py	0515a2028d260cba	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14534471/
+1916/zhuravkino_external_sources_1916.py	784948dd81c6da60	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital157662/
+1916/zhuravkino_external_sources_1916.py	cc85cb7e4f6110a6	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2910/
+1916/zhuravkino_external_sources_1916.py	e55ae0fb83403ace	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital741955/
+1916/zhuravkino_external_sources_1916.py	d37e10e33df90871	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital234042/
+1916/zhuravkino_external_sources_1916.py	de936e5ee98213d3	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital231352/
+1916/zhuravkino_external_sources_1916.py	28d7fe6da046e6ad	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital4814/
+1916/zhuravkino_external_sources_1916.py	7f18e85818bc3b41	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital115/
+1916/zhuravkino_external_sources_1916.py	5728fbaed0b694e5	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22586810/
+1916/zhuravkino_external_sources_1916.py	a39b7561cca704e6	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital23209474/
+1916/zhuravkino_external_sources_1916.py	20b8910a8861a110	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital1097655/
+1916/zhuravkino_external_sources_1916.py	db3dd45be1f5e18e	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2671/
+1916/zhuravkino_external_sources_1916.py	0c05cf1c8cf038b5	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21069485/
+1916/zhuravkino_external_sources_1916.py	82960b4c8740c3db	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2003829/
+1916/zhuravkino_external_sources_1916.py	5210d646441cc148	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12688548/
+1916/zhuravkino_external_sources_1916.py	bf9faeb5230fad40	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13301713/
+1916/zhuravkino_external_sources_1916.py	8ca22c84a41038f9	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie13809077/
+1916/zhuravkino_external_sources_1916.py	b49cfdc254e4ecd3	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie14779839/
+1917/zhuravkino_external_sources_1917.py	6e64129e6a0b80f9	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital101947/
+1917/zhuravkino_external_sources_1917.py	aa86d42aba6c2c78	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21714188/
+1917/zhuravkino_external_sources_1917.py	26773ba66ffb781b	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital475440/
+1917/zhuravkino_external_sources_1917.py	a46d898be491b671	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21320070/
+1941/zhuravkino_external_sources_1941.py	b93b787c86edf279	wwii_record https://pamyat-naroda.ru/heroes/isp-chelovek_spisok14707754/
+1941/zhuravkino_external_sources_1941.py	d8e6bfd5955307b0	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp19346631/
+1941/zhuravkino_external_sources_1941.py	080ed47d43af60bc	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp19117843/
+1942/zhuravkino_external_sources_1942.py	a483a2170ef2b5a9	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie51644486/
+1942/zhuravkino_external_sources_1942.py	157c19600933f476	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie1163793193/
+1942/zhuravkino_external_sources_1942.py	60cb372ee665f8c1	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie8139041/
+1942/zhuravkino_external_sources_1942.py	924e52742707c9da	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie51780135/
+1944/zhuravkino_external_sources_1944.py	4dbdb63efe9015d0	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_dopolnitelnoe_donesenie60157333/

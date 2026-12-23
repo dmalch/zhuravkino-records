@@ -131,8 +131,10 @@ zhuravkino_deaths_1839 = death_records(
           ),
     *page("172",
           *death_month(Month.SEPTEMBER,
+                       # ai: 18.12.2026 скан л. 172 сверен: «Маіорова» читается верно; современная фамилия «Майорова» —
+                       # ai: слово владельца (как у Маіоровыхъ Дмитриевых Гор 17.12; в Журавкине 1880 и 1914 — «Майоровъ»)
                        death(13, Gender.FEMALE, 5, 6,
-                             deceased=person("Афанасія", "Григорьева", last_name_orig="Маіорова"), age=70),
+                             deceased=person("Афанасія", "Григорьева", last_name_orig="Маіорова", last_name_modern_orth="Майорова"), age=70),
                        death(14, Gender.MALE, 21, 22,
                              deceased=person("Савватій", "Ивановъ", status=SEXTON), age=70,
                              comment="В МК: «заштатный пономарь»"),

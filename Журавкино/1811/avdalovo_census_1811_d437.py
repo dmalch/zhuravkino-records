@@ -44,8 +44,8 @@ census = census_records(
                     member(2, person("Сергей"), CensusRole.SON, age=17, origin="Акаево", arrival_reason="переведен из села Акаево Темниковской округи"),
                     member(3, person("Василий"), CensusRole.SON, age=8, origin="Акаево", arrival_reason="переведен из села Акаево Темниковской округи")),
           household("5",
-                    # Без birth_year: 1733 внесла миграция 58fad432a из расчётного столбца CSV
-                    # (опечатка 1773); сказка даёт только возраст 38, РС 1816 — 42 (прошлая 38).
+                    # ai: Без birth_year: 1733 внесла миграция 58fad432a из расчётного столбца CSV
+                    # ai: (опечатка 1773); сказка даёт только возраст 38, РС 1816 — 42 (прошлая 38).
                     member(1, person("Михаила", "Сергеев"), CensusRole.HEAD, age=38)),
           household("6",
                     member(1, person("Логин", "Егоров"), CensusRole.HEAD, previous_age=63, departure_year=1805, departure_reason="умер"),

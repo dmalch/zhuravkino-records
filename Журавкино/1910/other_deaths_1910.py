@@ -2,8 +2,8 @@ from verso.ru.dsl import (Gender, Month, Relationship, death, death_month, death
                           relative)
 from verso.ru.dsl.statuses import PEASANT_DAUGHTER, PEASANT_MALE
 
-# Авдаловка въ московской книгѣ 1910 г. — ЦГА Москвы 203-782-563 (Крестовоздвиженская ц.; второй экземпляръ —
-# 2126-2-115, сканъ 291), прочитано по оригиналу 07.11.2026; reviewed=False.
+# ai: Авдаловка въ московской книгѣ 1910 г. — ЦГА Москвы 203-782-563 (Крестовоздвиженская ц.; второй экземпляръ —
+# ai: 2126-2-115, сканъ 291), прочитано по оригиналу 07.11.2026; reviewed=False.
 
 other_deaths_1910_moscow_krestovozdvizhenskaya = death_records(
     "ЦГА Москвы", "203", "782", "563", "Москва", "Крестовоздвиженская",

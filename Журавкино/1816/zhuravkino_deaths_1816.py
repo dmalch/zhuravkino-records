@@ -86,7 +86,7 @@ zhuravkino_deaths_1816 = death_records(
                              relatives=[relative(person("Иван", "Андреев", status=SLEPTSOV_IT_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=SMALLPOX),
                        death(9, Gender.FEMALE, 17, None,
-                             deceased=person("Евдокия", "Елизарова", residence="Авдалово", status="крестьянка помещика Ивана Трофимовича Слепцова"), age=100),
+                             deceased=person("Евдокия", "Елизарова", residence="Авдалово", status="крестьянка помещика Ивана Трофимовича Слепцова"), age=100, tag="март"),
                        death(10, Gender.MALE, 14, None,
                              deceased=person("Леонтий", residence="Авдалово", status=SLEPTSOV_IT_PEASANT_SON), age=2,
                              relatives=[relative(person("Федор", "Родионов", status=SLEPTSOV_IT_PEASANT_MALE), Relationship.FATHER)],

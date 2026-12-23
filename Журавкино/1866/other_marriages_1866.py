@@ -5,10 +5,10 @@ from verso.ru.dsl.statuses import (DEACON, DYACHOK, DYACHOK_SON, KAZENNYJ_PEASAN
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIDOW, PRIEST,
                                    PRIEST_DAUGHTER_MAIDEN, RETIRED_SOLDIER, SEXTON, UNTER_OFFICER)
 
-# Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498 и 57-6-498а (сводныя книги Спасскаго
-# уѣзда), найдены по OCR Яндексъ.Архива (docs/research/2026-10-30-yandex-other-parishes.md), прочитаны по
-# сканамъ 07.11.2026; reviewed=False. Внесены только браки, гдѣ журавкинецъ — женихъ или невѣста.
-# Поручители: первые двое — со стороны жениха, вторые — невѣсты.
+# ai: Журавкинцы въ книгахъ чужихъ приходовъ 1866 г. — ЦГАРМ 57-6-498 и 57-6-498а (сводныя книги Спасскаго
+# ai: уѣзда), найдены по OCR Яндексъ.Архива (docs/research/2026-10-30-yandex-other-parishes.md), прочитаны по
+# ai: сканамъ 07.11.2026; reviewed=False. Внесены только браки, гдѣ журавкинецъ — женихъ или невѣста.
+# ai: Поручители: первые двое — со стороны жениха, вторые — невѣсты.
 
 other_marriages_1866_novye_vyselki = marriage_records(
     "ЦГАРМ", "57", "6", "498", "Новые Выселки", "Покровская",

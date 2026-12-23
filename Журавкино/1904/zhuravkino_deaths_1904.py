@@ -10,22 +10,22 @@ zhuravkino_deaths_1904 = death_records(
     1904,
     *page("?",
           *death_month(Month.NOVEMBER,
-                       death(41, Gender.FEMALE, 19, None,
+                       death(41, Gender.FEMALE, 19, None, reviewed=False,
                              deceased=person("Ирина", "Лукьянова", last_name_orig="Тюжина", status=PEASANT_WIDOW),
                              cause_of_death=TYPHUS,
                              comment="Возраст закрыт корешком книги"),
                        ),
           *death_month(Month.DECEMBER,
-                       death(43, Gender.FEMALE, 10, 12,
+                       death(43, Gender.FEMALE, 10, 12, reviewed=False,
                              deceased=person("Елена", "Феодорова", last_name_orig="Котаева"), age="полтора года",
                              relatives=[relative(person("Феодор", "Игнатов", last_name_orig="Котаев"), Relationship.FATHER)],
                              cause_of_death="?",
                              comment="Причина смерти неразборчива в источнике"),
                        ),
           ),
-        # Ч. 3 (погребения), лл. 126об–139об, кадры 47–60 альбома «1904»; прочитано 02.11.2026, reviewed=False.
-    # Лѣта дѣтей и всѣхъ женщинъ и причина смерти — въ узкой графѣ у корешка; видны не всегда.
-    # Въ книгѣ № 30 (м) пропущенъ, № 31 поставленъ дважды; итоги по мѣсяцамъ сходятся (м46, ж46).
+        # ai: Ч. 3 (погребения), лл. 126об–139об, кадры 47–60 альбома «1904»; прочитано 02.11.2026, reviewed=False.
+    # ai: Лѣта дѣтей и всѣхъ женщинъ и причина смерти — въ узкой графѣ у корешка; видны не всегда.
+    # ai: Въ книгѣ № 30 (м) пропущенъ, № 31 поставленъ дважды; итоги по мѣсяцамъ сходятся (м46, ж46).
     *page("126об",
           *death_month(Month.JANUARY,
                        death(1, Gender.MALE, 1, 3, reviewed=False,
@@ -333,7 +333,8 @@ zhuravkino_deaths_1904 = death_records(
                              deceased=person("Максимъ"),
                              relatives=[relative(person("Георгій", "Николаевъ", last_name_orig="Барминъ", status=SOLDIER, comment="уволенный в запас армии; фамилия читается неуверенно («Барашина»?)"), Relationship.FATHER)],
                              cause_of_death=WEAKNESS,
-                             comment="№ 31 в книге второй разъ; даты «〃»"),
+                             comment="№ 31 в книге второй разъ; даты «〃»",
+                             tag="b"),
                        death(32, Gender.MALE, 14, 16, reviewed=False,
                              deceased=person("Иванъ"),
                              relatives=[relative(person("Степанъ", "Ивановъ", last_name_orig="Стрючковъ", status=SOLDIER, comment="уволенный в запас армии", residence="Авдалово"), Relationship.FATHER)],

@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import PEASANT_GIRL, PEASANT_MALE, PEASANT_WIFE
 
-# Журавкинцы въ книгѣ чужого прихода 1909 г. — ЦГАРМ 57-7-52 (Вадовскіе Селищи), найдено по OCR
-# Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
+# ai: Журавкинцы въ книгѣ чужого прихода 1909 г. — ЦГАРМ 57-7-52 (Вадовскіе Селищи), найдено по OCR
+# ai: Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
 
 other_births_1909_vadovskie_selishchi = birth_records(
     "ЦГАРМ", "57", "7", "52", "Вадовские Селищи", "Покровская",
@@ -19,7 +19,7 @@ other_births_1909_vadovskie_selishchi = birth_records(
     reviewed=False,
 )
 
-# Журавкинцы въ книгѣ с. Малино 1909 г. — ЦГА Москвы 203-780-3954 (Коломенскій у.), прочитано по оригиналу 07.11.2026.
+# ai: Журавкинцы въ книгѣ с. Малино 1909 г. — ЦГА Москвы 203-780-3954 (Коломенскій у.), прочитано по оригиналу 07.11.2026.
 other_births_1909_malino = birth_records(
     "ЦГА Москвы", "203", "780", "3954", "Малино", "",
     1909,

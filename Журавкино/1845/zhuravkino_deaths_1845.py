@@ -24,16 +24,16 @@ zhuravkino_deaths_1845 = death_records(
     1845,
     *page("?",
           *death_month(Month.AUGUST,
-                       death(26, Gender.MALE, 27, 28,
+                       death(26, Gender.MALE, 27, 28, reviewed=False,
                              deceased=person("Иаков", status=KAZENNYJ_PEASANT_SON), age=1,
                              relatives=[relative(person("Евдокия", "Минаева", last_name_orig="Маркеева", status=SOLDIER_WIFE), Relationship.MOTHER)],
                              cause_of_death=PLEURISY,
                              comment="Иаков — мужское имя, но запись в источнике в женском столбце (#26 жен)"),
                        ),
           ),
-        # Сплошной проход 01.11.2026 (альбом Photos pk 1225; скан 1027 = л. 558об … 1041 = 565об; 1043 — ведомость):
-    # все остальные погребения книги, reviewed=False — ждут вычитки владельцем. Запись «Иаковъ» выше не тронута.
-    # Итог книги: м33 ж31. Дни — смерть / погребение.
+        # ai: Сплошной проход 01.11.2026 (альбом Photos pk 1225; скан 1027 = л. 558об … 1041 = 565об; 1043 — ведомость):
+    # ai: все остальные погребения книги, reviewed=False — ждут вычитки владельцем. Запись «Иаковъ» выше не тронута.
+    # ai: Итог книги: м33 ж31. Дни — смерть / погребение.
     *page("558об",
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 1, 2, reviewed=False,

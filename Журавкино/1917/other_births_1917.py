@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_GIRL, PEASANT_MALE, PEASANT_WIFE
 
-# Журавкинцы и авдаловцы въ книгахъ чужихъ приходовъ 1917 г. — ЦГАРМ 57-4-1308 (с. Покровскія Селищи),
-# ЦГА Москвы 2132-2-202 (Московскій у.) и 203-780-4890 (с. Перово), найдено по OCR Яндексъ.Архива, прочитано по
-# оригиналамъ 07.11.2026; reviewed=False.
+# ai: Журавкинцы и авдаловцы въ книгахъ чужихъ приходовъ 1917 г. — ЦГАРМ 57-4-1308 (с. Покровскія Селищи),
+# ai: ЦГА Москвы 2132-2-202 (Московскій у.) и 203-780-4890 (с. Перово), найдено по OCR Яндексъ.Архива, прочитано по
+# ai: оригиналамъ 07.11.2026; reviewed=False.
 
 other_births_1917_pokrovskie_selishchi = birth_records(
     "ЦГАРМ", "57", "4", "1308", "Покровские Селищи", "",

@@ -17,14 +17,14 @@ zhuravkino_births_1858 = birth_records(
     1858,
     *page("?",
           *birth_month(Month.FEBRUARY,
-                       birth(8, Gender.MALE, 1, 3,
+                       birth(8, Gender.MALE, 1, 3, reviewed=False,
                              child=person("Захар"),
                              father=person("Алексей", "Иванов", last_name_orig="Марков", status="домохозяин Потменского обхода"),
                              mother=person("Надежда", "Никитина"),
                              god_parent1=person("Яков", "Гаврилов"),
                              god_parent2=person("Васса", "Афанасьева", residence="Крутецкий обход"),
                              relatives=[relative(person("Тимофей", "Иванов", residence="Крутецкий обход", status="стрелок Крутецкого обхода"), Relationship.HUSBAND, "восприемника №2")]),
-                       birth(9, Gender.MALE, 15, 17,
+                       birth(9, Gender.MALE, 15, 17, reviewed=False,
                              child=person("Тимофей"),
                              father=person("Иван", "Васильев", last_name_orig="Косолапов"),
                              mother=person("Агафья", "Матфеева"),
@@ -32,7 +32,7 @@ zhuravkino_births_1858 = birth_records(
                              god_parent2=person("Наталья", "Васильева", last_name_orig="Косолапова")),
                        ),
           *birth_month(Month.APRIL,
-                       birth(15, Gender.MALE, 10, 13,
+                       birth(15, Gender.MALE, 10, 13, reviewed=False,
                              child=person("Семен"),
                              father=person("Терентий", "Фокеев"),
                              mother=person("Варвара", "Дмитриева"),
@@ -41,7 +41,7 @@ zhuravkino_births_1858 = birth_records(
                              comment="Отец в документе: Терентий Фокеев [Шлепин]; мать: Варвара Дмитриевна (отчество в документе в современной форме)"),
                        ),
           *birth_month(Month.MAY,
-                       birth(18, Gender.FEMALE, 18, 21,
+                       birth(18, Gender.FEMALE, 18, 21, reviewed=False,
                              child=person("Елена"),
                              father=person("Федор", "Перфилов", last_name_orig="Сандин"),
                              mother=person("Настасья", "Карпова"),
@@ -50,9 +50,9 @@ zhuravkino_births_1858 = birth_records(
                              comment="Год в документе указан как '1958' — опечатка, правильный год 1858"),
                        ),
           ),
-        # МК 1858, ЦГАРМ 57-6-422, ч. 1 лл. 165об–185об (альбом Photos «1858», pk 1223, кадры 2–22).
-    # Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-    # Выше (page «?») — четыре уже выложенные записи (м8, м9, м15, ж18). Итог книги: мужеска 54, женска 45.
+        # ai: МК 1858, ЦГАРМ 57-6-422, ч. 1 лл. 165об–185об (альбом Photos «1858», pk 1223, кадры 2–22).
+    # ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+    # ai: Выше (page «?») — четыре уже выложенные записи (м8, м9, м15, ж18). Итог книги: мужеска 54, женска 45.
     *page("165об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 1, 1, reviewed=False,
@@ -166,7 +166,8 @@ zhuravkino_births_1858 = birth_records(
                              mother=person("Евдокія", "Иванова", status="жена крестьянина помещика Колмакова"),
                              god_parent1=person("Иванъ", "Макаровъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"),
                              god_parent2=person("Ксенія", "Романова", status=ENGALYCHEV_NA_PEASANT_FEMALE, residence="Авдалово", comment="«помещика Енгалычева(?)» — читается неуверенно"),
-                             comment="в книге счёт ж6 повторён дважды (10.02 и 22.02); итог февраля — женска 4"),
+                             comment="в книге счёт ж6 повторён дважды (10.02 и 22.02); итог февраля — женска 4",
+                             tag="b"),
                        birth(7, Gender.FEMALE, 23, 24, reviewed=False,
                              child=person("Евдокія", status=DEACON_DAUGHTER),
                              father=person("Александръ", "Никифоровъ", last_name_orig="Богородицкій", status=DEACON),

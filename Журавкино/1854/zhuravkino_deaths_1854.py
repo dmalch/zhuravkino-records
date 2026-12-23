@@ -10,35 +10,35 @@ zhuravkino_deaths_1854 = death_records(
     1854,
     *page("?",
           *death_month(Month.FEBRUARY,
-                       death(1, Gender.FEMALE, 12, 13,
+                       death(1, Gender.FEMALE, 12, 13, reviewed=False,
                              deceased=person("Васса"), age=0.5,
                              relatives=[relative(person("Иван", "Алексеев", last_name_orig="Марков", status="стрелок Потменского обхода"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        ),
           *death_month(Month.JULY,
-                       death(4, Gender.MALE, 25, 26,
+                       death(4, Gender.MALE, 25, 26, reviewed=False,
                              deceased=person("Стефан", status=KAZENNYJ_PEASANT_SON), age=1,
                              relatives=[relative(person("Яков", "Михайлов", last_name_orig="Сандин"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           *death_month(Month.OCTOBER,
-                       # Скан сверен 23.08.2026. В подлиннике: «Потменского обхода
-                       # домохозяина Ивана Алексеева жена Настасия Арефиева 50 от
-                       # натуральной». Отсюда relationship=HUSBAND и age=50. Прежние
-                       # пометки («скорее всего это Алексей Иванов»; «Настасия — женское
-                       # имя») сняты как догадки: родство и возраст в записи названы
-                       # прямо, а имя стоит именно «Иванъ Алексѣевъ».
-                       # NB: это НЕ каноник ivan_alekseevich_markov — тот в августе 1853
-                       # уже родит ребёнка с Пелагеей Антоновной, а здесь его жена жива
-                       # до октября 1854. См. секцию ОТКЛОНЕНО, п. 7.
-                       death(19, Gender.FEMALE, 16, 17,
+                       # ai: Скан сверен 23.08.2026. В подлиннике: «Потменского обхода
+                       # ai: домохозяина Ивана Алексеева жена Настасия Арефиева 50 от
+                       # ai: натуральной». Отсюда relationship=HUSBAND и age=50. Прежние
+                       # ai: пометки («скорее всего это Алексей Иванов»; «Настасия — женское
+                       # ai: имя») сняты как догадки: родство и возраст в записи названы
+                       # ai: прямо, а имя стоит именно «Иванъ Алексѣевъ».
+                       # ai: NB: это НЕ каноник ivan_alekseevich_markov — тот в августе 1853
+                       # ai: уже родит ребёнка с Пелагеей Антоновной, а здесь его жена жива
+                       # ai: до октября 1854. См. секцию ОТКЛОНЕНО, п. 7.
+                       death(19, Gender.FEMALE, 16, 17, reviewed=False,
                              deceased=person("Настасия", "Арефьева"), age=50,
                              relatives=[relative(person("Иван", "Алексеев", last_name_orig="Марков", status="домохозяин Потменского обхода"), Relationship.HUSBAND)],
                              cause_of_death=NATURAL,
                              comment="Запись сделана в мужской колонке (№ 19)"),
                        ),
           ),
-        # Сплошной проход 02.11.2026: записи, которых не было в файле (reviewed=False).
+        # ai: Сплошной проход 02.11.2026: записи, которых не было в файле (reviewed=False).
     *page("43об",
           *death_month(Month.JANUARY,
                        death(1, Gender.MALE, 3, 4, reviewed=False,
@@ -69,7 +69,8 @@ zhuravkino_deaths_1854 = death_records(
                        death(4, Gender.MALE, 15, 19, reviewed=False,
                              deceased=person("Григорій", "Григорьевъ", "Барминъ"), age=40,
                              cause_of_death=SUDDEN_DEATH,
-                             comment="«скоропостижно»"),
+                             comment="«скоропостижно»",
+                             tag="март"),
                        death(4, Gender.FEMALE, 20, 21, reviewed=False,
                              deceased=person("Елена", status=PRIEST_DAUGHTER, residence=None), age="полгода",
                              relatives=[relative(person("Іаковъ", "Димитріевъ", last_name_orig="Купіенскій", status=PRIEST, residence=None, comment="«священника Іакова Димитріева Купіенскаго дочь»"), Relationship.FATHER)],

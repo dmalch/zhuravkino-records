@@ -2,8 +2,8 @@ from verso.ru.dsl import Gender, Month, death, death_month, death_records, perso
 from verso.ru.dsl.causes_of_death import CHILDBIRTH
 from verso.ru.dsl.statuses import SOLDIER_WIFE
 
-# Журавкинка въ книгѣ чужого прихода 1890 г. — ЦГАРМ 57-3-110 (сводная книга Темниковскаго уѣзда, разделъ
-# «Стандрово (1890)»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
+# ai: Журавкинка въ книгѣ чужого прихода 1890 г. — ЦГАРМ 57-3-110 (сводная книга Темниковскаго уѣзда, разделъ
+# ai: «Стандрово (1890)»), найдено по OCR Яндексъ.Архива, прочитано по скану 07.11.2026; reviewed=False.
 
 other_deaths_1890_standrovo = death_records(
     "ЦГАРМ", "57", "3", "110", "Стандрово", "Покровская",

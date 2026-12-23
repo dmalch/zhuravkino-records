@@ -12,7 +12,7 @@ zhuravkino_marriages_1848 = marriage_records(
     1848,
     *page("?",
         *marriage_month(Month.NOVEMBER,
-          marriage(11, 8,
+          marriage(11, 8, reviewed=False,
                    groom=person("Никита", "Семенов", last_name_orig="Тишкин"), groom_age=24,
                    bride=person("Дарья", "Васильева", status=KAZENNYJ_PEASANT_GIRL), bride_age=19,
                    witness1=person("Семен", "Иванов", last_name_orig="Гармеев"),
@@ -23,9 +23,9 @@ zhuravkino_marriages_1848 = marriage_records(
                                relative(person("Василий", "Васильев"), Relationship.FATHER, "невеста")]),
         ),
     ),
-        # Сплошной проход 02.11.2026 (кадры 20–23 = лл. 565об–568об; л. 564об–565 в альбоме нет): все остальные
-    # венчания книги, reviewed=False — ждут вычитки владельцем. Запись выше (№ 11, 8 ноября) в книге та же.
-    # Итог книги: 11 браков. Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+        # ai: Сплошной проход 02.11.2026 (кадры 20–23 = лл. 565об–568об; л. 564об–565 в альбоме нет): все остальные
+    # ai: венчания книги, reviewed=False — ждут вычитки владельцем. Запись выше (№ 11, 8 ноября) в книге та же.
+    # ai: Итог книги: 11 браков. Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
     *page("565об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 11, reviewed=False,

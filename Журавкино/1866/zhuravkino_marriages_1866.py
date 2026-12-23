@@ -10,14 +10,14 @@ zhuravkino_marriages_1866 = marriage_records(
     1866,
     *page("?",
           *marriage_month(Month.NOVEMBER,
-                       marriage(17, 6,
+                       marriage(17, 6, reviewed=False,
                                 groom=person("Деомид", "Семенов", last_name_orig="Сандин", status=SOLDIER, comment="уволенный в бессрочный отпуск рядовой"), groom_age=39,
-                                bride=person("Наталья", "Спиридонова", status=SOLDIER_WIFE), groom_marriage_num=2, # возможно Шумарина
-                                witness1=person("Карп", "Петров"), # возможно Никулкин
+                                bride=person("Наталья", "Спиридонова", status=SOLDIER_WIFE), groom_marriage_num=2, # ai: возможно Шумарина
+                                witness1=person("Карп", "Петров"), # ai: возможно Никулкин
                                 witness2=person("Антон", "Емельянов"),
-                                witness3=person("Осип", "Спиридонов"), # возможно Шумарин
+                                witness3=person("Осип", "Спиридонов"), # ai: возможно Шумарин
                                 witness4=person("Калинник", "Егоров")),
-                       marriage(18, 6,
+                       marriage(18, 6, reviewed=False,
                                 groom=person("Родион", "Егоров", last_name_orig="Тюжин"), groom_age=19,
                                 bride=person("Агафья", "Клементова"), bride_age=18,
                                 witness1=person("Савелий", "Федоров"),
@@ -26,7 +26,7 @@ zhuravkino_marriages_1866 = marriage_records(
                                 witness4=person("Василий", "Антонов", last_name_orig="Рузиев", last_name_modern_orth="Рузаев")),
                        ),
           ),
-        # 1866 — прочитано сплошь по сканам 02.11.2026 (reviewed=False); ч. 2, лл. 327об–330об
+        # ai: 1866 — прочитано сплошь по сканам 02.11.2026 (reviewed=False); ч. 2, лл. 327об–330об
     *page("327об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 9, reviewed=False,

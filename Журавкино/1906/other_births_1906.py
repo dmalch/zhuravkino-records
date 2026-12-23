@@ -1,10 +1,10 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import PEASANT_GIRL, PEASANT_MALE, PEASANT_WIFE, WIDOW
 
-# Журавкинцы и авдаловцы въ московскихъ книгахъ 1906 г. — ЦГА Москвы 2126-2-112 (Крестовоздвиженская ц.
-# Сретенскаго сорока) и 203-782-267 (Екатерининская ц. Воспитательнаго дома), найдено по OCR Яндексъ.Архива,
-# прочитано по оригиналамъ 07.11.2026; reviewed=False. Записи 2126-2-112 повторены въ 203-782-517 (сканы 121,
-# 258) — второй экземпляръ той же книги.
+# ai: Журавкинцы и авдаловцы въ московскихъ книгахъ 1906 г. — ЦГА Москвы 2126-2-112 (Крестовоздвиженская ц.
+# ai: Сретенскаго сорока) и 203-782-267 (Екатерининская ц. Воспитательнаго дома), найдено по OCR Яндексъ.Архива,
+# ai: прочитано по оригиналамъ 07.11.2026; reviewed=False. Записи 2126-2-112 повторены въ 203-782-517 (сканы 121,
+# ai: 258) — второй экземпляръ той же книги.
 
 other_births_1906_moscow_krestovozdvizhenskaya = birth_records(
     "ЦГА Москвы", "2126", "2", "112", "Москва", "Крестовоздвиженская",
@@ -37,7 +37,7 @@ other_births_1906_moscow_vospitatelny_dom = birth_records(
         birth(770, Gender.FEMALE, 3, 7,
               child=person("Анна", comment="«Анна Александрова»; незаконнорожденная"),
               mother=person("Евгенія", "Михайлова", last_name_orig="Калинкина", status=PEASANT_GIRL, residence="Авдалово"),
-              god_parent1=person("Параскева", "Николаева", last_name_orig="Суркова", status=WIDOW),
+              god_parent1=person("Параскева", "Николаева", last_name_orig="Суркова", status=WIDOW, gender=Gender.FEMALE),
               comment="Яндексъ.Архивъ 203-782-267, сканъ 506; крестилъ свящ. Александръ Никитинъ"),
     ),
     *birth_month(Month.DECEMBER,

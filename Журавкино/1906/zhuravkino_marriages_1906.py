@@ -9,21 +9,21 @@ zhuravkino_marriages_1906 = marriage_records(
     1906,
     *page("?",
           *marriage_month(Month.NOVEMBER,
-                       marriage(26, 26,
+                       marriage(26, 26, reviewed=False,
                                 groom=person("Алексей", "Андреев", last_name_orig="Орлов", status=PEASANT_BOY), groom_age=21,
                                 bride=person("Акилина", "Трофимова", last_name_orig="Сорокина", status=PEASANT_GIRL, residence="Каргашино"), bride_age=18,
                                 witness1=person("Иван", "Афанасьев", last_name_orig="Орлов"),
                                 witness2=person("Евдоким", last_name_orig="Тюжин", comment="Отчество не указано в источнике"),
                                 witness3=person("Иван", "Иванов", last_name_orig="Чудайкин"),
                                 witness4=person("Василий", "Ермолаев", last_name_orig="Корасов")),
-                       marriage(33, 8,
+                       marriage(33, 8, reviewed=False,
                                 groom=person("Иван", "Тимофеев", last_name_orig="Якушкин", status=PEASANT_BOY), groom_age=18,
                                 bride=person("Ксения", "Онисимова", last_name_orig="Котаева", status=PEASANT_GIRL), bride_age=18,
                                 witness1=person("Григорий", "Григорьев", last_name_orig="Якушкин"),
                                 witness2=person("Феодор", last_name_orig="Чудайкин", comment="Отчество не указано в источнике"),
                                 witness3=person("Николай", "Тимофеев", last_name_orig="Якушкин"),
                                 witness4=person("Гавриил", "Никитин", last_name_orig="Семаков")),
-                       marriage(38, 12,
+                       marriage(38, 12, reviewed=False,
                                 groom=person("Константин", "Митрофанов", last_name_orig="Суряев", last_name_modern_orth="Сураев", status=PEASANT_BOY), groom_age=19,
                                 bride=person("Мария", "Петрова", last_name_orig="Шлепина", status=PEASANT_GIRL), bride_age=17,
                                 witness1=person("Тимофей", "Григорьев", last_name_orig="Якушкин"),
@@ -32,9 +32,9 @@ zhuravkino_marriages_1906 = marriage_records(
                                 witness4=person("Иван", "Тимофеев", last_name_orig="Якушкин")),
                        ),
           ),
-        # Ч. 2 (бракосочетавшіеся), лл. 238об–250об, кадры 36–48 альбома «1906»; прочитано 02.11.2026, reviewed=False.
-    # Итоги по мѣсяцамъ сходятся: январь 9, февраль 2, апрѣль 1, май 1, іюнь 1, августъ 1, октябрь 9, ноябрь 14 — всего 38.
-    # Номера выложенныхъ браковъ № 26, 33, 38 ложатся въ пропуски нумераціи; у № 26 въ книгѣ день — 1 ноября, а не 26.
+        # ai: Ч. 2 (бракосочетавшіеся), лл. 238об–250об, кадры 36–48 альбома «1906»; прочитано 02.11.2026, reviewed=False.
+    # ai: Итоги по мѣсяцамъ сходятся: январь 9, февраль 2, апрѣль 1, май 1, іюнь 1, августъ 1, октябрь 9, ноябрь 14 — всего 38.
+    # ai: Номера выложенныхъ браковъ № 26, 33, 38 ложатся въ пропуски нумераціи; у № 26 въ книгѣ день — 1 ноября, а не 26.
     *page("238об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 8, reviewed=False,

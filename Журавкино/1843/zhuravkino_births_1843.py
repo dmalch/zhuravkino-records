@@ -25,7 +25,7 @@ zhuravkino_births_1843 = birth_records(
     1843,
     *page("?",
           *birth_month(Month.MAY,
-                       birth(15, Gender.MALE, 20, 23,
+                       birth(15, Gender.MALE, 20, 23, reviewed=False,
                              child=person("Никита"),
                              father=person("Михаил", "Стефанов", last_name_orig="Маркеев", status=KAZENNYJ_PEASANT_MALE),
                              mother=person("Наталья", "Григорьева", last_name_orig="Маркеева"),
@@ -33,7 +33,7 @@ zhuravkino_births_1843 = birth_records(
                              god_parent2=person("Матрона", "Стефанова", last_name_orig="Маркеева")),
                        ),
           *birth_month(Month.JUNE,
-                       birth(14, Gender.MALE, 11, 12,
+                       birth(14, Gender.MALE, 11, 12, reviewed=False,
                              child=person("Мануил"),
                              father=person("Варлам", "Фокин", last_name_orig="Шлепин", status=KAZENNYJ_PEASANT_MALE),
                              mother=person("Ульяна", "Ионова", last_name_orig="Шлепина"),
@@ -41,7 +41,7 @@ zhuravkino_births_1843 = birth_records(
                              god_parent2=person("Евдокия", "Никитина", last_name_orig="Сандина")),
                        ),
           *birth_month(Month.AUGUST,
-                       birth(26, Gender.MALE, 20, 22,
+                       birth(26, Gender.MALE, 20, 22, reviewed=False,
                              child=person("Андриан"),
                              father=person("Терентий", "Фокин", last_name_orig="Шлепин", status=KAZENNYJ_PEASANT_MALE),
                              mother=person("Варвара", "Дмитриева", last_name_orig="Шлепина"),
@@ -49,7 +49,7 @@ zhuravkino_births_1843 = birth_records(
                              god_parent2=person("Наталья", "Григорьева", last_name_orig="Сибирякова")),
                        ),
           *birth_month(Month.OCTOBER,
-                       birth(32, Gender.MALE, 16, 17,
+                       birth(32, Gender.MALE, 16, 17, reviewed=False,
                              child=person("Иван"),
                              father=person("Трофим", "Никитин", last_name_orig="Сандин", status=KAZENNYJ_PEASANT_MALE),
                              mother=person("Марья", "Галактионова", last_name_orig="Сандина"),
@@ -57,11 +57,11 @@ zhuravkino_births_1843 = birth_records(
                              god_parent2=person("Евдокия", "Никитина", last_name_orig="Сандина")),
                        ),
           ),
-    # Сплошной проход 01.11.2026 (альбом Photos pk 1191, 36 кадров; кадр k = разворот (230+k)об–(231+k),
-    # сверено по карандашной фолиации: кадр 22 справа — л. 253, кадр 36 — л. 268): все остальные
-    # крещения книги, reviewed=False — ждут вычитки владельцем. Четыре записи выше, уже бывшие на Geni,
-    # не тронуты; по книге их номера — м15 (Никита), м17 (Мануилъ, выше «14»), м26 (Андріанъ, выше «20»)
-    # и м32 (Иванъ). Итог книги: м38 ж39. На обороте — родители и восприемники вместе.
+    # ai: Сплошной проход 01.11.2026 (альбом Photos pk 1191, 36 кадров; кадр k = разворот (230+k)об–(231+k),
+    # ai: сверено по карандашной фолиации: кадр 22 справа — л. 253, кадр 36 — л. 268): все остальные
+    # ai: крещения книги, reviewed=False — ждут вычитки владельцем. Четыре записи выше, уже бывшие на Geni,
+    # ai: не тронуты; по книге их номера — м15 (Никита), м17 (Мануилъ, выше «14»), м26 (Андріанъ, выше «20»)
+    # ai: и м32 (Иванъ). Итог книги: м38 ж39. На обороте — родители и восприемники вместе.
     *page("232об",
           *birth_month(Month.JANUARY,
                        birth(1, Gender.MALE, 2, 3, reviewed=False,
@@ -252,7 +252,8 @@ zhuravkino_births_1843 = birth_records(
                              mother=person("Варвара", "Яковлева"),
                              god_parent1=person("Терентій", "Фокинъ", "Шлепинъ"),
                              god_parent2=person("Ксенія", "Ефимова", "Попова", status=MAIDEN),
-                             comment="близнецы с Еленой (ж14); восприемник у обоих один, восприемницы — по одной на младенца"),
+                             comment="близнецы с Еленой (ж14); восприемник у обоих один, восприемницы — по одной на младенца",
+                             tag="май"),
                        birth(14, Gender.FEMALE, 17, 17, reviewed=False,
                              child=person("Елена"),
                              father=person("Іаковъ", "Николаевъ", "Поповъ", comment="отчество читается неуверенно"),

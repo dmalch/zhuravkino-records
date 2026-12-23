@@ -418,7 +418,7 @@ zhuravkino_births_1842 = birth_records(
                              child=person("Параскева"),
                              mother=person("Евдокія", "Минаева", "Маркѣва", status=SOLDIER_WIFE),
                              god_parent1=person("Григорій", "Григорьевъ", "Барминъ"),
-                             god_parent3=person("Матрена", "Степанова"),
+                             god_parent3=person("Матрена", "Степанова", gender=Gender.FEMALE),
                              comment="двойня с №27 (Ларион)"),
                        birth(32, Gender.FEMALE, 27, 30,
                              child=person("Параскева"),

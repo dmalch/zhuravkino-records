@@ -9,7 +9,7 @@ zhuravkino_marriages_1854 = marriage_records(
     1854,
     *page("?",
           *marriage_month(Month.APRIL,
-                       marriage(8, 25,
+                       marriage(8, 25, reviewed=False,
                                 groom=person("Федор", "Перфилов", last_name_orig="Сандин"), groom_age=19, groom_marriage_num=1,
                                 bride=person("Настасья", "Карпова", last_name_orig="Никулкина", status=KAZENNYJ_PEASANT_GIRL), bride_age=19,
                                 witness1=person("Федот", "Васильев"),
@@ -20,7 +20,7 @@ zhuravkino_marriages_1854 = marriage_records(
                                             relative(person("Карп", "Петров", last_name_orig="Никулкин"), Relationship.FATHER, "невеста")]),
                        ),
           ),
-        # Сплошной проход 02.11.2026: браки, которых не было в файле (reviewed=False). Поручители: witness1–2 по жениху, witness3–4 по невесте; поручители — на лицевой стороне листа.
+        # ai: Сплошной проход 02.11.2026: браки, которых не было в файле (reviewed=False). Поручители: witness1–2 по жениху, witness3–4 по невесте; поручители — на лицевой стороне листа.
     *page("38об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 8, reviewed=False,

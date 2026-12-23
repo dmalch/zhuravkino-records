@@ -12,9 +12,9 @@ from verso.ru.dsl.statuses import (DEACON, DYACHIKHA_WIDOW, DYACHOK, DYACHOK_SON
                                    KAZENNYJ_PEASANT_SON, KAZENNYJ_PEASANT_WIDOW, MESHCHANIN,
                                    MESHCHANIN_DAUGHTER, SEXTON, SOLDIER_DAUGHTER, SOLDIER_WIFE)
 
-# МК 1855, ЦГАРМ 57-1-431, ч. 3 лл. 324об–331об (альбом Photos «1855», pk 1217, кадры 24–31).
-# Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
-# Итог книги: мужеска 29, женска 25.
+# ai: МК 1855, ЦГАРМ 57-1-431, ч. 3 лл. 324об–331об (альбом Photos «1855», pk 1217, кадры 24–31).
+# ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
+# ai: Итог книги: мужеска 29, женска 25.
 
 zhuravkino_deaths_1855 = death_records(
     "ЦГАРМ", "57", "1", "431", "Журавкино", "Николаевская",

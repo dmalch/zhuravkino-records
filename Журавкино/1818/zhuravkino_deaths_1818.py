@@ -31,7 +31,7 @@ zhuravkino_deaths_1818 = death_records(
     *page("203об",
           *death_month(Month.FEBRUARY,
                        death(1, Gender.FEMALE, 10, None,
-                             deceased=person("Мавра", "Петрова", status=SLEPTSOV_GM_PEASANT_FEMALE), age=54),
+                             deceased=person("Мавра", "Петрова", status=SLEPTSOV_GM_PEASANT_FEMALE), age=54, tag="февр"),
                        death(4, Gender.MALE, 8, None,
                              deceased=person("Кирил", status=YASAK_PEASANT_SON), age=2,
                              relatives=[relative(person("Иван", "Георгиев"), Relationship.FATHER)]),

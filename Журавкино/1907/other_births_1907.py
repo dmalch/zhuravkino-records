@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Авдаловцы въ московской книгѣ 1907 г. — ЦГА Москвы 203-782-525 (Крестовоздвиженская ц. Сретенскаго сорока;
-# второй экземпляръ — 203-782-526), найдено по OCR Яндексъ.Архива, прочитано по оригиналу 07.11.2026;
-# reviewed=False.
+# ai: Авдаловцы въ московской книгѣ 1907 г. — ЦГА Москвы 203-782-525 (Крестовоздвиженская ц. Сретенскаго сорока;
+# ai: второй экземпляръ — 203-782-526), найдено по OCR Яндексъ.Архива, прочитано по оригиналу 07.11.2026;
+# ai: reviewed=False.
 
 other_births_1907_moscow_krestovozdvizhenskaya = birth_records(
     "ЦГА Москвы", "203", "782", "525", "Москва", "Крестовоздвиженская",

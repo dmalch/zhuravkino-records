@@ -11,7 +11,7 @@ zhuravkino_marriages_1851 = marriage_records(
     1851,
     *page("?",
           *marriage_month(Month.MAY,
-                          marriage(13, 13,
+                          marriage(13, 13, reviewed=False,
                                    groom=person("Михаил", "Стефанов", last_name_orig="Маркеев", status=KAZENNYJ_PEASANT_MALE), groom_age=29, groom_marriage_num=2,
                                    bride=person("Елена", "Иванова", status=KAZENNYJ_PEASANT_GIRL), bride_age=21,
                                    witness1=person("Егор", "Никифоров", last_name_orig="Рузиев", last_name_modern_orth="Рузаев", status=KAZENNYJ_PEASANT_MALE),
@@ -21,7 +21,7 @@ zhuravkino_marriages_1851 = marriage_records(
                                    comment="Жених вторым браком; невеста дочь Ивана Ильина"),
                           ),
           ),
-        # reviewed=False: сплошной проход 02.11.2026, ч. 2 лл. 367об–373об прочитана целиком (23 брака); № 13 выше (на Geni) — в книге № 12. Поручители: witness1–2 — по жениху, witness3–4 — по невесте
+        # ai: reviewed=False: сплошной проход 02.11.2026, ч. 2 лл. 367об–373об прочитана целиком (23 брака); № 13 выше (на Geni) — в книге № 12. Поручители: witness1–2 — по жениху, witness3–4 — по невесте
     *page("367об",
           *marriage_month(Month.JANUARY,
                        marriage(1, 7, reviewed=False,
@@ -134,7 +134,8 @@ zhuravkino_marriages_1851 = marriage_records(
                              witness2=person("Димитрій", "Павловъ", "Мыльковъ", status="крестьянин помещика Ефима Григорьевича Слепцова", comment="фамилия читается неуверенно"),
                              witness3=person("Прокофій", "Аѳанасьевъ", status="крестьянин помещика Ефима Григорьевича Слепцова"),
                              witness4=person("Иванъ", "Митрофановъ", status="крестьянин помещика Ефима Григорьевича Слепцова"),
-                             comment="в книге № 13; № 12 книги (13 мая, Михаилъ Стефановъ Маркеевъ) записан в DSL выше под № 13"),
+                             comment="в книге № 13; № 12 книги (13 мая, Михаилъ Стефановъ Маркеевъ) записан в DSL выше под № 13",
+                             tag="b"),
                        marriage(14, 28, reviewed=False,
                              groom=person("Ефремъ", "Ивановъ", status=ENGALYCHEV_NA_PEASANT_MALE, residence="Девлетяково", comment="«Темниковскаго округа села Девлетякова»; имя читается неуверенно"), groom_age=19, groom_marriage_num=1,
                              bride=person("Мавра", "Егорова", status=ENGALYCHEV_NA_PEASANT_MAIDEN, residence=None, comment="«оного же помещика Енгалычева крестьянка»"), bride_age=16,

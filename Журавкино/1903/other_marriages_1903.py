@@ -1,9 +1,9 @@
 from verso.ru.dsl import Month, marriage, marriage_month, marriage_records, person
 from verso.ru.dsl.statuses import PEASANT_GIRL, PEASANT_MALE
 
-# Журавкинка въ книгѣ чужого прихода 1903 г. — ЦГАРМ 57-7-45 (Аксёновка), найдено по OCR Яндексъ.Архива,
-# прочитано по скану 07.11.2026; reviewed=False.
-# Поручители: первые двое — со стороны жениха, вторые — невѣсты.
+# ai: Журавкинка въ книгѣ чужого прихода 1903 г. — ЦГАРМ 57-7-45 (Аксёновка), найдено по OCR Яндексъ.Архива,
+# ai: прочитано по скану 07.11.2026; reviewed=False.
+# ai: Поручители: первые двое — со стороны жениха, вторые — невѣсты.
 
 other_marriages_1903_aksyonovka = marriage_records(
     "ЦГАРМ", "57", "7", "45", "Аксёновка", "",
