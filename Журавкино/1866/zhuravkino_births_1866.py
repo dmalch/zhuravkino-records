@@ -65,7 +65,7 @@ zhuravkino_births_1866 = birth_records(
                              child=person("Сергей"),
                              father=person("Яков", "Михайлов", last_name_orig="Сандин"),
                              mother=person("Пелагея", "Михайлова"),
-                             god_parent1=person("Константин", "Михайлов", last_name_orig="Сямин"),
+                             god_parent1=person("Климент", "Михайлов", last_name_orig="Сямин"),
                              god_parent2=person("Марья", "Галактионова", last_name_orig="Сандина")),
                        ),
           ),

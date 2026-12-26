@@ -417,7 +417,7 @@ census = census_records(
                            birth_year=1806), page="92", record_day=8, record_month=Month.APRIL),
           household("4б",
                     member(1, person("Иван", "Дмитриев", status="дворовый человек помещицы Варвары Николаевны Слепцовой"), CensusRole.HEAD, age=34, previous_age=16, birth_year=1800),
-                    member(2, person("Гарней", status="дворовый человек помещицы Варвары Николаевны Слепцовой"), CensusRole.SON, age=6, birth_year=1828),
+                    member(2, person("Гарней", status="дворовый человек помещицы Варвары Николаевны Слепцовой"), CensusRole.SON, age=8, birth_year=1826),
                     member(3, person("Константин", status="дворовый человек помещицы Варвары Николаевны Слепцовой"), CensusRole.SON, age=4, birth_year=1830),
                     member(4, person("Домна", "Иванова", status="жена дворового человека помещицы Варвары Николаевны Слепцовой"), CensusRole.WIFE, age=30, birth_year=1804),
                     page="104", record_day=20, record_month=Month.APRIL),

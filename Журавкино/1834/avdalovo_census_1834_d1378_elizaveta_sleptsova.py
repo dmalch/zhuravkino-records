@@ -81,9 +81,9 @@ census = census_records(
                     member(2, person("Фрол", "Андреев"), CensusRole.SON_IN_LAW, age=22,
                            previous_age=22, destination="Дубовка", departure_year=1827,
                            departure_reason="продан штабс-капитанше Марье Трафимовне Кулябке в Саратовскую губернию, Сердобский уезд в деревню Дубовку"),
-                    member(3, person(None, "Лукьянова"), CensusRole.WIFE, ref_member=2,
+                    member(3, person("Мавра", "Лукьянова"), CensusRole.WIFE, ref_member=2,
                            age="?", parent_member=1, hidden=True,
-                           comment="Отсутствует в РС 1834; супруга Фрола Андреева, дочь Лукьяна Михайлова — реконструировано для генеалогической цепочки"))
+                           comment="Отсутствует в РС 1834; жена Фрола Андреева по РС 1816; дочерью Лукьяна Михайлова считается потому, что Фрол там назван его зятем"))
           , day=6, month=Month.MARCH),
     # ai: Семья 9 (Прокопий Иакимович) is recorded on лист 283 in the
     # ai: original document but numbered 9 in the source CSV — placed after

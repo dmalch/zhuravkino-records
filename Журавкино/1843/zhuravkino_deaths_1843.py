@@ -208,7 +208,7 @@ zhuravkino_deaths_1843 = death_records(
                        death(26, Gender.MALE, 21, reviewed=False, deceased=person("Ѳеодоръ", status=KAZENNYJ_PEASANT_SON), age=6,
                              relatives=[relative(person("Василій", "Яковлевъ", "Чудаевъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
-                       death(27, Gender.MALE, 23, reviewed=False, deceased=person("Левъ", status=KAZENNYJ_PEASANT_SON), age=6,
+                       death(27, Gender.MALE, 23, deceased=person("Левъ", status=KAZENNYJ_PEASANT_SON), age=6,
                              relatives=[relative(person("Ѳеоктистъ", "Перфиловъ", "Челамѣевъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        death(28, Gender.MALE, 29, reviewed=False, deceased=person("Василій", status=SLEPTSOV_AG_PEASANT_SON), age="6 недель",

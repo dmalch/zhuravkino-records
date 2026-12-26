@@ -268,10 +268,7 @@ census = census_records(
                     member(3, person("Феоктист"), CensusRole.SON, ref_member=2, age=40, previous_age=24),
                     member(4, person("Лев"), CensusRole.SON, ref_member=3, age=16, birth_day=13,
                            birth_month=Month.FEBRUARY, birth_year=1834,
-                           comment="прошлая РС: 2 нед лет; МК (запись 7, 10.2.1836, отец Феоктист Перфилов) даёт 1836, но возраст 16 и прошлая ревизия указывают на 1834",
-                           source_age_error="«2 недель», «13 февраля 184З» и 16 — возрасты тёзки: писарь "
-                                            "вёл живого Льва (крещён 10.02.1836, в 1850 — 14) по строке "
-                                            "первого, младенца РС 1834, которого уже не было"),
+                           comment="прошлая РС: 2 нед лет; год рождения в книге «1843», описка"),
                     member(5, person("Константин"), CensusRole.SON, ref_member=2, age=28, previous_age=12, birth_day=14, birth_month=Month.MAY, birth_year=1822),
                     member(6, person("Степан"), CensusRole.SON, ref_member=5, age=8, birth_day=26, birth_month=Month.JULY, birth_year=1843),
                     member(7, person("Тимофей"), CensusRole.SON, ref_member=2, age=22, previous_age=6, birth_day=18, birth_month=Month.JANUARY, birth_year=1828),

@@ -144,11 +144,6 @@ person("iuda_ivanovich_tsybin",
        mention("r1:Журавкино/57-6-168/1836/birth/m27/child", "iuda_ivanovich"),
        mention("r1:Журавкино/12-1-1767/1850/household/47/member5", "iuda_ivanovich_tsybin"))
 
-person("evdokija_ivanovna_2",
-       mention("r1:Журавкино/57-6-96/1818/birth/f11/child", "evdokija_ivanovna"),
-       mention("r1:Журавкино/12-1-1385/1834/household/42/member5", "evdokija_ivanovna"),
-       mention("r1:Журавкино/57-1-405/1839/marriage/5/bride", "evdokija_ivanovna_tsybina"))
-
 person("grigorij_ivanovich_tsybin",
        mention("r1:Журавкино/12-1-1385/1834/household/42/member4", "grigorij_ivanovich"),
        mention("r1:Журавкино/12-1-1767/1850/household/47/member4", "grigorij_ivanovich_tsybin"))

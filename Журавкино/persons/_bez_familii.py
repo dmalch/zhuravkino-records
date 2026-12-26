@@ -242,12 +242,22 @@ person("vladimir_efimovich",
        mention("r1:Журавкино/57-6-131/1829/birth/m28/child", "vladimir_efimovich"),
        mention("r1:Журавкино/57-1-402/1831/death/m7/deceased", "vladimir_efimovich"))
 
-# ai: Дочь Лукьяна Михайловича из Авдалова, 10 лет в ревизии 1816 года (двор 11). Женой Фрола
-# ai: Андреевича она считается предположительно: в ревизии 1834 года женщины этого двора не
-# ai: записаны, а в 1816-м женой Фрола названа Мавра.
+# ai: Дочь Лукьяна Михайловича из Авдалова, 10 лет в ревизии 1816 года (двор 11).
 person("vasilisa_lukjanovna",
-       mention("r1:Авдалово/12-1-687;part-2/1816/household/11/member3", "vasilisa_lukjanovna"),
-       mention("r1:Авдалово/12-1-1378;part-2/1834/household/8/member3", "lukjanovna"))
+       mention("r1:Авдалово/12-1-687;part-2/1816/household/11/member3", "vasilisa_lukjanovna"))
+
+# ai: Жена Фрола Андреевича, 19 лет в ревизии 1816 года (двор 11). Он там назван зятем Лукьяна
+# ai: Михайловича, поэтому Мавра считается его дочерью. В ревизии 1834 года женщины двора не записаны.
+person("mavra_lukjanovna",
+       mention("r1:Авдалово/12-1-687;part-2/1816/household/11/member5", "mavra"),
+       mention("r1:Авдалово/12-1-1378;part-2/1834/household/8/member3", "mavra_lukjanovna"))
+
+# ai: Зять Лукьяна Михайловича из Авдалова (двор 11 в 1816 году, двор 8 в 1834-м). В ревизии 1816 года
+# ai: он «Андреянов», 22 лет, в ревизии 1834 года «Андреев», прежний возраст тоже 22.
+person("flor_andreevich_1794",
+       mention("r1:Авдалово/12-1-687;part-2/1816/household/11/member4", "flor_adrianovich"),
+       mention("r1:Авдалово/12-1-1378;part-2/1834/household/8/member2", "flor_andreevich"),
+       name=Name(patronymic="Андреевич", aliases=["Адрианович"]))
 
 person("vasilisa_nikitichna",
        mention("r1:Журавкино/57-6-131/1829/birth/f31/child", "vassa_nikitichna"),
@@ -7727,10 +7737,16 @@ person("jakov_maksimovich_2",
        reject=[Reject(Birth(Date(1836, 3, 3)))])
 
 # ai: Сын Феоктиста Перфиловича Челамеева и Федосьи Никифоровой, родился 10.02.1836 (мужская № 7),
-# ai: умер 23.08.1843 (мужская № 27), «6 лет». Его старший брат, тоже Лев, родился в феврале 1834
-# ai: года: по-видимому, это он записан в ревизии 1850 года (16 лет) и венчан в 1853-м (№ 9).
+# ai: умер 23.08.1843 (мужская № 27), «6 лет». Его старшего брата тоже звали Львом: он родился в
+# ai: феврале 1834 года.
 person("lev_feoktistovich",
        mention("r1:Журавкино/57-6-168/1836/birth/m7/child", "lev_feoktistovich"),
+       mention("r1:Журавкино/57-6-245/1843/death/m27/deceased", "lev_feoktistovich_chelameev"))
+
+# ai: Старший из двух Львов, сыновей Феоктиста Перфиловича Челамеева: «2 недели» в ревизии 1834 года (двор 21), 16 лет в
+# ai: ревизии 1850 года (двор 22). В 1853 году (№ 9) венчан с Евдокией Михайловной из Каргашина.
+person("lev_feoktistovich_chelameev",
+       mention("r1:Журавкино/12-1-1385/1834/household/21/member10", "lev_feoktistovich"),
        mention("r1:Журавкино/12-1-1767/1850/household/22/member4", "lev_feoktistovich"))
 
 person("marija_kuzminichna",

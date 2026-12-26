@@ -37,14 +37,11 @@ person("ivan_filippovich_bjalugin",
 
 # ai: Жена Акима Филипповича Бялугина. Отчество в книгах расходится: «Ивановна» в записи о рождении
 # ai: сына Федота (1833, мужская № 14), «Климова» в ревизии 1850 года (двор 54). Принято ревизское.
-# ai: Запись 1853 года (женская № 39), по-видимому, о другой Евдокии Ивановне, жене Антона
-# ai: Михайловича Сямина.
 person("evdokija_ivanovna_bjalugina",
        mention("r1:Журавкино/57-6-153/1833/birth/m14/mother", "evdokija_ivanovna_bjalugina"),
        mention("r1:Журавкино/12-1-1385/1834/household/48/member5", "evdokija"),
        mention("r1:Журавкино/12-1-1767/1850/household/54/member6", "evdokija_klimentovna"),
-       mention("r1:Журавкино/57-6-367/1853/birth/f39/mother", "evdokija_ivanovna_sjamina"),
-       name=Name(patronymic="Климентовна", aliases=["Сямина", "Ивановна"]))
+       name=Name(patronymic="Климентовна", aliases=["Ивановна"]))
 
 person("natalja_ivanovna_bjalugina",
        mention("r1:Журавкино/57-1-402/1831/birth/f36/child", "natalja_ivanovna_bjalugina"),

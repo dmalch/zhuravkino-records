@@ -1,7 +1,7 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "9bc3362a9f2b9a3e943af330dcbf17fdd3118032"
-made_at = "2026-12-26T12:00:59+00:00"
+source_commit = "d4aaa19e657411f031d2b92988c00675e2d33ec2"
+made_at = "2026-12-26T21:53:42+00:00"
 verso_tag = "v0.1.94"
 verso_commit = "2f317de3bf77761f0fd9cf4cfee4ef09e6dfaef0"
 dsl_files = 358
@@ -1616,6 +1616,7 @@ persons = [
   "filipp_petrovich",
   "filipp_potapovich",
   "filipp_savelievich",
+  "flor_andreevich_1794",
   "flor_ivanovich_denjapkin",
   "flor_matveevich",
   "flor_nikiforovich",
@@ -2261,6 +2262,7 @@ persons = [
   "lev_evlampievich",
   "lev_fedorovich",
   "lev_feoktistovich",
+  "lev_feoktistovich_chelameev",
   "lev_ignatievich_denjapin",
   "lev_ivanovich",
   "ljubov_florovna",
@@ -3374,6 +3376,7 @@ persons = [
   "vasilisa_jakovlevna",
   "vasilisa_jakovlevna_sandina",
   "vasilisa_kuzminichna",
+  "vasilisa_lukjanovna",
   "vasilisa_mihajlovna",
   "vasilisa_nikitichna",
   "vasilisa_nikitichna_2",

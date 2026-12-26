@@ -18,6 +18,7 @@ person("feoktist_perfilovich_chelameev",
        mention("r1:Журавкино/57-1-405/1839/birth/f32/father", "feoktist_perfilovich_chelameev"),
        mention("r1:Журавкино/57-1-406/1840/death/f6/relative1", "feoktist_grigorevich_chelomeev"),
        mention("r1:Журавкино/57-6-225/1841/birth/m16/father", "feoktist_perfilovich_chelameev"),
+       mention("r1:Журавкино/57-6-245/1843/death/m27/relative1", "feoktist_perfilovich_chelameev"),
        mention("r1:Журавкино/57-1-409/1842/birth/f15/godfather", "feoktist_perfilovich_chelameev"),
        mention("r1:Журавкино/12-1-1767/1850/household/22/member3", "feoktist_perfilovich"),
        name=Name(surname="Челамеев", aliases=["Челомеев", "Григорьевич"]))

@@ -1,9 +1,17 @@
 # ai: Журавкино: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Baptism, Birth, Date, Death, Known, Name, Residence, mention, person
+from verso.ru.dsl.persons import Baptism, Birth, Date, Known, Name, Residence, mention, person
 
+# ai: Урождённая Цыбина, родилась в 1818 году (женская № 11), венчана 2.04.1839 (№ 5) с Антоном
+# ai: Михайловичем Сяминым. В ревизии 1850 года (двор 92) она «Авдотья Иванова», 38 лет;
+# ai: по рождению ей 32.
 person("evdokija_ivanovna_sjamina",
+       mention("r1:Журавкино/57-6-96/1818/birth/f11/child", "evdokija_ivanovna"),
+       mention("r1:Журавкино/12-1-1385/1834/household/42/member5", "evdokija_ivanovna"),
+       mention("r1:Журавкино/57-1-405/1839/marriage/5/bride", "evdokija_ivanovna_tsybina"),
        mention("r1:Журавкино/57-1-406/1840/birth/m17/mother", "evdokija_ivanovna_sjamina"),
-       mention("r1:Журавкино/57-1-416/1846/birth/f42/mother", "evdokija_ivanovna_sjamina"))
+       mention("r1:Журавкино/57-1-416/1846/birth/f42/mother", "evdokija_ivanovna_sjamina"),
+       mention("r1:Журавкино/12-1-1767/1850/household/92/member15", "evdokija_ivanovna"),
+       mention("r1:Журавкино/57-6-367/1853/birth/f39/mother", "evdokija_ivanovna_sjamina"))
 
 # ai: Сямин; фамилия стоит в записи 1839 года (женская № 14).
 person("mihail_semenovich",
@@ -82,7 +90,6 @@ person("pelageja_mihajlovna",
        mention("r1:Журавкино/57-6-407/1857/birth/m_1/mother", "pelageja_mihajlovna_sandina"),
        mention("r1:Журавкино/57-6-498/1866/birth/m32/mother", "pelageja_mihajlovna_sandina"),
        name=Name(maiden="Сямина"),
-       known=[Known(Name(aliases=["Куранова"]), Death(Date(1858, 12, 9)))],
        fixed=[Birth(Date(1827, 5, 9), place="Журавкино"), Baptism(Date(1827, 5, 12), place="Журавкино")])
 
 # ai: Сын Антона Михайловича и Евдокии Ивановны: родился 12.08.1840, умер 8.08.1841.
