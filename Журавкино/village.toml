@@ -48,3 +48,13 @@ r1_tags = true
 
 [site]   # страницы людей на сайте села: год публикации, от него считается граница возможно живущих
 published = 2026
+
+[site.moved]   # старый адрес страницы ведёт на новый
+"_1843_05_17_jakov_nikolaevich_popov_mk_births_14_father" = "jakov_nikolaevich_popov"
+"_1843_05_17_varvara_jakovlevna_popova_mk_births_14_mother" = "varvara_jakovlevna_popova"
+"_1843_05_17_terentij_fokich_shlepin_mk_births_14_god_parent_1" = "terentij_fokich_shlepin_1843"
+"_1852_03_10_trifilij_zaharovich_mk_births_8_father" = "trifilij_zaharovich_1852"
+"_1852_03_10_praskovja_antonovna_mk_births_8_mother" = "praskovja_antonovna_1852"
+"_1852_03_10_flor_timofeevich_shumbasov_mk_births_8_god_parent_1" = "flor_timofeevich_shumbasov_1852"
+"agafja_rs_10_3_family_member_12-1-687-part-1" = "agafja_1791"
+"lukjan_mihajlovich_rs_11_1_family_member_12-1-687-part-2" = "lukjan_mihajlovich"

@@ -1864,7 +1864,7 @@ person("agafja_egorovna",
        mention("r1:Журавкино/57-6-153/1833/death/f29/deceased", "agafja_egorovna"))
 
 # ai: Жена Петра Яковлевича: в ревизии 1816 года «Агафья», в ревизии 1834-го «Аграфена».
-person("agafja_rs_10_3_family_member_12-1-687-part-1",
+person("agafja_1791",
        mention("r1:Авдалово/12-1-687;part-1/1816/household/10/member3", "agafja"),
        mention("r1:Авдалово/12-1-1384;part-2/1834/household/7/member2", "agrippina"))
 
@@ -2521,7 +2521,7 @@ person("nikolaj_aleksandrovich",
        mention("r1:Журавкино/12-1-1767/1850/household/90/member1", "nikolaj_aleksandrovich"))
 
 # ai: Лукьян Михайлович из Авдалова, отец Василисы: ревизии 1816 и 1834 годов.
-person("lukjan_mihajlovich_rs_11_1_family_member_12-1-687-part-2",
+person("lukjan_mihajlovich",
        mention("r1:Авдалово/12-1-687;part-2/1816/household/11/member1", "lukjan_mihajlovich"),
        mention("r1:Авдалово/12-1-1378;part-2/1834/household/8/member1", "lukjan_mihajlovich"))
 
@@ -10609,10 +10609,10 @@ person("maksim_vasilevich_3",
        mention("r1:Журавкино/57-6-63а/1807/death/m11/deceased", "maksim_vasilevich"),
        fixed=[Death(Date(1807, 5, 8, range='between', end_year=1807, end_month=12, end_day=3))])
 
-person("_1852_03_10_trifilij_zaharovich_mk_births_8_father",
+person("trifilij_zaharovich_1852",
        mention("r1:Журавкино/57-1-425а/1852/birth/m8/father", "trifilij_zaharovich"),
        mention("r1:Журавкино/57-1-425а/1852/birth/f8/father", "trifilij_zaharovich"))
 
-person("_1852_03_10_praskovja_antonovna_mk_births_8_mother",
+person("praskovja_antonovna_1852",
        mention("r1:Журавкино/57-1-425а/1852/birth/m8/mother", "praskovja_antonovna"),
        mention("r1:Журавкино/57-1-425а/1852/birth/f8/mother", "praskovja_antonovna"))

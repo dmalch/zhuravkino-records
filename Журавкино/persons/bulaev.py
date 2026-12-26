@@ -12,7 +12,7 @@ person("mavra_stepanovna_markova",
        mention("r1:Журавкино/12-1-1767/1850/household/8/member7", "mavra_stepanovna"),
        name=Name(surname="Булаева", maiden="Маркова", aliases=["Маркеева"]))
 
-person("efrosinija_egorovna_bulaevа",
+person("efrosinija_egorovna_bulaeva",
        mention("r1:Журавкино/57-6-100/1820/marriage/8/bride", "efrosinija_egorovna"),
        mention("r1:Журавкино/57-6-148/1832/birth/f11/mother", "praskovja_egorovna_bulaeva"))
 

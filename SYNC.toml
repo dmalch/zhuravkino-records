@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "17c64465d79507122f0fdd27caa640afe49b86df"
-made_at = "2026-12-26T01:16:51+00:00"
-verso_tag = "v0.1.92"
-verso_commit = "5745c8ebf6d13842fc7a455558d7e0c288c800f0"
+source_commit = "9bc3362a9f2b9a3e943af330dcbf17fdd3118032"
+made_at = "2026-12-26T12:00:59+00:00"
+verso_tag = "v0.1.94"
+verso_commit = "2f317de3bf77761f0fd9cf4cfee4ef09e6dfaef0"
 dsl_files = 358
 files = [
   ".github/workflows/ci.yml",
@@ -621,6 +621,7 @@ persons = [
   "afanasija_petrovna",
   "agafja",
   "agafja_",
+  "agafja_1791",
   "agafja_2",
   "agafja_alekseevna",
   "agafja_alekseevna_2",
@@ -1620,6 +1621,7 @@ persons = [
   "flor_nikiforovich",
   "flor_nikitich",
   "flor_timofeevich_shumbasov",
+  "flor_timofeevich_shumbasov_1852",
   "foka_egorovich_chudaev",
   "foka_ilarionovich_kuptsov",
   "foka_ivanovich",
@@ -2081,6 +2083,7 @@ persons = [
   "jakov_nikitich_2",
   "jakov_nikitich_4",
   "jakov_nikolaevich",
+  "jakov_nikolaevich_popov",
   "jakov_perfilovich_sandin",
   "jakov_pimenovich_suraev",
   "jakov_romanovich_bezpalov",
@@ -2277,6 +2280,7 @@ persons = [
   "lukjan_feofilaktovich_ataev",
   "lukjan_ivanovich",
   "lukjan_markovich",
+  "lukjan_mihajlovich",
   "lukjan_mihajlovich_rs_11_1_family_member_12-1-687-part-2",
   "makar_alekseevich",
   "makar_efimovich_chudaev",
@@ -2881,6 +2885,7 @@ persons = [
   "praskovja_andreevna_4",
   "praskovja_andreevna_ataeva",
   "praskovja_antonovna",
+  "praskovja_antonovna_1852",
   "praskovja_antonovna_ermilkina",
   "praskovja_antonovna_shlepina",
   "praskovja_antonovna_tjuzhina",
@@ -3205,6 +3210,7 @@ persons = [
   "terentij_fedorovich_2",
   "terentij_filippovich",
   "terentij_fokich_shlepin",
+  "terentij_fokich_shlepin_1843",
   "terentij_iakimovich",
   "terentij_ivanovich",
   "terentij_ivanovich_2",
@@ -3244,6 +3250,7 @@ persons = [
   "tit_kuzmich",
   "tit_kuzmich_denjapin",
   "tit_mihajlovich_markov",
+  "trifilij_zaharovich_1852",
   "trifilij_zaharovich_ermilkin",
   "trifon_antonovich",
   "trifon_egorovich",
@@ -3287,6 +3294,7 @@ persons = [
   "varvara_ivanovna_shlepina",
   "varvara_jakovlevna_feodulova",
   "varvara_jakovlevna_papova",
+  "varvara_jakovlevna_popova",
   "varvara_kallinikovna",
   "varvara_karpovna",
   "varvara_lavrovna",

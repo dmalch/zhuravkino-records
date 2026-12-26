@@ -233,6 +233,6 @@ person("marija_petrovna_suraeva",
        mention("r1:Журавкино/57-7-81/1906/marriage/38/bride", "marija_petrovna_shlepina"),
        mention("r1:Журавкино/1068-1-1208/1917/listed/760/person", "marija_petrovna_suraeva"))
 
-person("_1843_05_17_terentij_fokich_shlepin_mk_births_14_god_parent_1",
+person("terentij_fokich_shlepin_1843",
        mention("r1:Журавкино/57-6-245/1843/birth/m14~май/godfather", "terentij_fokich_shlepin"),
        mention("r1:Журавкино/57-6-245/1843/birth/f14/godfather", "terentij_fokich_shlepin"))

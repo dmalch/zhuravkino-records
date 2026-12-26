@@ -150,6 +150,6 @@ person("fedot_jakovlevich_shumbasov",
        mention("r1:Журавкино/57-8-87/1914/marriage/8/groom", "fedot_jakovlevich_shumbasov"),
        mention("r1:Журавкино/1068-1-1208/1917/listed/1183/person", "fedot_jakovlevich_shumbasov"))
 
-person("_1852_03_10_flor_timofeevich_shumbasov_mk_births_8_god_parent_1",
+person("flor_timofeevich_shumbasov_1852",
        mention("r1:Журавкино/57-1-425а/1852/birth/m8/godfather", "flor_timofeevich_shumbasov"),
        mention("r1:Журавкино/57-1-425а/1852/birth/f8/godfather", "flor_timofeevich_shumbasov"))
