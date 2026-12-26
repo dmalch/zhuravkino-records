@@ -1,0 +1,25 @@
+# ai: Журавкино: какие записи — об одном человеке.
+from verso.ru.dsl.persons import mention, person
+
+person("naum_agafonovich",
+       mention("r1:Журавкино/57-6-52/1805/birth/m13/child", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-105/1822/marriage/8/groom", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-114/1824/birth/m35/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-124/1827/birth/m4/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-124/1827/death/m14/relative1", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-131/1829/birth/f34/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-134/1830/birth/m30/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-134/1830/death/f12/relative1", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-148/1832/birth/m16/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-148/1832/birth/m30/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/12-1-1385/1834/household/63/member5", "naum_agafonovich"),
+       mention("r1:Журавкино/57-1-404/1835/birth/f12/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-1-404/1835/death/f17/relative1", "naum_agafonovich"),
+       mention("r1:Журавкино/57-1-404/1835/birth/f20/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/57-1-404/1835/death/m22/relative1", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-168/1836/birth/f1/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-172/1837/birth/f6/father", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-181/1838/birth/f10/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-181/1838/birth/m37/godfather", "naum_agafonovich"),
+       mention("r1:Журавкино/57-6-225/1841/birth/m10/godfather", "naum_agafonovich_dyren"),
+       mention("r1:Журавкино/12-1-1767/1850/household/71/member2", "naum_agafonovich"))
