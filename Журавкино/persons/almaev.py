@@ -1,9 +1,11 @@
 # ai: Журавкино: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Residence, mention, person
+from verso.ru.dsl.persons import Name, Residence, mention, person
 
 person("varvara_fedorovna_mescherjakova",
        mention("r1:Журавкино/57-1-405/1839/marriage/2/bride", "varvara_fedorovna_almaeva"),
-       mention("r1:Журавкино/57-1-406/1840/birth/f20/mother", "varvara_fedorovna_mescherjakova"))
+       mention("r1:Журавкино/57-1-406/1840/birth/f20/mother", "varvara_fedorovna_mescherjakova"),
+       mention("r1:Журавкино/57-1-409/1842/birth/f26/mother", "varvara_fedorovna"),
+       name=Name(surname="Мещерякова", maiden="Алмаева"))
 
 person("pelageja_daniilovna_almaeva",
        mention("r1:Журавкино/57-6-172/1837/birth/m5/mother", "pelageja_daniilovna_almaeva"),

@@ -70,7 +70,9 @@ person("flor_timofeevich_shumbasov",
        mention("r1:Журавкино/57-6-172/1837/birth/m32/father", "flor_timofeevich_shumbasov"),
        mention("r1:Журавкино/57-1-405/1839/birth/m22/father", "flor_timofeevich_shumbasov"),
        mention("r1:Журавкино/57-1-409/1842/birth/f14/father", "flor_timofeevich_shumbasov"),
-       mention("r1:Журавкино/12-1-1767/1850/household/42/member4", "flor_timofeevich"))
+       mention("r1:Журавкино/12-1-1767/1850/household/42/member4", "flor_timofeevich"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/m8/godfather", "flor_timofeevich_shumbasov"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/f8/godfather", "flor_timofeevich_shumbasov"))
 
 person("agafja_gavriilovna_shumbasova",
        mention("r1:Журавкино/57-6-172/1837/marriage/5/bride", "agafja_gavriilovna"),
@@ -149,7 +151,3 @@ person("timofej_nikolaevich_shumbasov",
 person("fedot_jakovlevich_shumbasov",
        mention("r1:Журавкино/57-8-87/1914/marriage/8/groom", "fedot_jakovlevich_shumbasov"),
        mention("r1:Журавкино/1068-1-1208/1917/listed/1183/person", "fedot_jakovlevich_shumbasov"))
-
-person("flor_timofeevich_shumbasov_1852",
-       mention("r1:Журавкино/57-1-425а/1852/birth/m8/godfather", "flor_timofeevich_shumbasov"),
-       mention("r1:Журавкино/57-1-425а/1852/birth/f8/godfather", "flor_timofeevich_shumbasov"))

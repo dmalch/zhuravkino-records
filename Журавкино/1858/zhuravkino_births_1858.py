@@ -37,7 +37,7 @@ zhuravkino_births_1858 = birth_records(
                              father=person("Терентий", "Фокеев"),
                              mother=person("Варвара", "Дмитриева"),
                              god_parent1=person("Трофим", "Никитин", last_name_orig="Сандин"),
-                             god_parent2=person("Мавра", "Фокеева", last_name_orig="Шлепина"),
+                             god_parent2=person("Мавра", "Фокеева", last_name_orig="Чудаева"),
                              comment="Отец в документе: Терентий Фокеев [Шлепин]; мать: Варвара Дмитриевна (отчество в документе в современной форме)"),
                        ),
           *birth_month(Month.MAY,

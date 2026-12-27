@@ -84,7 +84,7 @@ census = census_records(
           , day=1, month=Month.AUGUST),
  record_day=1, record_month=Month.AUGUST,
  archive_suffix="12-1-687-part-4", suffix_in_res_names=True,
- prev_revision_year=1815,
+ prev_revision_year=1811,
  defaults=RecordDefaults(
      status_male=ENGALYCHEV_NA_PEASANT_MALE,
      status_female=ENGALYCHEV_NA_PEASANT_FEMALE,

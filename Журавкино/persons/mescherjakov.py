@@ -1,9 +1,31 @@
 # ai: Журавкино: какие записи — об одном человеке.
-from verso.ru.dsl.persons import mention, person
+from verso.ru.dsl.persons import Name, mention, person
 
+# ai: Сын Эммануила Григорьевича: в ревизии 1834 года (двор 9) ему 15 лет, при венчании в январе 1839-го 20. В ревизии
+# ai: 1850 года (д. 1764, семья 14; здесь её пока нет) он «Федотъ, 15 → 31», жена Варвара Федорова.
 person("fedot_manuilovich_mescherjakov",
+       mention("r1:Авдалово/12-1-1384;part-1/1834/household/9/member5", "fedot_emmanuilovich"),
        mention("r1:Журавкино/57-1-405/1839/marriage/2/groom", "fedot_manuilovich_mescherjakov"),
-       mention("r1:Журавкино/57-1-406/1840/birth/f20/father", "fedot_manuilovich_mescherjakov"))
+       mention("r1:Журавкино/57-1-406/1840/birth/f20/father", "fedot_manuilovich_mescherjakov"),
+       mention("r1:Журавкино/57-6-225/1841/death/f5/relative1", "fedot_manuilovich_mescharekov"),
+       mention("r1:Журавкино/57-1-409/1842/birth/f26/father", "fedot_manuilovich"),
+       name=Name(given="Федот", patronymic="Мануилович", surname="Мещеряков",
+                 aliases=["Эммануилович", "Мещареков"]))
+
+# ai: Дочь Федота Мануиловича: родилась 27.09.1840 (женская № 20), умерла 30.05.1841 (женская № 5), «полгода».
+# ai: Имя приведено к современному виду, в записях она «Устинья».
+person("justina_fedotovna_mescherjakova",
+       mention("r1:Журавкино/57-1-406/1840/birth/f20/child", "justina_fedotovna_mescherjakova"),
+       mention("r1:Журавкино/57-6-225/1841/death/f5/deceased", "justina_fedotovna"),
+       name=Name(given="Юстина", surname="Мещерякова", aliases=["Мещарекова"]))
+
+# ai: Брат Федота Мануиловича: в ревизии 1834 года (двор 9) ему 12 лет, при венчании в январе 1842-го 18. В ревизии
+# ai: 1850 года (д. 1764, семья 14; здесь её пока нет) он «12 → 28», жена Авдотья Петрова, она же Евдокия венчания.
+person("pavel_manuilovich_mescherjakov",
+       mention("r1:Авдалово/12-1-1384;part-1/1834/household/9/member6", "pavel_emmanuilovich"),
+       mention("r1:Журавкино/57-1-409/1842/marriage/2/witness2", "pavel_manuilovich_mescharekov"),
+       mention("r1:Журавкино/57-1-409/1842/marriage/3/groom", "pavel_manuilovich_mescharekov"),
+       name=Name(patronymic="Мануилович", surname="Мещеряков", aliases=["Эммануилович", "Мещареков"]))
 
 person("mihail_vasilevich_mescherjakov",
        mention("r1:Журавкино/1049-10-90/1800/birth/m9/child", "mihail_vasilevich"),

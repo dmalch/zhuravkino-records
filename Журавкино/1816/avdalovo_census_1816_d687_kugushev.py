@@ -136,7 +136,7 @@ census = census_records(
           , day=1, month=Month.MAY),
  record_day=1, record_month=Month.MAY,
  archive_suffix="12-1-687-part-1", suffix_in_res_names=True,
- prev_revision_year=1815,
+ prev_revision_year=1811,
  defaults=RecordDefaults(
      status_male=KUGUSHEV_IV_PEASANT_MALE,
      status_female=KUGUSHEV_IV_PEASANT_FEMALE,

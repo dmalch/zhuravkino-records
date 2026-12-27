@@ -145,23 +145,53 @@ person("darja_kirillovna_ermilkina",
        mention("r1:Журавкино/57-1-405/1839/birth/f2/godmother", "darja_kirillovna_ermilkina"),
        mention("r1:Журавкино/57-1-406/1840/birth/m20/godmother", "darja_kirillovna"))
 
-person("trifilij_zaharovich_ermilkin",
-       mention("r1:Журавкино/57-6-225/1841/marriage/5/groom", "trifilij_zaharovich_ermilkin"),
-       mention("r1:Журавкино/57-1-409/1842/birth/m13/father", "trifilij_zaharovich_ermilkin"))
-
-# ai: Из Каргашина, дочь Антона Лукьяновича; 26.01.1841 (№ 5), 19 лет, вышла за Трифилия Захаровича
-# ai: Ермилкина. Сын Марк родился 20.03.1842 (мужская № 13).
-person("praskovja_antonovna_ermilkina",
-       mention("r1:Журавкино/57-6-225/1841/marriage/5/bride", "praskovja_antonovna"),
-       mention("r1:Журавкино/57-1-409/1842/birth/m13/mother", "praskovja_antonovna_ermilkina"))
-
 # ai: Сын Дмитрия Никифоровича Ермилкина: родился 8.04.1842 (мужская № 15), умер 24.09.1842 (мужская
 # ai: № 18), «полгода». Василий, родившийся в том же году (мужская № 19), — сын Ивана Булдышева.
 person("vasilij_dmitrievich_ermilkin",
        mention("r1:Журавкино/57-1-409/1842/birth/m15/child", "vasilij_dmitrievich_ermilkin"),
        mention("r1:Журавкино/57-1-409/1842/death/m18/deceased", "vasilij_dmitrievich_ermilkin"))
 
-person("zahar_vasilevich_ermilkin",
+# ai: Имя писали по-разному: Трифилий (при крещении в 1822 году, в 1841, 1842, 1852 годах), «Трифил»
+# ai: (ревизия 1834 года) и Трофим (ревизия 1850 года, двор 26). Человек один: жена Прасковья Антоновна и сын Сергей,
+# ai: 1849 года рождения, у «Трофима» те же, что у Трифилия.
+person("trifilij_zaharovich_ermilkin",
+       mention("r1:Журавкино/57-6-105/1822/birth/m12/child", "trifilij_zaharovich"),
+       mention("r1:Журавкино/12-1-1385/1834/household/25/member16", "trifilij_zaharovich"),
+       mention("r1:Журавкино/57-6-225/1841/marriage/5/groom", "trifilij_zaharovich_ermilkin"),
+       mention("r1:Журавкино/57-1-409/1842/birth/m13/father", "trifilij_zaharovich_ermilkin"),
+       mention("r1:Журавкино/12-1-1767/1850/household/26/member3", "trofim_zaharovich"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/m8/father", "trifilij_zaharovich"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/f8/father", "trifilij_zaharovich"),
+       name=Name(aliases=["Трофим", "Трифон"]))
+
+# ai: Из Каргашина, дочь Антона Лукьяновича; 26.01.1841 (№ 5), 19 лет, вышла за Трифилия Захаровича
+# ai: Ермилкина. В ревизии 1850 года (двор 26) она жена «Трофима». Дети: Марк, 1842 года; Сергей,
+# ai: 1849 года.
+person("praskovja_antonovna_ermilkina",
+       mention("r1:Журавкино/57-6-225/1841/marriage/5/bride", "praskovja_antonovna"),
+       mention("r1:Журавкино/57-1-409/1842/birth/m13/mother", "praskovja_antonovna_ermilkina"),
+       mention("r1:Журавкино/12-1-1767/1850/household/26/member7", "praskovja_antonovna"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/m8/mother", "praskovja_antonovna"),
+       mention("r1:Журавкино/57-1-425а/1852/birth/f8/mother", "praskovja_antonovna"))
+
+# ai: Ермилкин: с фамилией записан свидетелем в 1839 и 1840 годах и отцом жениха в 1841 году.
+person("zahar_vasilevich",
+       mention("r1:Журавкино/57-1-395/1817/marriage/8/groom", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-1-396/1819/birth/m12/father", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-1-396/1819/death/m16/relative1", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-100/1820/birth/f13/father", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-100/1820/death/f18/relative1", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-105/1822/birth/m12/father", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-131/1829/birth/m36/father", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-134/1830/marriage/3/witness2", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-134/1830/birth/m9/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-134/1830/birth/m46/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-1-402/1831/birth/f19/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-148/1832/birth/m11/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-153/1833/birth/m16/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/57-6-153/1833/birth/m22/godfather", "zahar_vasilevich"),
+       mention("r1:Журавкино/12-1-1385/1834/household/25/member14", "zahar_vasilevich"),
        mention("r1:Журавкино/57-1-405/1839/marriage/5/witness4", "zahar_vasilevich_ermilkin"),
        mention("r1:Журавкино/57-1-406/1840/marriage/10/witness3", "zahar_vasilevich_ermilkin"),
-       mention("r1:Журавкино/57-6-225/1841/marriage/5/relative1", "zahar_vasilevich_ermilkin"))
+       mention("r1:Журавкино/57-6-225/1841/marriage/5/relative1", "zahar_vasilevich_ermilkin"),
+       mention("r1:Журавкино/12-1-1767/1850/household/26/member2", "zahar_vasilevich"))

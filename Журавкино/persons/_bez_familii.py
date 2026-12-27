@@ -94,9 +94,6 @@ person("galaktion_petrovich_bride_relative_1840",
 person("melanija_m7_1835",
        mention("r1:Журавкино/57-1-404/1835/marriage/7/witness3", "melanija"))
 
-person("terentij_fokich_b15_1858",
-       mention("r1:Журавкино/57-6-422/1858/birth/m15/father", "terentij_fokich"))
-
 person("akilina_konstantinovna",
        mention("r1:Авдалово/627-298-17/1784/birth/f10/child", "akilina_konstantinovna"),
        mention("r1:Журавкино/12-1-229/1795/household/2/member39", "akilina_konstantinovna"),
@@ -2885,30 +2882,6 @@ person("sergej_filippovich",
        mention("r1:Журавкино/57-6-168/1836/birth/m38/father", "sergej_filippovich"),
        mention("r1:Журавкино/57-6-172/1837/death/m26/relative1", "sergej_filippovich"))
 
-person("trofim_zaharovich",
-       mention("r1:Журавкино/57-6-105/1822/birth/m12/child", "trofim_zaharovich"),
-       mention("r1:Журавкино/12-1-1385/1834/household/25/member16", "trifon_zaharovich"),
-       mention("r1:Журавкино/12-1-1767/1850/household/26/member3", "trofim_zaharovich"),
-       name=Name(aliases=["Трифон"]))
-
-person("zahar_vasilevich",
-       mention("r1:Журавкино/57-1-395/1817/marriage/8/groom", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-1-396/1819/birth/m12/father", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-1-396/1819/death/m16/relative1", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-100/1820/birth/f13/father", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-100/1820/death/f18/relative1", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-105/1822/birth/m12/father", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-131/1829/birth/m36/father", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-134/1830/marriage/3/witness2", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-134/1830/birth/m9/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-134/1830/birth/m46/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-1-402/1831/birth/f19/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-148/1832/birth/m11/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-153/1833/birth/m16/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/57-6-153/1833/birth/m22/godfather", "zahar_vasilevich"),
-       mention("r1:Журавкино/12-1-1385/1834/household/25/member14", "zahar_vasilevich"),
-       mention("r1:Журавкино/12-1-1767/1850/household/26/member2", "zahar_vasilevich"))
-
 person("efim_petrovich_2",
        mention("r1:Журавкино/57-1-397/1823/birth/m7/child", "efim_petrovich"),
        mention("r1:Журавкино/57-6-153/1833/birth/f11/godfather", "efim_petrovich"))
@@ -3198,6 +3171,9 @@ person("luka_ivanovna",
        mention("r1:Журавкино/57-6-148/1832/birth/f2/godmother", "glikerija_ivanovna"),
        mention("r1:Журавкино/57-6-153/1833/birth/m29/godmother", "glikerija_ivanovna"))
 
+# ai: Метрики зовут его «Мануиломъ Ерофеевымъ» (1817 год — «Яковлевымъ»), ревизии — Эммануилом Григорьевым. Человек один:
+# ai: жена Саломонида Ануфриева, сын Никита 1833 года и двор 9 ревизии 1834 года общие. «Мещарековъ» он в 1842 году,
+# ai: отцом жениха Павла.
 person("emmanuil_grigorevich",
        mention("r1:Авдалово/12-1-436;Авдалово/1811/household/6/member5", "manuil_grigorevich"),
        mention("r1:Авдалово/12-1-687;part-3/1816/household/5/member3", "emmanuil_grigorevich"),
@@ -3207,7 +3183,9 @@ person("emmanuil_grigorevich",
        mention("r1:Журавкино/57-6-153/1833/birth/m27/father", "manuil_erofeevich"),
        mention("r1:Авдалово/12-1-1384;part-1/1834/household/9/member3", "emmanuil_grigorevich"),
        mention("r1:Журавкино/57-6-168/1836/birth/m26/godfather", "manuil_erofeevich"),
-       name=Name(given="Эммануил", patronymic="Григорьевич", aliases=["Мануил", "Ерофеевич", "Яковлевич"]))
+       mention("r1:Журавкино/57-1-409/1842/marriage/3/relative1", "manuil_erofeevich_mescharekov"),
+       name=Name(given="Эммануил", patronymic="Григорьевич", surname="Мещеряков",
+                 aliases=["Мануил", "Ерофеевич", "Яковлевич", "Мещареков"]))
 
 person("matvej_matveevich",
        mention("r1:Журавкино/57-1-389а/1804/birth/m14/child", "matvej_matveevich"),
@@ -5615,11 +5593,6 @@ person("denis_feoktistovich",
        mention("r1:Журавкино/57-1-400/1828/birth/m52/godfather", "denis_feoktistovich"),
        mention("r1:Журавкино/12-1-1378/1834/household/15/member1", "denis_feoktistovich"))
 
-person("dmitrij_pavlovich_2",
-       mention("r1:Журавкино/12-1-435;part-2/1811/household/4/member2", "dmitrij_pavlovich"),
-       mention("r1:Журавкино/12-1-688/1816/household/4а/member2", "dmitrij_pavlovich"),
-       mention("r1:Журавкино/12-1-1378/1834/household/2д/member2", "dmitrij_pavlovich"))
-
 person("efim_mihajlovich",
        mention("r1:Авдалово/12-1-436;Авдалово/1811/household/16/member5", "efim_mihajlovich"),
        mention("r1:Журавкино/57-1-394/1815/birth/m7/godfather", "efim_mihajlovich"))
@@ -5715,12 +5688,6 @@ person("praskovja_efimovna",
        mention("r1:Журавкино/57-6-65/1808/marriage/7/bride", "praskovja_efimovna"),
        mention("r1:Авдалово/12-1-687;part-2/1816/household/7/member5", "praskovja"),
        mention("r1:Авдалово/12-1-1378;Авдалово/1834/household/6/member7", "praskovja"))
-
-person("prokopij_fedorovich",
-       mention("r1:Журавкино/57-6-80/1813/birth/m7/child", "prokopij_fedorovich"),
-       mention("r1:Авдалово/12-1-687;part-2/1816/household/6/member6", "prokopij_fedorovich"),
-       mention("r1:Авдалово/12-1-1378;Авдалово/1834/household/5/member2", "prokopij_fedorovich"),
-       mention("r1:Журавкино/57-1-404/1835/birth/m12/godfather", "prokopij_fedorovich"))
 
 person("anisija_ivanovna",
        mention("r1:Журавкино/12-1-1378/1834/household/6/member3", "anisja_ivanovna"),
@@ -7762,15 +7729,6 @@ person("prokopij_ivanovich_2",
        mention("r1:Журавкино/57-1-404/1835/birth/m11/child", "prokopij_ivanovich"),
        mention("r1:Журавкино/57-6-168/1836/death/m24/deceased", "prokopij_ivanovich"))
 
-person("dmitrij_antonovich",
-       mention("r1:Журавкино/57-6-79а/1812/marriage/7/groom", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-1-396/1819/birth/m11/father", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-6-100/1820/death/m14/relative1", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-1-397/1823/birth/m4/godfather", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-6-131/1829/birth/m52/father", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-6-168/1836/birth/m20/father", "dmitrij_antonovich"),
-       mention("r1:Журавкино/57-6-168/1836/marriage/7/witness2", "dmitrij_antonovich"))
-
 person("iona_alekseevich",
        mention("r1:Журавкино/57-1-404/1835/birth/m28/child", "iona_alekseevich"),
        mention("r1:Журавкино/57-6-168/1836/death/m13/deceased", "iona_alekseevich"))
@@ -7929,10 +7887,6 @@ person("agrippina_fedorovna",
        mention("r1:Журавкино/57-6-148/1832/birth/f8/child", "agrippina_fedorovna"),
        mention("r1:Журавкино/12-1-1385/1834/household/63/member14", "agrippina_fedorovna"),
        mention("r1:Журавкино/12-1-1767/1850/household/72/member14", "agrippina_fedorovna"))
-
-person("darja_adrianovna",
-       mention("r1:Журавкино/57-6-79а/1812/marriage/7/bride", "darja_adrianovna"),
-       mention("r1:Журавкино/57-1-396/1819/death/f12/deceased", "darja_adrianovna"))
 
 person("glikerija_matveevna",
        mention("r1:Журавкино/57-1-404/1835/marriage/9/bride", "glikerija_matveevna"),
@@ -8327,14 +8281,6 @@ person("david_spiridonovich",
        mention("r1:Журавкино/57-6-168/1836/birth/m28/child", "david_spiridonovich"),
        mention("r1:Журавкино/57-6-172/1837/death/m32/deceased", "david_spiridonovich"))
 
-person("ekaterina_efimovna",
-       mention("r1:Авдалово/12-1-687;part-2/1816/household/2/member6", "ekaterina_efimovna"),
-       mention("r1:Журавкино/57-1-402/1831/birth/f17/godmother", "ekaterina_efimovna"),
-       mention("r1:Журавкино/57-1-402/1831/marriage/3/bride", "ekaterina_efimovna"),
-       mention("r1:Журавкино/57-1-404/1835/birth/f5/mother", "ekaterina_efimovna"),
-       mention("r1:Журавкино/57-6-172/1837/birth/m22/mother", "ekaterina_efimovna"),
-       mention("r1:Журавкино/57-6-181/1838/birth/m41/godmother", "ekaterina_efimovna"))
-
 person("irina_fedorovna_2",
        mention("r1:Журавкино/57-6-168/1836/birth/f10/child", "irina_fedorovna"),
        mention("r1:Журавкино/57-6-172/1837/death/f17/deceased", "irina_fedorovna"))
@@ -8352,11 +8298,6 @@ person("ksenija_onisimovna",
        mention("r1:Журавкино/57-6-172/1837/birth/m19/godmother", "ksenija_onisimovna"),
        mention("r1:Журавкино/57-6-172/1837/birth/m20/godmother", "ksenija_onisimovna"),
        name=Name(aliases=["Михайловна"]))
-
-person("prohor_fedorovich_2",
-       mention("r1:Журавкино/57-1-402/1831/marriage/3/groom", "prohor_fedorovich"),
-       mention("r1:Журавкино/57-1-404/1835/birth/f5/father", "prohor_fedorovich"),
-       mention("r1:Журавкино/57-6-172/1837/birth/m22/father", "prohor_fedorovich"))
 
 person("anastasija_iudichna",
        mention("r1:Журавкино/57-6-148/1832/birth/f24/child", "anastasija_iudichna"),
@@ -10624,11 +10565,3 @@ person("semenovna_1807",
 person("maksim_vasilevich_3",
        mention("r1:Журавкино/57-6-63а/1807/death/m11/deceased", "maksim_vasilevich"),
        fixed=[Death(Date(1807, 5, 8, range='between', end_year=1807, end_month=12, end_day=3))])
-
-person("trifilij_zaharovich_1852",
-       mention("r1:Журавкино/57-1-425а/1852/birth/m8/father", "trifilij_zaharovich"),
-       mention("r1:Журавкино/57-1-425а/1852/birth/f8/father", "trifilij_zaharovich"))
-
-person("praskovja_antonovna_1852",
-       mention("r1:Журавкино/57-1-425а/1852/birth/m8/mother", "praskovja_antonovna"),
-       mention("r1:Журавкино/57-1-425а/1852/birth/f8/mother", "praskovja_antonovna"))

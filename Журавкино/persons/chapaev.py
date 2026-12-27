@@ -35,14 +35,6 @@ person("agafja_petrovna_2",
        mention("r1:Журавкино/57-1-405/1839/birth/f5/child", "agafja_petrovna_chapaeva"),
        mention("r1:Журавкино/57-1-405/1839/death/f6/deceased", "agafja_petrovna"))
 
-person("efim_efimovich_chapaev",
-       mention("r1:Журавкино/57-1-405/1839/birth/f30/father", "efim_efimovich_chapaev"),
-       mention("r1:Журавкино/57-1-409/1842/birth/f17/father", "efim_efimovich_chapaev"))
-
-person("agafja_kapitonovna_chapaeva",
-       mention("r1:Журавкино/57-1-405/1839/birth/f30/mother", "agafja_kapitonovna_chapaeva"),
-       mention("r1:Журавкино/57-1-409/1842/birth/f17/mother", "agafja_kapitonovna_chapaeva"))
-
 # ai: Родился 7.03.1842, умер 22.03.1842, «3 недели».
 person("agapit_ivanovich_chapaev",
        mention("r1:Журавкино/57-1-409/1842/birth/m11/child", "agapit_ivanovich_chapaev"),

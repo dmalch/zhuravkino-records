@@ -7,6 +7,8 @@ person("agafja_kapitonovna_chepaeva",
        mention("r1:Журавкино/12-1-1385/1834/household/39/member19", "agafja"),
        mention("r1:Журавкино/57-1-404/1835/birth/m33/mother", "agafja_kapitonovna_chepaeva"),
        mention("r1:Журавкино/57-6-181/1838/birth/m16/mother", "agafja_kapitonovna_chepaeva"),
+       mention("r1:Журавкино/57-1-405/1839/birth/f30/mother", "agafja_kapitonovna_chapaeva"),
+       mention("r1:Журавкино/57-1-409/1842/birth/f17/mother", "agafja_kapitonovna_chapaeva"),
        mention("r1:Журавкино/12-1-1767/1850/household/43/member5", "agafja_konstantinovna_chepaeva"),
        name=Name(surname="Чепаева", aliases=["Константиновна", "Чапаева"]))
 
@@ -67,6 +69,8 @@ person("efim_efimovich_chepaev",
        mention("r1:Журавкино/57-6-181/1838/birth/m16/father", "efim_efimovich_chapaev"),
        mention("r1:Журавкино/57-6-181/1838/death/m20/relative1", "efim_efimovich_chepaev"),
        mention("r1:Журавкино/57-1-405/1839/birth/f40/godfather", "efim_efimovich_chapaev"),
+       mention("r1:Журавкино/57-1-405/1839/birth/f30/father", "efim_efimovich_chapaev"),
+       mention("r1:Журавкино/57-1-409/1842/birth/f17/father", "efim_efimovich_chapaev"),
        mention("r1:Журавкино/12-1-1767/1850/household/43/member3", "efim_efimovich_chepaev"),
        name=Name(surname="Чепаев", aliases=["Чапаев"]),
        reject=[Reject(Birth(Date(1813, 11, 10)))])
@@ -111,3 +115,10 @@ person("evdokija_efimovna_chepaeva",
        mention("r1:Журавкино/57-1-434/1859/birth/m13/godmother", "evdokija_efimovna_chepaeva"),
        mention("r1:Журавкино/57-6-498/1866/birth/f17/godmother", "evdokija_efimovna_chepaeva"),
        name=Name(aliases=["Чижаева"]))
+
+# ai: Дочь Ефима Ефимовича и Агафьи Капитоновны: родилась 20.07.1839, в ревизии 1850 года «Авдотья»,
+# ai: 10 лет.
+person("evdokija_efimovna_chepaeva_1839",
+       mention("r1:Журавкино/57-1-405/1839/birth/f30/child", "evdokija_efimovna_chapaeva"),
+       mention("r1:Журавкино/12-1-1767/1850/household/43/member6", "evdokija_efimovna_chepaeva"),
+       name=Name(surname="Чепаева", maiden="Чепаева", aliases=["Чапаева"]))

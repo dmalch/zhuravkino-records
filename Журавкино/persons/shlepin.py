@@ -132,8 +132,11 @@ person("terentij_fokich_shlepin",
        mention("r1:Журавкино/57-6-225/1841/birth/m20/godfather", "terentij_fokich_shlepin"),
        mention("r1:Журавкино/57-1-409/1842/marriage/12/witness4", "terentij_fokich_shlepin"),
        mention("r1:Журавкино/57-6-245/1843/birth/m26/father", "terentij_fokich_shlepin"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m14~май/godfather", "terentij_fokich_shlepin"),
+       mention("r1:Журавкино/57-6-245/1843/birth/f14/godfather", "terentij_fokich_shlepin"),
        mention("r1:Журавкино/12-1-1767/1850/household/96/member5", "terentij_fokich"),
        mention("r1:Журавкино/57-6-367/1853/birth/m4/father", "terentij_fokich_shlepin"),
+       mention("r1:Журавкино/57-6-422/1858/birth/m15/father", "terentij_fokich"),
        mention("r1:Журавкино/57-6-441/1860/marriage/6/witness1", "terentij_fokich_shlepin"))
 
 person("manuil_varlaamovich_shlepin",
@@ -169,7 +172,8 @@ person("varvara_dmitrievna",
        mention("r1:Журавкино/57-6-225/1841/birth/f4/mother", "varvara_dmitrievna_shlepina"),
        mention("r1:Журавкино/57-6-245/1843/birth/m26/mother", "varvara_dmitrievna_shlepina"),
        mention("r1:Журавкино/12-1-1767/1850/household/96/member15", "varvara_dmitrievna"),
-       mention("r1:Журавкино/57-6-367/1853/birth/m4/mother", "varvara_dmitrievna_shlepina"))
+       mention("r1:Журавкино/57-6-367/1853/birth/m4/mother", "varvara_dmitrievna_shlepina"),
+       mention("r1:Журавкино/57-6-422/1858/birth/m15/mother", "varvara_dmitrievna"))
 
 # ai: Фамилия по отцу — Шлепин; «Тишкин» в венчании 1848 года (№ 11).
 person("nikita_semenovich_tishkin",
@@ -208,14 +212,14 @@ person("adrian_terentevich_shlepin",
 
 person("mavra_fokichna",
        mention("r1:Журавкино/57-1-409/1842/marriage/17/bride", "mavra_fokichna_shlepina"),
-       mention("r1:Журавкино/12-1-1767/1850/household/89/member11", "mavra_fokichna"))
+       mention("r1:Журавкино/12-1-1767/1850/household/89/member11", "mavra_fokichna"),
+       mention("r1:Журавкино/57-6-422/1858/birth/m15/godmother", "mavra_fokichna_chudaeva"))
 
 person("mavra_fokichna_shlepina",
        mention("r1:Журавкино/57-1-405/1839/birth/f15/godmother", "mavra_fokichna_shlepina"),
        mention("r1:Журавкино/57-6-225/1841/birth/m2/godmother", "mavra_fokichna_shlepina"),
        mention("r1:Журавкино/57-6-225/1841/birth/f4/godmother", "mavra_fokichna_shlepina"),
-       mention("r1:Журавкино/57-6-225/1841/birth/m18/godmother", "mavra_fokichna_shlepina"),
-       mention("r1:Журавкино/57-6-422/1858/birth/m15/godmother", "mavra_fokichna_shlepina"))
+       mention("r1:Журавкино/57-6-225/1841/birth/m18/godmother", "mavra_fokichna_shlepina"))
 
 person("praskovja_antonovna_shlepina",
        mention("r1:Журавкино/57-7-81/1903/birth/f54/godmother", "praskovja_antonovna_shlepina"),
@@ -232,7 +236,3 @@ person("timofej_jakovlevich_shlepin",
 person("marija_petrovna_suraeva",
        mention("r1:Журавкино/57-7-81/1906/marriage/38/bride", "marija_petrovna_shlepina"),
        mention("r1:Журавкино/1068-1-1208/1917/listed/760/person", "marija_petrovna_suraeva"))
-
-person("terentij_fokich_shlepin_1843",
-       mention("r1:Журавкино/57-6-245/1843/birth/m14~май/godfather", "terentij_fokich_shlepin"),
-       mention("r1:Журавкино/57-6-245/1843/birth/f14/godfather", "terentij_fokich_shlepin"))

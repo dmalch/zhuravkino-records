@@ -315,7 +315,7 @@ census = census_records(
                     member(13, person("Прасковья", status=YASAK_PEASANT_FEMALE), CensusRole.DAUGHTER, ref_member=9, age=4),
                     member(14, person("Захар", status=YASAK_PEASANT_MALE), CensusRole.SON, age=34, previous_age=16, comment="Василия Ермалаева третий сын Захар"),
                     member(15, person("Акулина", status=YASAK_PEASANT_FEMALE), CensusRole.WIFE, ref_member=14, age=30),
-                    member(16, person("Трифон", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=14, age=12),
+                    member(16, person("Трифил", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=14, age=12),
                     member(17, person("Осип", status=YASAK_PEASANT_MALE), CensusRole.SON, ref_member=14, age=4),
                     member(18, person("Федор", "Даниилов", status=YASAK_PEASANT_MALE), CensusRole.GRANDSON,
                            ref_member=1,

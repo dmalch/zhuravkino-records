@@ -1221,5 +1221,5 @@ census = census_records(
         status_male=YASAK_PEASANT_MALE,
         status_female=YASAK_PEASANT_FEMALE,
     ),
-    prev_revision_year=1762,
+    prev_revision_year=1782,
 )

@@ -227,5 +227,5 @@ census = census_records(
                            arrival_reason="Переведен из Елатомского уезда села Свищево")),
           ),
  archive_suffix="12-1-688",
- prev_revision_year=1815,
+ prev_revision_year=1811,
 )

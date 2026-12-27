@@ -117,7 +117,7 @@ zhuravkino_births_1822 = birth_records(
                              father=person("Павел", "Иванов"),
                              god_parent1=person("Ирина", "Филипова", gender=Gender.FEMALE)),
                        birth(12, Gender.MALE, 5, 11,
-                             child=person("Трафим"),
+                             child=person("Трифилий"),
                              father=person("Захар", "Васильев"),
                              god_parent1=person("Иван", "Иванов")),
                        birth(13, Gender.MALE, 18, 20,
