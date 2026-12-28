@@ -45,4 +45,5 @@ person("darja_adrianovna",
 # ai: Родился 10.12.1829; в ревизии 1834 года (двор 2д) «Данила», 5 лет.
 person("daniil_dmitrievich_rychkov",
        mention("r1:Журавкино/57-6-131/1829/birth/m52/child", "daniil_dmitrievich"),
-       mention("r1:Журавкино/12-1-1378/1834/household/2д/member3", "daniil_dmitrievich"))
+       mention("r1:Журавкино/12-1-1378/1834/household/2д/member3", "daniil_dmitrievich"),
+       name=Name(given="Даниил", surname="Рычков"))

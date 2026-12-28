@@ -109,7 +109,7 @@ census = census_records(
                            )),
           household("4а",
                     member(1, person("Иона", "Тимофеев", status=SLEPTSOV_AI_PEASANT_MALE), CensusRole.HEAD, age=30, previous_age=26, birth_year=1786),
-                    member(2, person("Дмитрий", "Павлов", status=SLEPTSOV_AI_PEASANT_MALE), CensusRole.LODGER, age=16, previous_age=12, birth_year=1800, comment="роль в оригинале: подкидыш"),
+                    member(2, person("Дмитрий", "Павлов", status=SLEPTSOV_AI_PEASANT_MALE), CensusRole.FOSTER_SON, age=16, previous_age=12, birth_year=1800, comment="роль в оригинале: подкидыш"),
                     member(3, person( "Матрена", "Ионина", status="жена крестьянина помещицы Анастасии Ивановны Слепцовой"), CensusRole.WIFE, age=30),
                     member(4, person("Анисья", status=SLEPTSOV_AI_PEASANT_DAUGHTER), CensusRole.DAUGHTER, age=12),
                     member(5, person("Татьяна", "Ионова", status=SLEPTSOV_AI_PEASANT_DAUGHTER), CensusRole.DAUGHTER, age=6),

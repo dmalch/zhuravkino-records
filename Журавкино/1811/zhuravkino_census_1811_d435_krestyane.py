@@ -39,7 +39,7 @@ census = census_records(
                     member(1, person("Ион", "Тимофеев"), CensusRole.HEAD, age=26,
                            arrival_year=1799, arrival_reason="куплен у прапорщика Василия Ивановича Беликова",
                            comment="Записан как Демьян в пятой ревизии по ошибке"),
-                    member(2, person("Дмитрий", "Павлов"), CensusRole.LODGER, age=12, parent_member=1, comment="роль в оригинале: подкидыш; Павлов по крестному отцу")),
+                    member(2, person("Дмитрий", "Павлов"), CensusRole.FOSTER_SON, age=12, comment="роль в оригинале: подкидыш; Павлов по крестному отцу")),
           ),
  archive_suffix="12-1-435-part-2",
  defaults=RecordDefaults(

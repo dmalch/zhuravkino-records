@@ -254,7 +254,7 @@ census = census_records(
                            arrival_reason="достался по записи от титулярной советницы Настасьи Ивановны Слепцовой",
                            birth_year=1786, parent_member=11),
                     member(2, person("Дмитрий", "Павлов", status="крестьянин помещика Ефима Григорьевича Слепцова"),
-                           CensusRole.LODGER, age=34, arrival_year=1830,
+                           CensusRole.FOSTER_SON, age=34, arrival_year=1830,
                            arrival_reason="достался по записи от титулярной советницы Настасьи Ивановны Слепцовой",
                            birth_year=1800, comment="роль в оригинале: приемыш"),
                     member(3, person("Данила", status="крестьянин помещика Ефима Григорьевича Слепцова"),
