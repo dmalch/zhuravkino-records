@@ -432,7 +432,7 @@ person("evdokija_nikitichna_sandina",
        mention("r1:Журавкино/57-1-405/1839/birth/m14/godmother", "evdokija_nikitichna_sandina"),
        mention("r1:Журавкино/57-6-225/1841/birth/m6/godmother", "evdokija_nikitichna_sandina"),
        mention("r1:Журавкино/57-1-409/1842/birth/m32/godmother", "evdokija_nikitichna_sandina"),
-       mention("r1:Журавкино/57-6-245/1843/birth/m14/godmother", "evdokija_nikitichna_sandina"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m17/godmother", "evdokija_nikitichna_sandina"),
        mention("r1:Журавкино/57-6-245/1843/birth/m32/godmother", "evdokija_nikitichna_sandina"))
 
 person("fedor_karpovich_sandin",

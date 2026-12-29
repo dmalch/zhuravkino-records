@@ -70,7 +70,7 @@ zhuravkino_births_1844 = birth_records(
                              god_parent2=person("Анна", "Фатеева", "Самошкина")),
                        birth(7, Gender.FEMALE, 19, 20,
                              child=person("Ксенія"),
-                             father=person("Антонъ", "Сысоевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="отчество читается неуверенно; «Антонъ Сысоевъ Хавыревъ» пом. Ишеевой погребён 21.09.1843 (МК 1843 ч. 3 м36) — ребёнок, возможно, посмертный"),
+                             father=person("Антонъ", "Сысоевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="отчество читается неуверенно; «Антонъ Сысоевъ Касыревъ» пом. Ишеевой погребён 21.09.1843 (МК 1843 ч. 3 м36) — ребёнок, возможно, посмертный"),
                              mother=person("Татіана", "Егорова", status=ISHEEV_ET_LEGAL_WIFE),
                              god_parent1=person("Василій", "Ивановъ", "Дворяниновъ", status=MESHCHANIN, residence="Спасск", comment="фамилия читается неуверенно"),
                              god_parent2=person("Евдокія", "Никифорова", "Екимова", status=ENGALYCHEV_NA_PEASANT_FEMALE, residence="Авдалово")),

@@ -175,7 +175,7 @@ zhuravkino_deaths_1847 = death_records(
                              deceased=person("Елена", status=ISHEEV_ET_PEASANT_DAUGHTER, residence="Авдалово"), age=4,
                              relatives=[relative(person("Стефанъ", "Григорьевъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=MEASLES,
-                             comment="крещена 16.05.1843 (МК 1843 ч. 1, ж13; там «Гриманкинъ»)"),
+                             comment="крещена 16.05.1843 (МК 1843 ч. 1, ж13; там «Гришаткинъ»)"),
                        death(15, Gender.FEMALE, 12, 13, reviewed=False,
                              deceased=person("Ирина", status=ISHEEV_ET_PEASANT_DAUGHTER, residence="Авдалово"), age=2,
                              relatives=[relative(person("Павелъ", "Мануиловъ", "Мещаряковъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],

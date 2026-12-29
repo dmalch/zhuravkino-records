@@ -19,7 +19,7 @@ person("foka_ivanovich",
 
 person("juliana_ionovna_shlepina",
        mention("r1:Журавкино/57-1-406/1840/marriage/3/bride", "juliana_ivanovna"),
-       mention("r1:Журавкино/57-6-245/1843/birth/m14/mother", "juliana_ionovna_shlepina"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m17/mother", "juliana_ionovna_shlepina"),
        mention("r1:Журавкино/12-1-1767/1850/household/96/member17", "juliana_ivanovna"),
        name=Name(aliases=["Ивановна"]))
 
@@ -140,7 +140,7 @@ person("terentij_fokich_shlepin",
        mention("r1:Журавкино/57-6-441/1860/marriage/6/witness1", "terentij_fokich_shlepin"))
 
 person("manuil_varlaamovich_shlepin",
-       mention("r1:Журавкино/57-6-245/1843/birth/m14/child", "manuil_varlaamovich_shlepin"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m17/child", "manuil_varlaamovich_shlepin"),
        mention("r1:Журавкино/12-1-1767/1850/household/96/member8", "manuil_varlaamovich"),
        reject=[Reject(Birth(Date(1843, 7, 11)))],
        known=[Known(Name(surname="Шлёпин"), Death(Date(1911, 1, 20), place="Журавкино"), Burial(Date(1911, 1, 21), place="Журавкино"), CauseOfDeath("естественная"))])
@@ -187,7 +187,7 @@ person("nikita_semenovich_tishkin",
 person("varlaam_fokich",
        mention("r1:Журавкино/12-1-1385/1834/household/86/member10", "varlaam_fokich"),
        mention("r1:Журавкино/57-1-406/1840/marriage/3/groom", "varlaam_fokich_shlepin"),
-       mention("r1:Журавкино/57-6-245/1843/birth/m14/father", "varlaam_fokich_shlepin"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m17/father", "varlaam_fokich_shlepin"),
        mention("r1:Журавкино/57-6-304/1847/birth/m18/godfather", "varlaam_fokich_shlepin"),
        mention("r1:Журавкино/?-?-?/1848/birth/f35/godfather", "varlaam_fokich_shlepin"),
        mention("r1:Журавкино/12-1-1767/1850/household/96/member7", "varlaam_fokich"),

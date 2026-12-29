@@ -38,7 +38,7 @@ zhuravkino_deaths_1845 = death_records(
           *death_month(Month.JANUARY,
                        death(1, Gender.FEMALE, 1, 2, reviewed=False,
                              deceased=person("Варвара", "Анисимова"), age=35,
-                             relatives=[relative(person("Терентій", "Перфиловъ", "Дюдяевъ", comment="в 1843 и в браке 1845 № 14 — «Терентій Несторовъ Дюдяевъ»; так в подлиннике"), Relationship.HUSBAND)],
+                             relatives=[relative(person("Терентій", "Перфиловъ", "Дюдяевъ", comment="в 1843 — «Терентій Нефетовъ Дюдяевъ», в браке 1845 № 14 — «Терентій Несторовъ Дюдяевъ»; так в подлиннике"), Relationship.HUSBAND)],
                              cause_of_death=CONSUMPTION,
                              comment="вдовец женился вторично 11.11.1845 (ч. 2, № 14)"),
                        ),

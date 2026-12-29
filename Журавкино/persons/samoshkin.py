@@ -38,7 +38,7 @@ person("feofan_ivanovich_samoshkin",
        mention("r1:Журавкино/57-6-225/1841/birth/m3/father", "feofan_ivanovich_sjamoshkin"),
        mention("r1:Журавкино/57-6-225/1841/death/f12/relative1", "feofan_ivanovich_sjamoshin"),
        mention("r1:Журавкино/57-1-409/1842/death/m5/relative1", "feofan_ivanovich_sjamoshkin"),
-       mention("r1:Журавкино/57-6-245/1843/birth/m14/godfather", "feofan_ivanovich_sjamoshkin"),
+       mention("r1:Журавкино/57-6-245/1843/birth/m17/godfather", "feofan_ivanovich_sjamoshkin"),
        mention("r1:Журавкино/12-1-1767/1850/household/77/member2", "feofan_ivanovich"),
        name=Name(surname="Самошкин", aliases=["Симонов", "Сямошкин", "Сямошин"]))
 

@@ -120,7 +120,7 @@ zhuravkino_births_1845 = birth_records(
           *birth_month(Month.JANUARY,
                        birth(5, Gender.MALE, 19, 21, reviewed=False,
                              child=person("Григорій"),
-                             father=person("Петръ", "Ивановъ", "Инюшинъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="в книге «Танюшинъ»(?); в 1843 — «Инюшинъ»"),
+                             father=person("Петръ", "Ивановъ", "Инюшинъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="в книге «Танюшинъ»(?); в 1843 — «Танюшинъ»"),
                              mother=person("Марѳа", "Моисеева", status=SLEPTSOV_AG_LEGAL_WIFE),
                              god_parent1=person("Павелъ", "Мануиловъ", "Мещаряковъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"),
                              god_parent2=person("Стефанида", "Перфилова", "Бармина")),

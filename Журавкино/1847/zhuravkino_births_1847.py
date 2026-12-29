@@ -260,7 +260,7 @@ zhuravkino_births_1847 = birth_records(
                              comment="в книге номер «14» стоит в женской графе"),
                        birth(15, Gender.FEMALE, 11, 13, reviewed=False,
                              child=person("Ирина"),
-                             father=person("Стефанъ", "Григорьевъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="в 1843–1845 — «Стефанъ Григорьевъ Гриманкинъ»"),
+                             father=person("Стефанъ", "Григорьевъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="в 1843 — «Стефанъ Григорьевъ Гришаткинъ», в 1845 — «Стефанъ Григорьевъ Гриманкинъ»"),
                              mother=person("Ксенія", "Козмина", status=ISHEEV_ET_LEGAL_WIFE),
                              god_parent1=person("Пантелеимонъ", "Демьяновъ", "Чирковъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"),
                              god_parent2=person("Ксенія", "Ѳеодорова", "Авдѣева", status=PUTYATIN_DS_PEASANT_FEMALE, residence="Авдалово")),

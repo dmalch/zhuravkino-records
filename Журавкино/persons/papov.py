@@ -22,3 +22,8 @@ person("jakov_nikolaevich",
 person("stepanida_jakovlevna_papova",
        mention("r1:Журавкино/57-1-406/1840/birth/f24/child", "stepanida_jakovlevna_papova"),
        mention("r1:Журавкино/12-1-1767/1850/household/90/member8", "stepanida_jakovlevna"))
+
+# ai: Крещён 17.05.1843, близнец Елены; в ревизии 1850 года (двор 90) ему 8 лет, день рождения тот же.
+person("semen_jakovlevich_papov",
+       mention("r1:Журавкино/57-6-245/1843/birth/m14~май/child", "semen_jakovlevich_popov"),
+       mention("r1:Журавкино/12-1-1767/1850/household/90/member3", "semen_jakovlevich"))
