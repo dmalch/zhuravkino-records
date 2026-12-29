@@ -12,6 +12,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAL
                                    KAZENNYJ_PEASANT_WIDOW, MESHCHANIN, PRIEST, PRIVATE_SOLDIER,
                                    SOLDIER, SOLDIER_WIFE)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_births_1857 = birth_records(
     "ЦГАРМ", "57", "6", "407", "Журавкино", "Николаевская",
     1857,
@@ -197,7 +199,7 @@ zhuravkino_births_1857 = birth_records(
                        birth(12, Gender.FEMALE, 20, 23, reviewed=False,
                              child=person("Евдокія"),
                              mother=person("Мавра", "Михайлова", status=KAZENNYJ_PEASANT_WIDOW, comment="«вдова изъ казенныхъ крестьянъ»"),
-                             god_parent1=person("Иванъ", "Васильевъ", "Бондаковъ", comment="в книге «Бандаковъ»"),
+                             god_parent1=person("Иванъ", "Васильевъ", "Балданковъ"),
                              god_parent2=person("Дарья", "Ѳокѣева", status=SOLDIER_WIFE),
                              comment="незаконнорожденная"),
                        ),

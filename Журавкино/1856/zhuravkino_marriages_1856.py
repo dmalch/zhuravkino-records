@@ -6,6 +6,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_BOY, KAZENNYJ_PEASANT_FEMALE
                                    KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE,
                                    KAZENNYJ_PEASANT_WIDOW, PRIVATE_SOLDIER)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1856 = marriage_records(
     "ЦГАРМ", "57", "6", "397", "Журавкино", "Николаевская",
     1856,
@@ -190,7 +192,7 @@ zhuravkino_marriages_1856 = marriage_records(
                              witness4=person("Степанъ", "Захаровъ"),
                              comment="лет жениха в ноябре в книге нет"),
                        marriage(17, 4, reviewed=False,
-                             groom=person("Логинъ", "Созоновъ", "Кулявинъ", comment="фамилия в книге «Ка?явинъ», читается неуверенно"),
+                             groom=person("Логинъ", "Созоновъ", "Калявинъ"),
                              bride=person("Праскева", "Петрова"),
                              witness1=person("Ѳеоктистъ", "Перфиловъ"),
                              witness2=person("Иванъ", "Васильевъ"),

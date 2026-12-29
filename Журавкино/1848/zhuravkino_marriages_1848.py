@@ -7,6 +7,8 @@ from verso.ru.dsl.statuses import (DYACHOK, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PE
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIDOW, MESHCHANIN,
                                    PRIEST, PRIEST_DAUGHTER_MAIDEN)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1848 = marriage_records(
     "?", "?", "?", "?", "Журавкино", "Николаевская",
     1848,
@@ -34,7 +36,7 @@ zhuravkino_marriages_1848 = marriage_records(
                              witness1=person("Иванъ", "Лукьяновъ", "Ералашевъ", status="крестьянин помещика Ефима Слепцова"),
                              witness2=person("Илья", "Никитинъ", status="крестьянин помещика Ефима Слепцова", comment="фамилия не прочитана"),
                              witness3=person("Василій", "Егоровъ", "Плакунковъ", status="крестьянин помещика Ефима Слепцова", comment="фамилия читается неуверенно"),
-                             witness4=person("Иванъ", "Матвѣевъ", "Марюшкинъ", status="крестьянин помещика Ефима Слепцова")),
+                             witness4=person("Иванъ", "Матвѣевъ", "Матюшинъ", status="крестьянин помещика Ефима Слепцова")),
                        marriage(2, 25, reviewed=False,
                              groom=person("Гавріилъ", "Петровъ", "Богомазовъ", status=SLEPTSOV_GG_PEASANT_MALE, comment="фамилия читается неуверенно"), groom_age=19, groom_marriage_num=1,
                              bride=person("Ѳеодора", "Семенова", "Семочкина", status=SLEPTSOV_GG_PEASANT_MAIDEN), bride_age=19,

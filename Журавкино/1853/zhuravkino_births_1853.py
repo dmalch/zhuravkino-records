@@ -13,6 +13,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
 from verso.ru.dsl.statuses import (DEACON, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE,
                                    LANDLORD_FEMALE, PRIEST, SEXTON, SEXTON_WIFE, SOLDIER_WIFE)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_births_1853 = birth_records(
     "ЦГАРМ", "57", "6", "367", "Журавкино", "Николаевская",
     1853,
@@ -700,7 +702,7 @@ zhuravkino_births_1853 = birth_records(
           *birth_month(Month.NOVEMBER,
                        birth(38, Gender.MALE, 18, 22, reviewed=False,
                              child=person("Митрофанъ"),
-                             father=person("Тимонъ", "Авксентьевъ", "Мазуринъ"),
+                             father=person("Пимонъ", "Авксентьевъ", "Мазуринъ"),
                              mother=person("Татіана", "Алексѣева"),
                              god_parent1=person("Петръ", "Ѳеофановъ", comment="отчество читается неуверенно; фамилия в корешке"),
                              god_parent2=person("Евдокія", "Авксентьева")),

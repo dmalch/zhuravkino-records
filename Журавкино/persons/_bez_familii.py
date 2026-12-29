@@ -7470,7 +7470,7 @@ person("iosif_egorovich",
        mention("r1:Журавкино/12-1-229/1795/household/47/member3", "iosif_egorovich"),
        mention("r1:Журавкино/627-298-32/1796/birth/m9/father", "iosif_egorovich"),
        mention("r1:Журавкино/1049-10-90/1800/death/m1/deceased", "iosif_egorovich"),
-       implied("r1:Журавкино/12-1-1385/1834/household/55", "head", "platon_iosifovich"))
+       mention("r1:Журавкино/12-1-1385/1834/household/55/member14", "iosif_egorovich"))
 
 person("ivan_petrovich_2",
        mention("r1:Журавкино/350-2-1071/1745/household/48/member2", "ivan_petrovich"),

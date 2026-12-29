@@ -9,6 +9,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAI
 # ai: МК 1850, ЦГАРМ 57-1-425а, ч. 2 лл. 836об–841об (альбом Photos «1850 (ЦГАРМ 57-1-425а)», pk 1189, кадры 22–27).
 # ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
 # ai: 19 браков (январь 7, февраль 6, апрель 1, май 2, июнь 1, октябрь 1, ноябрь 1). Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+# ai: 29.12.2026: 4 записи исправлены по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 
 zhuravkino_marriages_1850 = marriage_records(
     "ЦГАРМ", "57", "1", "425а", "Журавкино", "Николаевская",
@@ -27,7 +29,7 @@ zhuravkino_marriages_1850 = marriage_records(
                              bride=person("Екатерина", "Лукьянова"), bride_age=19,
                              relatives=[relative(person("Ѳеодоръ", "Петровъ"), Relationship.FATHER, "жених"),
                                         relative(person("Лукьянъ", "Филипповъ", comment="отчество читается неуверенно"), Relationship.FATHER, "невеста")],
-                             witness1=person("Яковъ", "Тимоновъ", "Сураевъ"),
+                             witness1=person("Яковъ", "Пимоновъ", "Сураевъ"),
                              witness2=person("Моисей", "Ивановъ", "Баландинъ"),
                              witness3=person("Карпъ", "Петровъ", "Шумаринъ"),
                              witness4=person("Спиридонъ", "Петровъ")),
@@ -52,9 +54,9 @@ zhuravkino_marriages_1850 = marriage_records(
                        marriage(5, 29,
                              groom=person("Макаръ", "Алексѣевъ", "Дыринъ"), groom_age=19, groom_marriage_num=1,
                              bride=person("Мавра", "Емельянова"), bride_age=18,
-                             witness1=person("Тимонъ", "Гордѣевъ", "Сураевъ"),
+                             witness1=person("Пимонъ", "Гордѣевъ", "Сураевъ"),
                              witness2=person("Григорій", "Ѳеодоровъ", "Рузаевъ"),
-                             witness3=person("Сила", "Тимоновъ", "Сураевъ"),
+                             witness3=person("Сила", "Пимоновъ", "Сураевъ"),
                              witness4=person("Лука", "Григорьевъ", "Барминъ")),
                        marriage(6, 29,
                              groom=person("Филиппъ", "Аѳанасьевъ"), groom_age=19, groom_marriage_num=1,
@@ -90,9 +92,9 @@ zhuravkino_marriages_1850 = marriage_records(
                              bride=person("Ирина", "Козмина", residence="Анаево", comment="«села Анаева казеннаго крестьянина дочь»"), bride_age=20,
                              relatives=[relative(person("Козма", "Ивановъ", "Татаровъ"), Relationship.FATHER, "жених"),
                                         relative(person("Козма", "Михайловъ", residence="Анаево"), Relationship.FATHER, "невеста")],
-                             witness1=person("Родіонъ", "Григорьевъ", "Машковъ", comment="фамилия читается неуверенно"),
+                             witness1=person("Родіонъ", "Григорьевъ", "Матковъ"),
                              witness2=person("Павелъ", "Андреевъ", "Таракановъ"),
-                             witness3=person("Василій", "Васильевъ", "Бондаковъ"),
+                             witness3=person("Василій", "Васильевъ", "Балданковъ"),
                              witness4=person("Павелъ", "Григорьевъ", "Барминъ")),
                        marriage(10, 5,
                              groom=person("Николай", "Петровъ", status="крестьянин помещика Ефима Слепцова", residence="Авдалово", comment="«поселка Авдалова помещика Ефима Слепцова крестьянинъ»"), groom_age=18, groom_marriage_num=1,
@@ -150,9 +152,9 @@ zhuravkino_marriages_1850 = marriage_records(
                              bride=person("Ирина", "Ильина", residence="Каргашино", comment="«села Каргашина казеннаго крестьянина дочь»"), bride_age=19,
                              relatives=[relative(person("Максимъ", comment="отчество не дочитано"), Relationship.FATHER, "жених"),
                                         relative(person("Илья", "Евдокимовъ", residence="Каргашино"), Relationship.FATHER, "невеста")],
-                             witness1=person("Василій", "Ильинъ", "Чудаевъ", comment="отчество читается неуверенно"),
-                             witness2=person("Тимонъ", "Гордѣевъ", "Сураевъ"),
-                             witness3=person("Сила", "Тимоновъ", "Сураевъ"),
+                             witness1=person("Василій", "Яковлевъ", "Чудаевъ"),
+                             witness2=person("Пимонъ", "Гордѣевъ", "Сураевъ"),
+                             witness3=person("Сила", "Пимоновъ", "Сураевъ"),
                              witness4=person("Меѳодій", "Васильевъ", "Чудаевъ")),
                        marriage(16, 21,
                              groom=person("Иванъ", "Матвѣевъ", "Мелиховъ", status="крестьянин помещика Ефима Слепцова", comment="фамилия читается неуверенно"), groom_age=19, groom_marriage_num=1,

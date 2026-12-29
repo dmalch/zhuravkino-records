@@ -18,6 +18,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER, KAZENNYJ_PEASANT_F
                                    KAZENNYJ_PEASANT_WIFE, MESHCHANIN, PRIVATE_SOLDIER,
                                    RETIRED_SOLDIER, SOLDIER_SON, SOLDIER_WIFE, WIDOW)
 
+# ai: 29.12.2026: 2 записи исправлены по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_deaths_1850 = death_records(
     "ЦГАРМ", "57", "1", "425а", "Журавкино", "Николаевская",
     1850,
@@ -137,7 +139,7 @@ zhuravkino_deaths_1850 = death_records(
           *death_month(Month.JUNE,
                        death(15, Gender.FEMALE, 27, 28, reviewed=False,
                              deceased=person("Акилина", status=ISHEEV_ET_PEASANT_DAUGHTER, residence="Авдалово"), age="20 дней",
-                             relatives=[relative(person("Тимонъ", "Ѳеодоровъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],
+                             relatives=[relative(person("Тихонъ", "Ѳеодоровъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              comment="возраст читается неуверенно; крещена 11.06.1850 (ч. 1, ж21)"),
                        death(5, Gender.MALE, 29, 30, reviewed=False,
@@ -312,7 +314,7 @@ zhuravkino_deaths_1850 = death_records(
                              cause_of_death=NATURAL),
                        death(29, Gender.FEMALE, 17, 18, reviewed=False,
                              deceased=person("Евфросинія", status=KAZENNYJ_PEASANT_DAUGHTER), age="10 недель",
-                             relatives=[relative(person("Тимонъ", "Авксентіевъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Пимонъ", "Авксеновъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              comment="крещена 25.06.1850 (ч. 1, ж26)"),
                        death(30, Gender.FEMALE, 17, 18, reviewed=False,

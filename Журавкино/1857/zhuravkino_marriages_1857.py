@@ -10,6 +10,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAI
 # ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
 # ai: 21 бракъ (январь 8, февраль 4, апрель 2, октябрь 3, ноябрь 4). Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1857 = marriage_records(
     "ЦГАРМ", "57", "6", "407", "Журавкино", "Николаевская",
     1857,
@@ -166,7 +168,7 @@ zhuravkino_marriages_1857 = marriage_records(
                              witness4=person("Мартинъ", "Алексѣевъ"),
                              comment="«Димитрія Фролова Чудаева сынъ Давидъ»; возраст невесты читается неуверенно"),
                        marriage(17, 30, reviewed=False,
-                             groom=person("Захаръ", "Васильевъ", "Бондаковъ", comment="в книге «Бандаковъ»"), groom_age=19, groom_marriage_num=1,
+                             groom=person("Захаръ", "Васильевъ", "Балданковъ"), groom_age=19, groom_marriage_num=1,
                              bride=person("Евдокія", "Иванова", residence="Анаево", comment="«дочь села Анаева казеннаго крестьянина»"), bride_age=19,
                              relatives=[relative(person("Иванъ", "Петровъ", residence="Анаево"), Relationship.FATHER, "невеста")],
                              witness1=person("Иванъ", "Козминъ"),

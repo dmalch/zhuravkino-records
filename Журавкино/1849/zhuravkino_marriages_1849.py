@@ -8,6 +8,8 @@ from verso.ru.dsl.statuses import (DEACON, DYACHOK, KAZENNYJ_PEASANT_FEMALE, KAZ
                                    KAZENNYJ_PEASANT_WIDOW, MESHCHANIN, MESHCHANIN_DAUGHTER, PRIEST,
                                    SEXTON, SOLDIER, SOLDIER_DAUGHTER)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1849 = marriage_records(
     "ЦГАРМ", "57", "1", "423", "Журавкино", "Николаевская",
     1849,
@@ -91,10 +93,10 @@ zhuravkino_marriages_1849 = marriage_records(
                              groom=person("Лука", "Андреевъ", "Барминъ"), groom_age=18, groom_marriage_num=1,
                              bride=person("Ирина", "Алексѣева", status=SOLDIER_DAUGHTER, comment="«дочь военнослужащаго Алексѣя Максимова Дырина»"), bride_age=20,
                              relatives=[relative(person("Алексѣй", "Максимовъ", "Дыринъ", status=SOLDIER, comment="военнослужащий", residence=None), Relationship.FATHER, "невеста")],
-                             witness1=person("Иванъ", "Ефимовъ", "Блохинъ", comment="отчество и фамилия читаются неуверенно", side=Side.GROOM),
+                             witness1=person("Иванъ", "Филиповъ", "Бялугинъ", side=Side.GROOM),
                              witness2=person("Ѳеодоръ", "Тимоѳеевъ", "Купцовъ", side=Side.GROOM),
                              witness3=person("Моисей", "Ивановъ", "Баландинъ", side=Side.BRIDE),
-                             witness4=person("Тимонъ", "Гордѣевъ", "Сураевъ", comment="отчество читается неуверенно", side=Side.BRIDE)),
+                             witness4=person("Пимонъ", "Гордѣевъ", "Сураевъ", side=Side.BRIDE)),
                        ),
           *marriage_month(Month.MAY,
                        marriage(9, 9, reviewed=False,

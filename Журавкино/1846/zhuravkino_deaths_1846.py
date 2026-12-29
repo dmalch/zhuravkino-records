@@ -13,6 +13,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER, KAZENNYJ_PEASANT_D
                                    KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE,
                                    KAZENNYJ_PEASANT_SON, KAZENNYJ_PEASANT_WIDOW)
 
+# ai: 29.12.2026: 2 записи исправлены по листу proofsheets/metriki-1846-1847. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_deaths_1846 = death_records(
     "ЦГАРМ", "57", "1", "416", "Журавкино", "Николаевская",
     1846,
@@ -31,7 +33,7 @@ zhuravkino_deaths_1846 = death_records(
           *death_month(Month.FEBRUARY,
                        death(1, Gender.MALE, 4, 5, reviewed=False,
                              deceased=person("Иванъ", status=KAZENNYJ_PEASANT_SON), age="полгода",
-                             relatives=[relative(person("Иванъ", "Гавріиловъ", "Бондаковъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Иванъ", "Гавріиловъ", "Болданковъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        ),
           *death_month(Month.MARCH,
@@ -91,7 +93,7 @@ zhuravkino_deaths_1846 = death_records(
                              comment="«дочь дѣвица»"),
                        death(7, Gender.MALE, 30, 31, reviewed=False,
                              deceased=person("Михаилъ", status=SLEPTSOV_GG_PEASANT_SON), age="полгода",
-                             relatives=[relative(person("Прокопій", "Аѳанасьевъ", status=SLEPTSOV_GG_PEASANT_MALE, comment="в МК 1845 — «Прокопій Аѳанасьевъ Карабиновъ»(?)"), Relationship.FATHER)],
+                             relatives=[relative(person("Прокопій", "Аѳанасьевъ", status=SLEPTSOV_GG_PEASANT_MALE, comment="в МК 1845 — «Прокопій Аѳанасьевъ Корольковъ»"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA),
                        ),
           *death_month(Month.AUGUST,
@@ -161,7 +163,7 @@ zhuravkino_deaths_1846 = death_records(
           *death_month(Month.SEPTEMBER,
                        death(14, Gender.FEMALE, 23, 24, reviewed=False,
                              deceased=person("Акилина", status=KAZENNYJ_PEASANT_DAUGHTER), age="2 недели",
-                             relatives=[relative(person("Петръ", "Ларіоновъ", "Митковъ", comment="в записи «Матковъ»(?)"), Relationship.FATHER)],
+                             relatives=[relative(person("Петръ", "Ларіоновъ", "Матковъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              comment="крещена 7.06.1846 (ч. 1, ж20) — по книге ей три с половиной месяца"),
                        ),

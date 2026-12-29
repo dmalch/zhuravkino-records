@@ -13,6 +13,10 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER, KAZENNYJ_PEASANT_F
                                    KAZENNYJ_PEASANT_WIDOW, MESHCHANIN, MESHCHANIN_SON, PEASANT_MALE,
                                    SOLDIER, SOLDIER_SON, SOLDIER_SPOUSE, SOLDIER_WIFE)
 
+# ai: 29.12.2026: 4 записи исправлены по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_deaths_1848 = death_records(
     "?", "?", "?", "?", "Журавкино", "Николаевская",
     1848,
@@ -41,7 +45,7 @@ zhuravkino_deaths_1848 = death_records(
                              relatives=[relative(person("Никита", "Кондратьевъ", "Екимовъ", status=ENGALYCHEV_NA_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        death(3, Gender.MALE, 24, 25, reviewed=False,
-                             deceased=person("Димитрій", "Ивановъ", "Чирковъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="«помещицы Ишеевой(?) крестьянин»"), age=76,
+                             deceased=person("Дементій", "Ивановъ", "Чирковъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="«помещицы Ишеевой(?) крестьянин»"), age=76,
                              cause_of_death=NATURAL),
                        death(4, Gender.MALE, 30, 31, reviewed=False,
                              deceased=person("Максимъ", status=ENGALYCHEV_NA_PEASANT_SON, residence="Авдалово"), age=7,
@@ -105,7 +109,7 @@ zhuravkino_deaths_1848 = death_records(
                              deceased=person("Ѳеодоръ", status="крестьянский сын помещика Ефима Слепцова"), age="2 недели",
                              relatives=[relative(person("Тихонъ", "Матвѣевъ", status="крестьянин помещика Ефима Слепцова", comment="фамилия не названа"), Relationship.FATHER)],
                              cause_of_death=PLEURISY,
-                             comment="возраст читается неуверенно; ср. крещение м22 16.05.1848 (ч. 1), отец Тихонъ Матвѣевъ Марюшкинъ — тогда ему 7 недель"),
+                             comment="возраст читается неуверенно; ср. крещение м22 16.05.1848 (ч. 1), отец Тихонъ Матвѣевъ Матюшкинъ — тогда ему 7 недель"),
                        ),
           *death_month(Month.JULY,
                        death(9, Gender.MALE, 7, 8, reviewed=False,
@@ -115,7 +119,7 @@ zhuravkino_deaths_1848 = death_records(
                              comment="итог июня в книге: мужеска 2, женска 2"),
                        death(9, Gender.FEMALE, 15, 16, reviewed=False,
                              deceased=person("Меланія", status=KAZENNYJ_PEASANT_DAUGHTER), age="полгода",
-                             relatives=[relative(person("Ѳеоктистъ", "Несторовъ", "Дюдяевъ", comment="фамилия читается неуверенно"), Relationship.FATHER)],
+                             relatives=[relative(person("Ѳеоктистъ", "Нефедовъ", "Мялинъ", comment="при крещении дочери — «Дюдяевъ»"), Relationship.FATHER)],
                              cause_of_death=PLEURISY,
                              comment="вероятно крещена 2.01.1848 (ч. 1, ж5)"),
                        death(10, Gender.MALE, 16, 17, reviewed=False,
@@ -186,12 +190,12 @@ zhuravkino_deaths_1848 = death_records(
                              comment="крещена 3.01.1848 (ч. 1, ж6)"),
                        death(19, Gender.MALE, 6, 7, reviewed=False,
                              deceased=person("Іосифъ", status=KAZENNYJ_PEASANT_SON), age="полгода",
-                             relatives=[relative(person("Климентъ", "Евтропіевъ", "Жиринъ", comment="фамилия читается неуверенно («Зиринъ», «Зиминъ»?)"), Relationship.FATHER)],
+                             relatives=[relative(person("Климентъ", "Евтропіевъ", "Трипѣевъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY,
                              comment="вероятно крещён 4.04.1848 (ч. 1, м15)"),
                        death(16, Gender.FEMALE, 6, 7, reviewed=False,
                              deceased=person("Акилина", status=ISHEEV_ET_PEASANT_DAUGHTER, residence="Авдалово"), age="10 недель",
-                             relatives=[relative(person("Пантелеимонъ", "Димитріевъ", "Чирковъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],
+                             relatives=[relative(person("Пантелеимонъ", "Дементіевъ", "Чирковъ", status=ISHEEV_ET_PEASANT_MALE), Relationship.FATHER)],
                              cause_of_death=PLEURISY,
                              comment="крещена 13.06.1848 (ч. 1, ж27)"),
                        death(20, Gender.MALE, 6, 7, reviewed=False,
@@ -298,7 +302,7 @@ zhuravkino_deaths_1848 = death_records(
                              deceased=person("Василій", "Андреевъ", status="заштатный дьячок", comment="«заштатный дьячок»"), age=66,
                              cause_of_death="холера"),
                        death(37, Gender.MALE, 4, 5, reviewed=False,
-                             deceased=person("Созонъ", "Егоровъ", "Кулявинъ"), age=38,
+                             deceased=person("Созонъ", "Егоровъ", "Калявинъ"), age=38,
                              cause_of_death="холера"),
                        death(23, Gender.FEMALE, 5, 5, reviewed=False,
                              deceased=person("Татіана", "Тимоѳеева"), age=58,

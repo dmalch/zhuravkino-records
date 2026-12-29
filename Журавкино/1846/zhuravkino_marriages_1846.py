@@ -11,6 +11,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MAI
 # ai: МК 1846, ЦГАРМ 57-1-416, ч. 2 лл. 389об–392об (альбом Photos pk 1176, кадры 19–22).
 # ai: Прочитано сплошь 01.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
 # ai: 12 браков (январь 3, февраль 5, май 2, август 2). Поручители: witness1–2 — по жениху, witness3–4 — по невесте.
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1846-1847. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 
 zhuravkino_marriages_1846 = marriage_records(
     "ЦГАРМ", "57", "1", "416", "Журавкино", "Николаевская",
@@ -121,9 +123,9 @@ zhuravkino_marriages_1846 = marriage_records(
                        ),
           *marriage_month(Month.AUGUST,
                        marriage(11, 25,
-                             groom=person("Егоръ", "Ивановъ", "Рузаевъ", comment="в записи «Егоръ Рузаевъ»; отчество не написано"), groom_age=40, groom_marriage_num=2,
-                             bride=person("Агафья", "Алексѣева", "Кирюшова"), bride_age=24,
-                             relatives=[relative(person("Алексѣй", "Кириловъ", "Кирюшовъ", comment="«того же села казеннаго крестьянина Алексѣя Кирюшова дочь»"), Relationship.FATHER, "невеста")],
+                             groom=person("Антонъ", "Егоровъ", "Рузаевъ"), groom_age=40, groom_marriage_num=2,
+                             bride=person("Агафья", "Алексѣева", "Кирюкова", comment="фамилия в записи не написана"), bride_age=24,
+                             relatives=[relative(person("Алексѣй", "Кириловъ", "Кирюковъ", comment="фамилия в записи не написана"), Relationship.FATHER, "невеста")],
                              witness1=person("Григорій", "Ѳеодоровъ", "Ѳединъ", comment="фамилия читается неуверенно"),
                              witness2=person("Никита", "Васильевъ", "Карпинъ", comment="фамилия читается неуверенно"),
                              witness3=person("Максимъ", last_name_orig="Кучкановъ", comment="отчество не написано"),

@@ -2,7 +2,7 @@
 from verso.ru.dsl.persons import Name, mention, person
 
 # ai: Крепостной Г. Г. Слепцова, позже Варвары Слепцовой. Фамилию пишут «Якункин», «Якушкин» (1839,
-# ai: мужская № 19), «Чиньчков» (1843, № 13) и «Чичков» (1846, женская № 16).
+# ai: мужская № 19), «Чиньчков» (1843, № 13) и «Чинчиков» (1846, женская № 16).
 person("evlampij_prohorovich_jakunkin",
        mention("r1:Журавкино/57-6-148/1832/birth/m22/godfather", "evlampij_prohorovich"),
        mention("r1:Журавкино/57-6-153/1833/birth/m28/godfather", "evlampij_prohorovich"),

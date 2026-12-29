@@ -12,6 +12,8 @@ from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_DAUGHTER, KAZENNYJ_PEASANT_F
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_SON,
                                    KAZENNYJ_PEASANT_WIDOW)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_deaths_1849 = death_records(
     "ЦГАРМ", "57", "1", "423", "Журавкино", "Николаевская",
     1849,
@@ -182,7 +184,7 @@ zhuravkino_deaths_1849 = death_records(
                              cause_of_death=DIARRHEA),
                        death(20, Gender.MALE, 29, 30, reviewed=False,
                              deceased=person("Тимоѳей", status=KAZENNYJ_PEASANT_SON), age="полгода",
-                             relatives=[relative(person("Сила", "Тимоновъ", "Сураевъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Сила", "Пимоновъ", "Сураевъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY,
                              comment="крещён 16.01.1849 (ч. 1, м4)"),
                        death(15, Gender.FEMALE, 30, 30, reviewed=False,

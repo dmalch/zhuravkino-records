@@ -20,6 +20,8 @@ from verso.ru.dsl.statuses import (DEACON, DEACON_DAUGHTER, DYACHOK, DYACHOK_WIF
                                    LANDLORD_FEMALE, MESHCHANIN, MESHCHANIN_DAUGHTER,
                                    MESHCHANIN_WIFE, SEXTON_WIFE, SOLDIER_WIFE)
 
+# ai: 29.12.2026: 3 записи исправлены по листу proofsheets/metriki-1848-1850. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_births_1849 = birth_records(
     "ЦГАРМ", "57", "1", "423", "Журавкино", "Николаевская",
     1849,
@@ -115,10 +117,10 @@ zhuravkino_births_1849 = birth_records(
           *birth_month(Month.JANUARY,
                        birth(4, Gender.MALE, 15, 16, reviewed=False,
                              child=person("Тимоѳей", comment="имя читается неуверенно"),
-                             father=person("Сила", "Тимоновъ", "Сураевъ"),
+                             father=person("Сила", "Пимоновъ", "Сураевъ"),
                              mother=person("Васса", "Николаева"),
                              god_parent1=person("Авраамъ", "Ѳеодоровъ", "Микулкинъ"),
-                             god_parent2=person("Матрена", "Михайлова", "Сураева")),
+                             god_parent2=person("Матрена", "Михайлова", "Гордѣева", comment="в 1847 и 1850 — «Сураева»")),
                        birth(3, Gender.FEMALE, 15, 16, reviewed=False,
                              child=person("Анна", status="дочь дьячка"),
                              father=person("Николай", "Лаврентьевъ", status=DYACHOK, comment="«приходскій дьячекъ»; имя читается неуверенно"),
@@ -341,9 +343,9 @@ zhuravkino_births_1849 = birth_records(
                        birth(22, Gender.FEMALE, 15, 17, reviewed=False,
                              child=person("Ольга"),
                              father=person("Григорій", "Потаповъ", "Козловъ"),
-                             mother=person("Евдокія", "Климентова", comment="отчество читается неуверенно"),
-                             god_parent1=person("Тихонъ", "Егоровъ", "Сураевъ", comment="имя читается неуверенно"),
-                             god_parent2=person("Матрона", "Семенова", "Тюжина")),
+                             mother=person("Евдокія", "Климова"),
+                             god_parent1=person("Пимонъ", "Гордѣевъ", "Сураевъ"),
+                             god_parent2=person("Матрона", "Семенова", "Погонина", comment="фамилия читается неуверенно («Тюжина»?)")),
                        ),
           ),
     *page("263об",
@@ -463,7 +465,7 @@ zhuravkino_births_1849 = birth_records(
                              god_parent2=person("Матрона", "Максимова", "Букина")),
                        birth(35, Gender.FEMALE, 1, 1, reviewed=False,
                              child=person("Устинья", status="крестьянская дочь помещика Ефима Слепцова"),
-                             father=person("Тимонъ", "Маркеевъ", "Мавротинъ", status="крестьянин помещика Ефима Слепцова", comment="отчество и фамилия читаются неуверенно"),
+                             father=person("Тихонъ", "Матвѣевъ", "Матюшинъ", status="крестьянин помещика Ефима Слепцова", comment="фамилия читается неуверенно («Матрошинъ»?); в 1845 и 1848 — «Матюшкинъ»"),
                              mother=person("Марѳа", "Власова", status="жена крестьянина помещика Ефима Слепцова"),
                              god_parent1=person("Савва", "Ивановъ", "Кузнецовъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="«помещика Алексѣя Слепцова»"),
                              god_parent2=person("Васса", "Михайлова", "Новикова", status="крестьянка помещика Ефима Слепцова", comment="фамилия читается неуверенно")),

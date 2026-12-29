@@ -78,7 +78,7 @@ zhuravkino_marriages_1843 = marriage_records(
     *page("250об",
           *marriage_month(Month.JANUARY,
                           marriage(5, 31, reviewed=False,
-                                   groom=person("Тихонъ", "Ѳеодоровъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="фамилия в книге не написана; «Тимонъ Феодоровъ Алмаевъ» — восприемник 1844 ж31"), groom_age=18, groom_marriage_num=1,
+                                   groom=person("Тихонъ", "Ѳеодоровъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="фамилия в книге не написана; «Тихонъ Феодоровъ Алмаевъ» — восприемник 1844 ж31"), groom_age=18, groom_marriage_num=1,
                                    bride=person("Ирина", "Семенова", "Тютина", status=ISHEEV_ET_PEASANT_MAIDEN, residence="Авдалово"), bride_age=18,
                                    relatives=[relative(person("Ѳеодоръ", "Захаровъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"), Relationship.FATHER, "жених"),
                                               relative(person("Семенъ", "Терентьевъ", "Тютинъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово"), Relationship.FATHER, "невеста")],

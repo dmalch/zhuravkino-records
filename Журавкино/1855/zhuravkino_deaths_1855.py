@@ -16,6 +16,8 @@ from verso.ru.dsl.statuses import (DEACON, DYACHIKHA_WIDOW, DYACHOK, DYACHOK_SON
 # ai: Прочитано сплошь 02.11.2026 по сканам, reviewed=False — ждёт вычитки владельцем.
 # ai: Итог книги: мужеска 29, женска 25.
 
+# ai: 29.12.2026: 2 записи исправлены по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_deaths_1855 = death_records(
     "ЦГАРМ", "57", "1", "431", "Журавкино", "Николаевская",
     1855,
@@ -98,7 +100,7 @@ zhuravkino_deaths_1855 = death_records(
                              cause_of_death=PLEURISY),
                        death(8, Gender.MALE, 16, 17,
                              deceased=person("Василій", status=KAZENNYJ_PEASANT_SON), age=1,
-                             relatives=[relative(person("Аѳонъ", "Тимоновъ", "Сураевъ", comment="имя читается неуверенно («Ак..она»)"), Relationship.FATHER)],
+                             relatives=[relative(person("Антонъ", "Пимоновъ", "Сураевъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        death(9, Gender.MALE, 17, 18,
                              deceased=person("Ѳеодоръ", "Герасимовъ", "Алмаевъ", status=ISHEEV_ET_PEASANT_MALE, residence="Авдалово", comment="«Помѣщицы Ишеевой крестьянинъ»"), age=86),
@@ -120,7 +122,7 @@ zhuravkino_deaths_1855 = death_records(
                              comment="«десяти дней»; родился 9.06.1855 (ч. 1, м29)"),
                        death(11, Gender.MALE, 19, 20,
                              deceased=person("Василій", status=KAZENNYJ_PEASANT_SON), age="полгода",
-                             relatives=[relative(person("Ѳеодоръ", "Родіоновъ", "Машковъ"), Relationship.FATHER)],
+                             relatives=[relative(person("Ѳеодоръ", "Родіоновъ", "Матковъ"), Relationship.FATHER)],
                              cause_of_death=DIARRHEA,
                              comment="родился 2.03.1855 (ч. 1, м18)"),
                        death(12, Gender.MALE, 26, 27,

@@ -4,6 +4,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, birth, birth_month, bir
                           person)
 from verso.ru.dsl.statuses import (DEACON, KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_MALE, MESHCHANIN_FEMALE, PRIEST, SOLDIER_GIRL, SOLDIER_SON, SOLDIER_WIFE)
 
+# ai: 29.12.2026: 4 записи исправлены по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_births_1854 = birth_records(
     "ЦГАРМ", "57", "6", "378", "Журавкино", "Николаевская",
     1854,
@@ -156,7 +158,7 @@ zhuravkino_births_1854 = birth_records(
                              child=person("Евдокія"),
                              father=person("Димитрій", "Степановъ", "Пашкинъ", comment="фамилия читается неуверенно"),
                              mother=person("Матрена", "Максимова"),
-                             god_parent1=person("Савва", "Семеновъ", "Шушкарновъ"),
+                             god_parent1=person("Савва", "Семеновъ", "Мушкарковъ"),
                              god_parent2=person("Матрена", "Козмина", "Пашкина")),
                        birth(8, Gender.FEMALE, 18, 21, reviewed=False,
                              child=person("Евдокія"),
@@ -411,7 +413,7 @@ zhuravkino_births_1854 = birth_records(
                              child=person("Гавріилъ"),
                              father=person("Митрофанъ", "Перфиловъ"),
                              mother=person("Параскева", "Алексѣева"),
-                             god_parent1=person("Ѳеодоръ", "Родіоновъ", "Машкинъ", comment="фамилия читается неуверенно"),
+                             god_parent1=person("Ѳеодоръ", "Родіоновъ", "Тишкинъ", comment="он же «Матковъ» в других записях"),
                              god_parent2=person("Пелагея", "Перфилова")),
                        birth(31, Gender.FEMALE, 7, 10, reviewed=False,
                              child=person("Ольга"),
@@ -576,7 +578,7 @@ zhuravkino_births_1854 = birth_records(
                              god_parent2=person("Меланія", "Родіонова", status="крестьянка помещика Колмакова")),
                        birth(40, Gender.FEMALE, 4, 10, reviewed=False,
                              child=person("Пелагея"),
-                             father=person("Даніилъ", "Алексѣевъ", "Кирюшовъ", comment="фамилия читается неуверенно"),
+                             father=person("Даніилъ", "Алексѣевъ", "Кирюковъ"),
                              mother=person("Анна", "Васильева"),
                              god_parent1=person("Григорій", "Васильевъ", "Чудаевъ", comment="«Григорій Васильевъ и Ѳеодосія Васильева Чудаевы»"),
                              god_parent2=person("Ѳеодосія", "Васильева", "Чудаева")),
@@ -638,7 +640,7 @@ zhuravkino_births_1854 = birth_records(
                              child=person("Лазарь"),
                              father=person("Захарій", "Перфиловъ", "Барминъ"),
                              mother=person("Евдокія", "Трофимова"),
-                             god_parent1=person("Ѳеодоръ", "Родіоновъ", "Машкинъ", comment="фамилия читается неуверенно"),
+                             god_parent1=person("Ѳеодоръ", "Родіоновъ", "Матковъ"),
                              god_parent2=person("Татіана", "Перфилова", "Бармина")),
                        birth(44, Gender.FEMALE, 2, 2, reviewed=False,
                              child=person("Стефанида"),

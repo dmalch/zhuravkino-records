@@ -5,6 +5,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Relationship, marriage, marriag
 from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_GIRL,
                                    KAZENNYJ_PEASANT_MALE)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1853 = marriage_records(
     "ЦГАРМ", "57", "6", "367", "Журавкино", "Николаевская",
     1853,
@@ -98,10 +100,10 @@ zhuravkino_marriages_1853 = marriage_records(
                              bride=person("Гликерія", "Кузмина"),
                              relatives=[relative(person("Михаилъ", "Гордеевъ", "Сураевъ"), Relationship.FATHER, "жених"),
                                         relative(person("Кузма", "Ивановъ", comment="фамилия не дочитана"), Relationship.FATHER, "невеста")],
-                             witness1=person("Василій", "Аѳанасьевъ", "Чудаевъ"),
-                             witness2=person("Сила", "Тимоновъ", "Сураевъ"),
-                             witness3=person("Семенъ", "Семеновъ", "Гарикаевъ", comment="читается неуверенно"),
-                             witness4=person("Тимонъ", "Авксентьевъ", "Мазуринъ")),
+                             witness1=person("Василій", "Яковлевъ", "Чудаевъ"),
+                             witness2=person("Сила", "Пимоновъ", "Сураевъ"),
+                             witness3=person("Калинникъ", "Семеновъ", "Горшковъ", comment="в книге «Гаришковъ»"),
+                             witness4=person("Пимонъ", "Авксентьевъ", "Мазуринъ")),
                        ),
           ),
     *page("482об",

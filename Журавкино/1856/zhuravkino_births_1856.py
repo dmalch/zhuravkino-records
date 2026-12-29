@@ -12,6 +12,8 @@ from verso.ru.dsl.statuses import (DEACON, DEACON_DAUGHTER, KAZENNYJ_PEASANT_FEM
                                    KAZENNYJ_PEASANT_MALE, KAZENNYJ_PEASANT_WIDOW, PEASANT_SON,
                                    SEXTON, SEXTON_WIFE, SOLDIER_WIFE, UNTER_OFFICER)
 
+# ai: 29.12.2026: 1 запись исправлена по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но запись не вычитал, reviewed=False остаётся.
 zhuravkino_births_1856 = birth_records(
     "ЦГАРМ", "57", "1", "425а", "Журавкино", "Николаевская",
     1856,
@@ -55,7 +57,7 @@ zhuravkino_births_1856 = birth_records(
                              comment="«Помещика Колмакова крестьянинъ»; восприемники «того же помещика крестьяне»"),
                        birth(1, Gender.FEMALE, 1, 1, reviewed=False,
                              child=person("Меланія", status=SLEPTSOV_AG_PEASANT_DAUGHTER),
-                             father=person("Петръ", "Ивановъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="в 1845 — «Петръ Ивановъ Инюшинъ» с женой Марѳой Моисеевой"),
+                             father=person("Петръ", "Ивановъ", status=SLEPTSOV_AG_PEASANT_MALE, comment="в 1845 — «Петръ Ивановъ Танюшинъ» с женой Марѳой Моисеевой"),
                              mother=person("Марѳа", "Моисеева", status=SLEPTSOV_AG_LEGAL_WIFE),
                              god_parent1=person("Михаилъ", "Ивановъ", status="крестьянин помещика Ефима Слепцова", comment="«Помещика Ефима(?) Слепцова крестьянинъ»"),
                              god_parent2=person("Евдокія", "Васильева", status=SLEPTSOV_AG_PEASANT_FEMALE, comment="«помещи… Слепцова крестьянка» — чья, у корешка не читается")),
@@ -87,12 +89,12 @@ zhuravkino_births_1856 = birth_records(
                              god_parent1=person("Григорій", last_name_orig="Матасовъ", comment="«Григорій Мат…овъ» — у корешка читается неуверенно"),
                              god_parent2=person("Матрона", "Ѳедорова"),
                              comment="мать — солдатка, отец в записи не назван"),
-                       birth(3, Gender.FEMALE, 19, 22, reviewed=False,
+                       birth(3, Gender.FEMALE, 18, 22, reviewed=False,
                              child=person("Ксенія"),
-                             father=person("Трифилій", "Захаровъ", "Еримкинъ"),
+                             father=person("Трифилій", "Захаровъ", "Ермилкинъ"),
                              mother=person("Параскева", "Антонова", comment="в книге «Праскева»"),
                              god_parent1=person("Ефимъ", "Моисеевъ", comment="фамилия у корешка не читается («Т…кинъ»?)"),
-                             god_parent2=person("Евфимія", "Михайлова", "Еримкина")),
+                             god_parent2=person("Евфимія", "Михайлова", "Ермилкина")),
                        birth(6, Gender.MALE, 21, 22, reviewed=False,
                              child=person("Игнатій", status="крестьянский сын помещицы Варвары Слепцовой"),
                              father=person("Левъ", "Ивановъ", "Лагуновъ", status="крестьянин помещицы Варвары Слепцовой"),

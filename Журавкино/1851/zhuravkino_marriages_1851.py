@@ -6,6 +6,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Relationship, marriage, marriag
 from verso.ru.dsl.statuses import (KAZENNYJ_PEASANT_FEMALE, KAZENNYJ_PEASANT_GIRL,
                                    KAZENNYJ_PEASANT_MAIDEN, KAZENNYJ_PEASANT_MALE, SOLDIER_WIDOW)
 
+# ai: 29.12.2026: 2 записи исправлены по листу proofsheets/metriki-1845-1859. Владелец согласен с предложениями
+# ai: листа, но записи не вычитал, reviewed=False остаётся.
 zhuravkino_marriages_1851 = marriage_records(
     "ЦГАРМ", "57", "1", "426", "Журавкино", "Николаевская",
     1851,
@@ -44,7 +46,7 @@ zhuravkino_marriages_1851 = marriage_records(
                              bride=person("Марѳа", "Васильева"), bride_age=17,
                              relatives=[relative(person("Григорій", "Потаповъ", "Козловъ", status=KAZENNYJ_PEASANT_MALE), Relationship.FATHER, "жених"),
                                         relative(person("Василій", "Яковлевъ", status=KAZENNYJ_PEASANT_MALE), Relationship.FATHER, "невеста")],
-                             witness1=person("Тимонъ", "Гордѣевъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
+                             witness1=person("Пимонъ", "Гордѣевъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
                              witness2=person("Антонъ", "Семеновъ", "Тюжинъ", status=KAZENNYJ_PEASANT_MALE),
                              witness3=person("Сидоръ", "Ивановъ", "Пугинаевъ", comment="фамилия читается неуверенно", status=KAZENNYJ_PEASANT_MALE),
                              witness4=person("Петръ", "Ѳеодоровъ", "Арбузовъ", status=KAZENNYJ_PEASANT_MALE)),
@@ -199,9 +201,9 @@ zhuravkino_marriages_1851 = marriage_records(
                              relatives=[relative(person("Михаилъ", "Гордѣевъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE), Relationship.FATHER, "жених"),
                                         relative(person("Стефанъ", "Платоновъ", residence="Пичевка", comment="«деревни Пичевки казеннаго крестьянина»", status=KAZENNYJ_PEASANT_MALE), Relationship.FATHER, "невеста")],
                              witness1=person("Василій", "Яковлевъ", "Чудаевъ", status=KAZENNYJ_PEASANT_MALE),
-                             witness2=person("Яковъ", "Тимоновъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
-                             witness3=person("Сила", "Тимоновъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
-                             witness4=person("Даніилъ", "Алексѣевъ", "Сарюковъ", comment="фамилия читается неуверенно; так же в погребении сына Филиппа 24.08.1851 (ч. 3, м23)", status=KAZENNYJ_PEASANT_MALE)),
+                             witness2=person("Яковъ", "Пимоновъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
+                             witness3=person("Сила", "Пимоновъ", "Сураевъ", status=KAZENNYJ_PEASANT_MALE),
+                             witness4=person("Даніилъ", "Алексѣевъ", "Кирюковъ", status=KAZENNYJ_PEASANT_MALE)),
                        marriage(21, 4, reviewed=False,
                              groom=person("Максимъ", "Антоновъ", "Булдышевъ", status=KAZENNYJ_PEASANT_MALE), groom_age=20, groom_marriage_num=1,
                              bride=person("Матрена", "Игнатова", residence="Пичевка", comment="«деревни Пичевки»"), bride_age=20,
