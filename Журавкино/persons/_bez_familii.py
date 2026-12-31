@@ -1,5 +1,5 @@
 # ai: Журавкино: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Baptism, Birth, Burial, CauseOfDeath, Date, Death, Known, Name, Occupation, Reject, Residence, implied, mention, person
+from verso.ru.dsl.persons import Baptism, Birth, Burial, CauseOfDeath, Date, Death, Known, Name, Occupation, Reject, Residence, different, implied, mention, person
 
 # ai: Крестьянин села Каргашина, отец невесты в венчании 1849 года (№ 8). Отчество в метрике
 # ai: написано «Филатов», то есть Феофилактович; «Филиппович» — по родословной другого
@@ -10565,3 +10565,13 @@ person("semenovna_1807",
 person("maksim_vasilevich_3",
        mention("r1:Журавкино/57-6-63а/1807/death/m11/deceased", "maksim_vasilevich"),
        fixed=[Death(Date(1807, 5, 8, range='between', end_year=1807, end_month=12, end_day=3))])
+
+# ai: Невеста 1805 года (№ 1) и Марья двора 62 сказки 1834 года — две женщины: общего у них только муж «Григорий
+# ai: Иванович», а это имя в селе носили восемь мужчин; мужу двора 62 в 1805 году было 12 лет.
+different(mention("r1:Журавкино/57-6-52/1805/marriage/1/bride", "marija_leontievna"),
+          mention("r1:Журавкино/12-1-1385/1834/household/62/member2", "marija"))
+
+# ai: Крещённая в 1805 году (№ 9) и умершая в 1809 году (№ 15) — две девочки: отец первой Степан Иванов, второй —
+# ai: Стефан Никитин. В августе 1805 года крестили двух Евдокий подряд (№ 9 и 10).
+different(mention("r1:Журавкино/57-6-52/1805/birth/f9/child", "evdokija_stepanovna"),
+          mention("r1:Журавкино/57-6-68/1809/death/f15/deceased", "evdokija_stepanovna"))

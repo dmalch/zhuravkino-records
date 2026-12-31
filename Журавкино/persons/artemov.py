@@ -1,5 +1,5 @@
 # ai: Журавкино: какие записи — об одном человеке.
-from verso.ru.dsl.persons import Name, mention, person
+from verso.ru.dsl.persons import Name, different, mention, person
 
 person("savva_feoktistovich",
        mention("r1:Журавкино/57-6-114/1824/birth/m2/child", "savva_feoktistovich"),
@@ -39,6 +39,11 @@ person("evdokija_mihajlovna_artemova",
        mention("r1:Журавкино/12-1-1385/1834/household/82/member7", "evdokija_mihajlovna"),
        mention("r1:Журавкино/?-?-?/1848/birth/m7/mother", "evdokija_mihajlovna_artemova"),
        mention("r1:Журавкино/12-1-1767/1850/household/92/member11", "evdokija_mihajlovna"))
+
+# ai: Дочь Михаила Семёновича и жена Савелия двора 50 — две женщины: в сказке 1850 года обе, дочери 20 лет, и она ещё
+# ai: в доме отца (двор 92), жене 26.
+different(mention("r1:Журавкино/12-1-1767/1850/household/92/member11", "evdokija_mihajlovna"),
+          mention("r1:Журавкино/12-1-1767/1850/household/50/member9", "evdokija_mihajlovna"))
 
 person("anna_leontievna",
        mention("r1:Журавкино/57-6-172/1837/marriage/7/bride", "anna_leontievna"),

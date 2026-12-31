@@ -5,8 +5,8 @@ type: dataset
 title: "Метрические книги и ревизии села Журавкино"
 authors:
   - name: "dmalch"
-version: "e8bf153fe"
-date-released: "2026-12-29"
+version: "681d6f523"
+date-released: "2026-12-31"
 license: CC-BY-4.0
 repository-code: "https://github.com/dmalch/zhuravkino-records"
 url: "https://dmalch.github.io/zhuravkino-records/"
